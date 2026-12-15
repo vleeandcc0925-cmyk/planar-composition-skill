@@ -56,7 +56,7 @@
 
 ### 1.3 没装的
 
-scikit-image（只列了许可、未接入）、fonttools（只在做字形轮廓级处理时才需要）、Remotion（未安装未跑）。其余被排除的第三方见 `THIRD_PARTY.md` 第四节。
+scikit-image（只列了许可、未接入）、fonttools（只在做字形轮廓级处理时才需要）、Remotion（未安装未跑；**公司用户需自查许可**）。其余被排除的第三方见 `THIRD_PARTY.md` 第四节。
 
 ---
 
