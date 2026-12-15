@@ -1,0 +1,84 @@
+{
+  "audio": "audio.wav",
+  "audio_s": 19.437,
+  "sr": 22050,
+  "hop_s": 0.01,
+  "win_s": 0.02,
+  "period_s": 0.8109,
+  "bpm": 73.99,
+  "phase_s": 0.04,
+  "autocorr_peak": 0.4581,
+  "grid": [
+    0.04,
+    0.8509,
+    1.6618,
+    2.4727
+  ],
+  "fps": 24.0,
+  "window_s": 3.0,
+  "cuts_recipe": [
+    {
+      "cut_s": 0.04,
+      "nearest_grid_s": 0.04,
+      "dist_ms": 0.0,
+      "dist_frames": 0.0,
+      "on_grid_2frames": true
+    },
+    {
+      "cut_s": 0.851,
+      "nearest_grid_s": 0.8509,
+      "dist_ms": 0.1,
+      "dist_frames": 0.0,
+      "on_grid_2frames": true
+    },
+    {
+      "cut_s": 1.662,
+      "nearest_grid_s": 1.6618,
+      "dist_ms": 0.2,
+      "dist_frames": 0.0,
+      "on_grid_2frames": true
+    },
+    {
+      "cut_s": 2.473,
+      "nearest_grid_s": 2.4727,
+      "dist_ms": 0.3,
+      "dist_frames": 0.01,
+      "on_grid_2frames": true
+    }
+  ],
+  "cuts_film": [
+    {
+      "cut_s": 0.0417,
+      "nearest_grid_s": 0.04,
+      "dist_ms": 1.7,
+      "dist_frames": 0.04,
+      "on_grid_2frames": true
+    },
+    {
+      "cut_s": 0.875,
+      "nearest_grid_s": 0.8509,
+      "dist_ms": 24.1,
+      "dist_frames": 0.58,
+      "on_grid_2frames": true
+    },
+    {
+      "cut_s": 1.6667,
+      "nearest_grid_s": 1.6618,
+      "dist_ms": 4.9,
+      "dist_frames": 0.12,
+      "on_grid_2frames": true
+    },
+    {
+      "cut_s": 2.5,
+      "nearest_grid_s": 2.4727,
+      "dist_ms": 27.3,
+      "dist_frames": 0.66,
+      "on_grid_2frames": true
+    }
+  ],
+  "film_step_meta": {
+    "threshold_pct": 0.05,
+    "median_pct": 0.0,
+    "n_steps": 4
+  }
+}

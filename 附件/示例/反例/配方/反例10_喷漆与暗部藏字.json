@@ -1,0 +1,46 @@
+{
+ "name": "反例10 藏字亮度差 34%，藏不住",
+ "canvas": {
+  "w": 960,
+  "h": 540
+ },
+ "palette": {
+  "bg": "#3A3A3E",
+  "fg": "#F2F2F2",
+  "accent": "#3B4BFF"
+ },
+ "still_t": 0.0,
+ "layers": [
+  {
+   "name": "藏字",
+   "op": "text",
+   "params": {
+    "text": "HIDDEN",
+    "size": 0.2407,
+    "x": 0.3125,
+    "y": 0.3519,
+    "font": "arial-bold",
+    "tracking": 0.0,
+    "color": "#4E4E52"
+   }
+  },
+  {
+   "name": "喷漆团",
+   "op": "smudge",
+   "params": {
+    "scale": 0.1,
+    "floor": 0.42,
+    "gain": 0.3,
+    "region": [
+     0.04,
+     0.1,
+     0.34,
+     0.72
+    ],
+    "feather": 0.05,
+    "color": "#6B2FA0",
+    "opacity": 0.92
+   }
+  }
+ ]
+}

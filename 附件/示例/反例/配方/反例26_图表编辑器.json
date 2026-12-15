@@ -1,0 +1,40 @@
+{
+ "name": "反例26 一条斜直线：没有纵轴、没有关键帧、没有气泡",
+ "canvas": {
+  "w": 960,
+  "h": 540
+ },
+ "palette": {
+  "bg": "#0E0E0E",
+  "fg": "#F2F2F2",
+  "accent": "#3B4BFF"
+ },
+ "still_t": 0.0,
+ "layers": [
+  {
+   "name": "标头",
+   "op": "text",
+   "params": {
+    "text": "GRAPH EDITOR",
+    "size": 0.0407,
+    "x": 0.0625,
+    "y": 0.1111,
+    "font": "arial",
+    "tracking": 0.0,
+    "color": "#8A8A8A"
+   }
+  },
+  {
+   "name": "斜直线",
+   "op": "line",
+   "params": {
+    "x0": 0.125,
+    "y0": 0.7778,
+    "x1": 0.875,
+    "y1": 0.2778,
+    "w": 0.0037,
+    "color": "#3B4BFF"
+   }
+  }
+ ]
+}

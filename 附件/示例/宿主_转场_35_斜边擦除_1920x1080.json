@@ -1,0 +1,46 @@
+{
+  "name": "宿主转场 35 斜边擦除（册 9 第 35 条）",
+  "canvas": {
+    "w": 1920,
+    "h": 1080
+  },
+  "timeline": {
+    "fps": 24,
+    "duration": 1.5,
+    "fade_in": 0,
+    "fade_out": 0
+  },
+  "note": "参数逐字照册 9 表 9-C 第 35 条：倾角约 5.8°，边缘 20px 亮蓝描边 + 6px 细副线，0.2–0.3 秒，新画面内容滞后淡入。本片取 0.25 秒、白从右进（原文 55.4 秒那一处）；61.6 秒那一处是黑从左进，同一套代码把 dir 改成 left 即可，本轮没有单独出片。",
+  "shots": [
+    {
+      "recipe": "宿主_转场_镜头A_黑底太阳_1920x1080.json"
+    },
+    {
+      "recipe": "宿主_转场_镜头B_白底黑太阳_1920x1080.json"
+    }
+  ],
+  "transitions": [
+    {
+      "name": "斜边擦除",
+      "type": "slant_wipe",
+      "t0": 0.5,
+      "dur": 0.25,
+      "from": 0,
+      "to": 1,
+      "end": "cover",
+      "params": {
+        "angle_deg": 5.8,
+        "dir": "right",
+        "stroke_w": 20,
+        "sub_w": 6,
+        "sub_gap": 6,
+        "stroke_color": "#2F6BFF",
+        "sub_color": "#2F6BFF",
+        "lag": 0.1,
+        "fade": 0.15,
+        "fill": "#F2F2F2",
+        "ease": "linear"
+      }
+    }
+  ]
+}

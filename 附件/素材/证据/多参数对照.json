@@ -1,0 +1,52 @@
+{
+  "films": {
+    "multi": {
+      "file": "宿主_动效_多参数_24fps_3秒.mp4",
+      "container": {
+        "px": [
+          1280,
+          720
+        ],
+        "fps": 24.0,
+        "frames": 72,
+        "duration_s": 3.0,
+        "codec": "h264",
+        "bytes": 47807
+      },
+      "steps_px": {
+        "n": 48,
+        "min": 15.87,
+        "max": 16.13,
+        "mean": 16.0,
+        "std": 0.04
+      },
+      "x_at": {
+        "0.5": 0.1449,
+        "1.0": 0.2949,
+        "1.5": 0.4449,
+        "2.0": 0.5949,
+        "2.5": 0.7449
+      },
+      "net_travel_px": 768.0,
+      "y_span_px": 200.95,
+      "fit_residual_px": {
+        "linear": 0.26,
+        "in": 125.34,
+        "out": 125.34,
+        "inout": 96.0
+      },
+      "best_curve": "linear",
+      "adjacent": {
+        "n_pairs": 49,
+        "d8_min": 0.403,
+        "d8_max": 1.132,
+        "d8_mean": 0.654
+      }
+    }
+  },
+  "baseline": "multi",
+  "window": [
+    0.5,
+    2.5
+  ]
+}

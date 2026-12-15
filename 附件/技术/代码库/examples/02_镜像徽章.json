@@ -1,0 +1,241 @@
+{
+  "name": "镜像徽章（图像管线示范）",
+  "canvas": {
+    "w": 1440,
+    "h": 1440
+  },
+  "palette": {
+    "bg": "#F6F9FC",
+    "fg": "#0B1B3A",
+    "accent": "#3760DC"
+  },
+  "layers": [
+    {
+      "name": "底纹",
+      "op": "smudge",
+      "params": {
+        "seed": 5,
+        "scale": 0.06,
+        "floor": 0.5,
+        "gain": 0.5,
+        "color": "#DCE6F5",
+        "opacity": 0.9
+      }
+    },
+    {
+      "name": "网点大圆",
+      "op": "circle",
+      "params": {
+        "cx": 0.5,
+        "cy": 0.5,
+        "r": 0.36,
+        "grad": {
+          "c0": "#FFFFFF",
+          "c1": "#3760DC"
+        }
+      },
+      "texture": {
+        "kind": "halftone",
+        "cell": 9,
+        "angle": 30,
+        "amount": 0.85,
+        "contrast": 1.1
+      }
+    },
+    {
+      "name": "同心圆环",
+      "op": "ring",
+      "params": {
+        "cx": 0.5,
+        "cy": 0.5,
+        "r": 0.3,
+        "w": 0.002,
+        "color": "#0B1B3A"
+      }
+    },
+    {
+      "name": "同心圆环2",
+      "op": "ring",
+      "params": {
+        "cx": 0.5,
+        "cy": 0.5,
+        "r": 0.24,
+        "w": 0.0012,
+        "color": "#0B1B3A"
+      }
+    },
+    {
+      "name": "椭圆轨道",
+      "op": "ellipse",
+      "params": {
+        "cx": 0.5,
+        "cy": 0.5,
+        "rx": 0.44,
+        "ry": 0.15,
+        "outline": {
+          "w": 0.0016,
+          "color": "#0B1B3A"
+        }
+      }
+    },
+    {
+      "name": "水平轴",
+      "op": "line",
+      "params": {
+        "x0": 0.06,
+        "y0": 0.5,
+        "x1": 0.94,
+        "y1": 0.5,
+        "w": 0.0016,
+        "color": "#0B1B3A"
+      }
+    },
+    {
+      "name": "主体（图像管线）",
+      "op": "image",
+      "params": {
+        "src": "../assets/示例素材.png",
+        "box": [
+          0.22,
+          0.22,
+          0.78,
+          0.78
+        ],
+        "cutout": "threshold",
+        "level": 0.45,
+        "stops": [
+          [
+            0,
+            "#0B1B3A"
+          ],
+          [
+            1,
+            "#3760DC"
+          ]
+        ],
+        "outline": {
+          "w": 5,
+          "color": "#FFFFFF"
+        },
+        "glow": {
+          "r": 14,
+          "color": "#3760DC",
+          "amount": 0.35
+        }
+      }
+    },
+    {
+      "name": "镜像节点",
+      "op": "node",
+      "mirror": {
+        "center": 0.5
+      },
+      "params": {
+        "color": "#0B1B3A",
+        "nodes": [
+          {
+            "x": 0.2,
+            "y": 0.5,
+            "size": 0.034,
+            "shape": "diamond"
+          },
+          {
+            "x": 0.12,
+            "y": 0.5,
+            "size": 0.014
+          },
+          {
+            "x": 0.3,
+            "y": 0.5,
+            "size": 0.01
+          }
+        ]
+      }
+    },
+    {
+      "name": "镜像四角星",
+      "op": "star4",
+      "mirror": {
+        "center": 0.5
+      },
+      "params": {
+        "color": "#3760DC",
+        "stars": [
+          {
+            "x": 0.17,
+            "y": 0.29,
+            "r": 0.05
+          },
+          {
+            "x": 0.27,
+            "y": 0.73,
+            "r": 0.036
+          },
+          {
+            "x": 0.11,
+            "y": 0.62,
+            "r": 0.022
+          }
+        ]
+      }
+    },
+    {
+      "name": "破口（只放一侧）",
+      "op": "node",
+      "params": {
+        "color": "#E0413A",
+        "nodes": [
+          {
+            "x": 0.335,
+            "y": 0.5,
+            "size": 0.026,
+            "shape": "diamond"
+          }
+        ]
+      }
+    },
+    {
+      "name": "顶部标题",
+      "op": "text",
+      "params": {
+        "text": "ASTRAL KTISIS",
+        "x": 0.08,
+        "y": 0.055,
+        "size": 0.034,
+        "font": "arial-bold",
+        "tracking": 0.55,
+        "color": "#0B1B3A"
+      }
+    },
+    {
+      "name": "底部衬线斜体",
+      "op": "text",
+      "params": {
+        "text": "Commission",
+        "x": 0.08,
+        "y": 0.905,
+        "size": 0.036,
+        "font": "times-italic",
+        "tracking": 0.05,
+        "color": "#0B1B3A"
+      }
+    },
+    {
+      "name": "底部小字",
+      "op": "text",
+      "params": {
+        "text": "This is a private commission. Please do not use, repost, or redistribute.",
+        "x": 0.08,
+        "y": 0.955,
+        "size": 0.011,
+        "font": "arial",
+        "tracking": 0.08,
+        "color": "#0B1B3A"
+      }
+    }
+  ],
+  "global_grain": {
+    "amount": 0.018,
+    "seed": 9
+  }
+}

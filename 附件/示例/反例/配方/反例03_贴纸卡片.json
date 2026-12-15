@@ -1,0 +1,40 @@
+{
+ "name": "反例03 卡片与字同层，拉伸把字一起拉长",
+ "canvas": {
+  "w": 960,
+  "h": 540
+ },
+ "palette": {
+  "bg": "#0E0E0E",
+  "fg": "#F2F2F2",
+  "accent": "#3B4BFF"
+ },
+ "still_t": 0.0,
+ "layers": [
+  {
+   "name": "卡片",
+   "op": "roundrect",
+   "params": {
+    "x": 0.2208,
+    "y": 0.3593,
+    "w": 0.9926,
+    "h": 0.2815,
+    "r": 0.0148,
+    "color": "#F2F2F2"
+   }
+  },
+  {
+   "name": "卡内字",
+   "op": "text",
+   "params": {
+    "text": "STICKER",
+    "size": 0.0852,
+    "x": 0.2417,
+    "y": 0.4296,
+    "font": "arial-bold",
+    "tracking": 0.0,
+    "color": "#141414"
+   }
+  }
+ ]
+}

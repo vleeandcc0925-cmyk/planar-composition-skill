@@ -1,0 +1,41 @@
+{
+ "name": "反例22 没有边框，标签放大成一段文字",
+ "canvas": {
+  "w": 960,
+  "h": 540
+ },
+ "palette": {
+  "bg": "#0E0E0E",
+  "fg": "#F2F2F2",
+  "accent": "#3B4BFF"
+ },
+ "still_t": 0.0,
+ "layers": [
+  {
+   "name": "标签段",
+   "op": "text",
+   "params": {
+    "text": "关键帧 KEYFRAME 轨道 锚点 空对象",
+    "size": 0.0444,
+    "x": 0.0625,
+    "y": 0.137,
+    "font": "hei",
+    "tracking": 0.0,
+    "color": "#F2F2F2"
+   }
+  },
+  {
+   "name": "说明",
+   "op": "text",
+   "params": {
+    "text": "以上四个词被当成一句话排在一起",
+    "size": 0.037,
+    "x": 0.0625,
+    "y": 0.2259,
+    "font": "hei",
+    "tracking": 0.0,
+    "color": "#8A8A8A"
+   }
+  }
+ ]
+}

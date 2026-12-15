@@ -1,0 +1,467 @@
+{
+  "version": "v1.0",
+  "note": "v1.0 2026-12-14 首版：与配方6 同一份图层，只换画幅，用作「方版对齐是巧合」的反面对照。重跑见 bat 第 2 步。",
+  "name": "示例8 数据可视化同配方换 16:9（C10 换画幅对照）：1920x1080",
+  "canvas": {
+    "w": 1920,
+    "h": 1080
+  },
+  "palette": {
+    "bg": "#141414",
+    "fg": "#F2F2F2",
+    "accent": "#3B4BFF"
+  },
+  "still_t": 0,
+  "accent_ref": {
+    "w": 1920,
+    "h": 1080,
+    "area": 0.75,
+    "ruler": "甲R",
+    "width": 480,
+    "date": "2026-12-14"
+  },
+  "layers": [
+    {
+      "name": "发丝网格",
+      "op": "grid",
+      "params": {
+        "x": 0.1,
+        "y": 0.22,
+        "cols": 7,
+        "rows": 10,
+        "cw": 0.098,
+        "ch": 0.058,
+        "stroke": 0.0006,
+        "color": "#2A2A2A"
+      }
+    },
+    {
+      "name": "刻度节点",
+      "op": "node",
+      "params": {
+        "nodes": [
+          {
+            "x": 0.088,
+            "y": 0.22,
+            "size": 0.004,
+            "shape": "square",
+            "color": "#5A5A5A"
+          },
+          {
+            "x": 0.088,
+            "y": 0.278,
+            "size": 0.004,
+            "shape": "square",
+            "color": "#5A5A5A"
+          },
+          {
+            "x": 0.088,
+            "y": 0.336,
+            "size": 0.004,
+            "shape": "square",
+            "color": "#5A5A5A"
+          },
+          {
+            "x": 0.088,
+            "y": 0.394,
+            "size": 0.004,
+            "shape": "square",
+            "color": "#5A5A5A"
+          },
+          {
+            "x": 0.088,
+            "y": 0.452,
+            "size": 0.004,
+            "shape": "square",
+            "color": "#5A5A5A"
+          },
+          {
+            "x": 0.088,
+            "y": 0.51,
+            "size": 0.004,
+            "shape": "square",
+            "color": "#5A5A5A"
+          },
+          {
+            "x": 0.088,
+            "y": 0.5680000000000001,
+            "size": 0.004,
+            "shape": "square",
+            "color": "#5A5A5A"
+          },
+          {
+            "x": 0.088,
+            "y": 0.626,
+            "size": 0.004,
+            "shape": "square",
+            "color": "#5A5A5A"
+          },
+          {
+            "x": 0.088,
+            "y": 0.684,
+            "size": 0.004,
+            "shape": "square",
+            "color": "#5A5A5A"
+          },
+          {
+            "x": 0.088,
+            "y": 0.742,
+            "size": 0.004,
+            "shape": "square",
+            "color": "#5A5A5A"
+          },
+          {
+            "x": 0.088,
+            "y": 0.8,
+            "size": 0.004,
+            "shape": "square",
+            "color": "#5A5A5A"
+          }
+        ]
+      }
+    },
+    {
+      "name": "基线",
+      "op": "line",
+      "params": {
+        "x0": 0.1,
+        "y0": 0.8,
+        "x1": 0.786,
+        "y1": 0.8,
+        "w": 0.0018,
+        "color": "#6E6E6E"
+      }
+    },
+    {
+      "name": "柱 1 值 16",
+      "op": "rect",
+      "params": {
+        "x": 0.123,
+        "y": 0.7072,
+        "w": 0.052,
+        "h": 0.0928,
+        "color": "#C9C9C9"
+      }
+    },
+    {
+      "name": "柱 2 值 24",
+      "op": "rect",
+      "params": {
+        "x": 0.221,
+        "y": 0.6608,
+        "w": 0.052,
+        "h": 0.1392,
+        "color": "#C9C9C9"
+      }
+    },
+    {
+      "name": "柱 3 值 20",
+      "op": "rect",
+      "params": {
+        "x": 0.31900000000000006,
+        "y": 0.684,
+        "w": 0.052,
+        "h": 0.11599999999999999,
+        "color": "#C9C9C9"
+      }
+    },
+    {
+      "name": "柱 4 值 33",
+      "op": "rect",
+      "params": {
+        "x": 0.41700000000000004,
+        "y": 0.6086,
+        "w": 0.052,
+        "h": 0.1914,
+        "color": "#C9C9C9"
+      }
+    },
+    {
+      "name": "柱 5 值 27",
+      "op": "rect",
+      "params": {
+        "x": 0.515,
+        "y": 0.6434000000000001,
+        "w": 0.052,
+        "h": 0.1566,
+        "color": "#C9C9C9"
+      }
+    },
+    {
+      "name": "柱 6 值 44",
+      "op": "rect",
+      "params": {
+        "x": 0.613,
+        "y": 0.5448000000000001,
+        "w": 0.052,
+        "h": 0.2552,
+        "color": "#3B4BFF"
+      }
+    },
+    {
+      "name": "柱 7 值 31",
+      "op": "rect",
+      "params": {
+        "x": 0.7110000000000001,
+        "y": 0.6202000000000001,
+        "w": 0.052,
+        "h": 0.1798,
+        "color": "#C9C9C9"
+      }
+    },
+    {
+      "name": "数值 1",
+      "op": "text",
+      "params": {
+        "text": "16",
+        "x": 0.127,
+        "y": 0.6752,
+        "size": 0.0105,
+        "font": "arial-narrow",
+        "color": "#F2F2F2"
+      }
+    },
+    {
+      "name": "数值 2",
+      "op": "text",
+      "params": {
+        "text": "24",
+        "x": 0.225,
+        "y": 0.6288,
+        "size": 0.0105,
+        "font": "arial-narrow",
+        "color": "#F2F2F2"
+      }
+    },
+    {
+      "name": "数值 3",
+      "op": "text",
+      "params": {
+        "text": "20",
+        "x": 0.32300000000000006,
+        "y": 0.652,
+        "size": 0.0105,
+        "font": "arial-narrow",
+        "color": "#F2F2F2"
+      }
+    },
+    {
+      "name": "数值 4",
+      "op": "text",
+      "params": {
+        "text": "33",
+        "x": 0.42100000000000004,
+        "y": 0.5766,
+        "size": 0.0105,
+        "font": "arial-narrow",
+        "color": "#F2F2F2"
+      }
+    },
+    {
+      "name": "数值 5",
+      "op": "text",
+      "params": {
+        "text": "27",
+        "x": 0.519,
+        "y": 0.6114,
+        "size": 0.0105,
+        "font": "arial-narrow",
+        "color": "#F2F2F2"
+      }
+    },
+    {
+      "name": "数值 6",
+      "op": "text",
+      "params": {
+        "text": "44",
+        "x": 0.617,
+        "y": 0.5128,
+        "size": 0.0105,
+        "font": "arial-narrow",
+        "color": "#F2F2F2"
+      }
+    },
+    {
+      "name": "数值 7",
+      "op": "text",
+      "params": {
+        "text": "31",
+        "x": 0.7150000000000001,
+        "y": 0.5882000000000001,
+        "size": 0.0105,
+        "font": "arial-narrow",
+        "color": "#F2F2F2"
+      }
+    },
+    {
+      "name": "周标签 1",
+      "op": "text",
+      "params": {
+        "text": "W01",
+        "x": 0.123,
+        "y": 0.819,
+        "size": 0.0095,
+        "font": "arial-narrow",
+        "tracking": 0.1,
+        "color": "#6E6E6E"
+      }
+    },
+    {
+      "name": "周标签 2",
+      "op": "text",
+      "params": {
+        "text": "W02",
+        "x": 0.221,
+        "y": 0.819,
+        "size": 0.0095,
+        "font": "arial-narrow",
+        "tracking": 0.1,
+        "color": "#6E6E6E"
+      }
+    },
+    {
+      "name": "周标签 3",
+      "op": "text",
+      "params": {
+        "text": "W03",
+        "x": 0.31900000000000006,
+        "y": 0.819,
+        "size": 0.0095,
+        "font": "arial-narrow",
+        "tracking": 0.1,
+        "color": "#6E6E6E"
+      }
+    },
+    {
+      "name": "周标签 4",
+      "op": "text",
+      "params": {
+        "text": "W04",
+        "x": 0.41700000000000004,
+        "y": 0.819,
+        "size": 0.0095,
+        "font": "arial-narrow",
+        "tracking": 0.1,
+        "color": "#6E6E6E"
+      }
+    },
+    {
+      "name": "周标签 5",
+      "op": "text",
+      "params": {
+        "text": "W05",
+        "x": 0.515,
+        "y": 0.819,
+        "size": 0.0095,
+        "font": "arial-narrow",
+        "tracking": 0.1,
+        "color": "#6E6E6E"
+      }
+    },
+    {
+      "name": "周标签 6",
+      "op": "text",
+      "params": {
+        "text": "W06",
+        "x": 0.613,
+        "y": 0.819,
+        "size": 0.0095,
+        "font": "arial-narrow",
+        "tracking": 0.1,
+        "color": "#6E6E6E"
+      }
+    },
+    {
+      "name": "周标签 7",
+      "op": "text",
+      "params": {
+        "text": "W07",
+        "x": 0.7110000000000001,
+        "y": 0.819,
+        "size": 0.0095,
+        "font": "arial-narrow",
+        "tracking": 0.1,
+        "color": "#6E6E6E"
+      }
+    },
+    {
+      "name": "标题",
+      "op": "text",
+      "params": {
+        "text": "INDEXED VOLUME / 07 WEEKS",
+        "x": 0.1,
+        "y": 0.05,
+        "size": 0.026,
+        "font": "arial",
+        "tracking": 0.14,
+        "color": "#F2F2F2"
+      }
+    },
+    {
+      "name": "单位说明",
+      "op": "text",
+      "params": {
+        "text": "BASE 100 = W01 - ONE GRID CELL = 10 UNITS",
+        "x": 0.1,
+        "y": 0.1,
+        "size": 0.0105,
+        "font": "arial-narrow",
+        "tracking": 0.08,
+        "color": "#8A8A8A"
+      }
+    },
+    {
+      "name": "读数框",
+      "op": "roundrect",
+      "params": {
+        "x": 0.815,
+        "y": 0.15,
+        "w": 0.13,
+        "h": 0.15,
+        "r": 0.012,
+        "outline": {
+          "w": 0.0012,
+          "color": "#3B4BFF"
+        }
+      }
+    },
+    {
+      "name": "读数标签",
+      "op": "text",
+      "params": {
+        "text": "PEAK",
+        "x": 0.828,
+        "y": 0.163,
+        "size": 0.0085,
+        "font": "arial",
+        "tracking": 0.2,
+        "color": "#3B4BFF"
+      }
+    },
+    {
+      "name": "读数数值",
+      "op": "text",
+      "params": {
+        "text": "44.0",
+        "x": 0.828,
+        "y": 0.193,
+        "size": 0.032,
+        "font": "arial-bold",
+        "color": "#F2F2F2"
+      }
+    },
+    {
+      "name": "读数注",
+      "op": "text",
+      "params": {
+        "text": "W06 / +37.5% VS W01",
+        "x": 0.828,
+        "y": 0.262,
+        "size": 0.0095,
+        "font": "arial-narrow",
+        "tracking": 0.06,
+        "color": "#8A8A8A"
+      }
+    }
+  ]
+}

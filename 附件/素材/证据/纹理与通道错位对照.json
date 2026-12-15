@@ -1,0 +1,73 @@
+{
+  "files": {
+    "film_a": "帧_纹理_t100.png",
+    "film_b": "帧_纹理_t150.png",
+    "twin": "预览_01.00s.png"
+  },
+  "shape": [
+    1280,
+    720
+  ],
+  "set_shift_px": {
+    "dx": 5,
+    "bx": -5,
+    "relative": 10
+  },
+  "overall_film_vs_twin": {
+    "diff8_pct": 4.769,
+    "mae": 3.558,
+    "max": 242
+  },
+  "stability_film_t100_vs_t150": {
+    "diff8_pct": 0.0,
+    "mae": 0.0,
+    "max": 2
+  },
+  "textures": {
+    "颗粒块": {
+      "std_luma_on": 12.055,
+      "std_luma_off": 0.0,
+      "mae_vs_twin": 23.963,
+      "stability_diff8_pct": 0.0,
+      "stability_mae": 0.003
+    },
+    "半调块": {
+      "std_luma_on": 59.536,
+      "std_luma_off": 0.0,
+      "mae_vs_twin": 43.157,
+      "stability_diff8_pct": 0.0,
+      "stability_mae": 0.0
+    },
+    "扫描线块": {
+      "std_luma_on": 31.42,
+      "std_luma_off": 0.0,
+      "mae_vs_twin": 34.232,
+      "stability_diff8_pct": 0.0,
+      "stability_mae": 0.0
+    }
+  },
+  "ring": {
+    "band_mae_vs_twin": 57.903,
+    "inner_mae_vs_twin": 1.018,
+    "band_stability_mae": 0.0,
+    "inner_stability_mae": 0.0,
+    "channel_keep": {
+      "R": {
+        "mean_on": 84.7,
+        "mean_off": 236.7,
+        "keep_pct": 35.8
+      },
+      "G": {
+        "mean_on": 227.9,
+        "mean_off": 236.7,
+        "keep_pct": 96.3
+      },
+      "B": {
+        "mean_on": 82.7,
+        "mean_off": 236.7,
+        "keep_pct": 34.9
+      }
+    },
+    "ink_px": 2111
+  }
+}

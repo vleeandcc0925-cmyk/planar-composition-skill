@@ -1,0 +1,41 @@
+{
+  "多参数试探1｜param 写成 x,y｜t=0.5 对 t=2.5": {
+    "label": "多参数试探1｜param 写成 x,y｜t=0.5 对 t=2.5",
+    "recipe": "宿主探针_多参数_tween写两param_1280x720.json",
+    "canvas": [
+      640,
+      360
+    ],
+    "bitmap_px": [
+      640,
+      360
+    ],
+    "host_px": [
+      640,
+      360
+    ],
+    "accent_bitmap": {
+      "share_pct": 0.0,
+      "triple": "甲R（RGB 相对）｜容差 88.4（=距离 252.6 × k0.35）｜480 宽",
+      "tol": 88.4
+    },
+    "accent_host": {
+      "share_pct": 0.0,
+      "triple": "甲R（RGB 相对）｜容差 88.4（=距离 252.6 × k0.35）｜480 宽",
+      "tol": 88.4
+    },
+    "symmetry_bitmap": 0.993,
+    "symmetry_host": 0.993,
+    "text_span_recipe": null,
+    "text_sizes_px": [],
+    "diff": {
+      "diff_px_pct": 0.0,
+      "diff8_px_pct": 0.0,
+      "mae": 0.0,
+      "max": 0
+    },
+    "crop": null,
+    "contrast_fg_bg": 17.24,
+    "contrast_accent_bg": 3.34
+  }
+}

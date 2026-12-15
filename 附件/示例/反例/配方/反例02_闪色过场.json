@@ -1,0 +1,39 @@
+{
+ "name": "反例02 用渐变代替跳变",
+ "canvas": {
+  "w": 960,
+  "h": 540
+ },
+ "palette": {
+  "bg": "#0E0E0E",
+  "fg": "#F2F2F2",
+  "accent": "#3B4BFF"
+ },
+ "still_t": 0.0,
+ "layers": [
+  {
+   "name": "字 FLASH",
+   "op": "text",
+   "params": {
+    "text": "FLASH",
+    "size": 0.2963,
+    "x": 0.2188,
+    "y": 0.3519,
+    "font": "arial-bold",
+    "tracking": 0.0,
+    "color": "#F2F2F2"
+   }
+  },
+  {
+   "name": "强调色环",
+   "op": "ring",
+   "params": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "r": 0.2778,
+    "w": 0.0056,
+    "color": "#3B4BFF"
+   }
+  }
+ ]
+}

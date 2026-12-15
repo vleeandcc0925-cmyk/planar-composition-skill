@@ -1,0 +1,94 @@
+{
+  "name": "宿主转场镜头A：黑底·太阳（01 段的样子，太阳在 683,490、半径 120）",
+  "canvas": {
+    "w": 1920,
+    "h": 1080
+  },
+  "palette": {
+    "bg": "#0B0B0B",
+    "fg": "#F2F2F2",
+    "accent": "#2F6BFF"
+  },
+  "timeline": {
+    "fps": 24,
+    "duration": 5,
+    "fade_in": 0,
+    "fade_out": 0
+  },
+  "still_t": 0,
+  "note": "转场验证用镜头。整幅静态（没有 tween／t_in），这样转场之外的帧应当逐帧相同，量出来的变化只可能来自转场本身。太阳的位置与半径照册 9 第 33 条原文：圆心约 (683,490)、起始半径 120。",
+  "layers": [
+    {
+      "name": "方格网",
+      "op": "grid",
+      "params": {
+        "x": 0.02,
+        "y": 0.04,
+        "cols": 24,
+        "rows": 13,
+        "cw": 0.038,
+        "ch": 0.038,
+        "stroke": 0.0006,
+        "color": "#1C1C1C"
+      }
+    },
+    {
+      "name": "太阳",
+      "op": "circle",
+      "params": {
+        "cx": 0.35573,
+        "cy": 0.4537,
+        "r": 0.11111,
+        "color": "#F2F2F2"
+      }
+    },
+    {
+      "name": "太阳外环",
+      "op": "ring",
+      "params": {
+        "cx": 0.35573,
+        "cy": 0.4537,
+        "r": 0.16,
+        "w": 0.002,
+        "color": "#2F6BFF"
+      }
+    },
+    {
+      "name": "标题",
+      "op": "text",
+      "params": {
+        "text": "LAYER 3 / SUN",
+        "x": 0.06,
+        "y": 0.1,
+        "size": 0.05,
+        "font": "arial-bold",
+        "tracking": 0.04,
+        "color": "#F2F2F2"
+      }
+    },
+    {
+      "name": "右侧色块",
+      "op": "rect",
+      "params": {
+        "x": 0.72,
+        "y": 0.2,
+        "w": 0.12,
+        "h": 0.08,
+        "color": "#2F6BFF"
+      }
+    },
+    {
+      "name": "底部字幕",
+      "op": "text",
+      "params": {
+        "text": "PARENTING / CHILD / LINK / EARTH",
+        "x": 0.06,
+        "y": 0.9,
+        "size": 0.022,
+        "font": "arial-bold",
+        "tracking": 0.06,
+        "color": "#8A8A8A"
+      }
+    }
+  ]
+}

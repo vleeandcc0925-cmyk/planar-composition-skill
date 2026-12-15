@@ -1,0 +1,93 @@
+{
+  "name": "宿主转场镜头B：白底·黑太阳（02 段的样子，太阳在 960,540、半径 110）",
+  "canvas": {
+    "w": 1920,
+    "h": 1080
+  },
+  "palette": {
+    "bg": "#F2F2F2",
+    "fg": "#0B0B0B",
+    "accent": "#2F6BFF"
+  },
+  "timeline": {
+    "fps": 24,
+    "duration": 5,
+    "fade_in": 0,
+    "fade_out": 0
+  },
+  "still_t": 0,
+  "note": "转场验证用镜头，整幅静态。太阳的位置与半径照册 9 第 34 条原文的起始半径 110；圆心原文没给数值，取画面中心 (960,540)（自定，见技术页 5.10 节的出入说明）。",
+  "layers": [
+    {
+      "name": "太阳",
+      "op": "circle",
+      "params": {
+        "cx": 0.5,
+        "cy": 0.5,
+        "r": 0.10185,
+        "color": "#0B0B0B"
+      }
+    },
+    {
+      "name": "蓝放射条纹",
+      "op": "radial",
+      "params": {
+        "cx": 0.5,
+        "cy": 0.5,
+        "r0": 0.12,
+        "r1": 0.34,
+        "count": 48,
+        "w": 0.0015,
+        "color": "#2F6BFF"
+      }
+    },
+    {
+      "name": "内刻度环",
+      "op": "ring",
+      "params": {
+        "cx": 0.5,
+        "cy": 0.5,
+        "r": 0.38,
+        "w": 0.0015,
+        "color": "#0B0B0B"
+      }
+    },
+    {
+      "name": "外刻度环",
+      "op": "ring",
+      "params": {
+        "cx": 0.5,
+        "cy": 0.5,
+        "r": 0.42,
+        "w": 0.001,
+        "color": "#8A8A8A"
+      }
+    },
+    {
+      "name": "标题",
+      "op": "text",
+      "params": {
+        "text": "MOTION SPEC",
+        "x": 0.06,
+        "y": 0.1,
+        "size": 0.05,
+        "font": "arial-bold",
+        "tracking": 0.04,
+        "color": "#0B0B0B"
+      }
+    },
+    {
+      "name": "右侧小字",
+      "op": "text",
+      "params": {
+        "text": "SPIN / ORBIT / GROUP",
+        "x": 0.7,
+        "y": 0.88,
+        "size": 0.022,
+        "font": "arial-bold",
+        "tracking": 0.06,
+        "color": "#8A8A8A"
+      }
+    }
+  ]
+}

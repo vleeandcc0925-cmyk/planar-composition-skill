@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>示例9 演示封面（B7）：1920x1080 · Canvas 宿主</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #141414; overflow: hidden; }
+  canvas { display: block; }
+  #hud { position: fixed; left: 8px; top: 8px; padding: 6px 10px; display: none;
+         font: 12px/1.5 Consolas, "Courier New", monospace; color: #9A9A9A;
+         background: rgba(0,0,0,.55); border: 1px solid #333; pointer-events: none; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<div id="hud"></div>
+<script>
+// 显示列表：由 附件/技术/代码/browser_page.py 从配方翻译而来（与 SVG 那条路同一份几何）
+const DL = {"source": "示例9 演示封面（B7）：1920x1080", "canvas": [1920, 1080], "bg": "#141414", "fg": "#F2F2F2", "accent": "#3B4BFF", "still_t": 0.0, "items": [{"t": "line", "x0": 998.4000000000001, "y0": 108.0, "x1": 998.4000000000001, "y1": 626.4, "w": 0.432, "color": "#232323", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 1063.2, "y0": 108.0, "x1": 1063.2, "y1": 626.4, "w": 0.432, "color": "#232323", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 1128.0, "y0": 108.0, "x1": 1128.0, "y1": 626.4, "w": 0.432, "color": "#232323", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 1192.8000000000002, "y0": 108.0, "x1": 1192.8000000000002, "y1": 626.4, "w": 0.432, "color": "#232323", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 1257.6000000000001, "y0": 108.0, "x1": 1257.6000000000001, "y1": 626.4, "w": 0.432, "color": "#232323", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 1322.4, "y0": 108.0, "x1": 1322.4, "y1": 626.4, "w": 0.432, "color": "#232323", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 1387.2, "y0": 108.0, "x1": 1387.2, "y1": 626.4, "w": 0.432, "color": "#232323", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 1452.0, "y0": 108.0, "x1": 1452.0, "y1": 626.4, "w": 0.432, "color": "#232323", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 1516.8000000000002, "y0": 108.0, "x1": 1516.8000000000002, "y1": 626.4, "w": 0.432, "color": "#232323", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 998.4000000000001, "y0": 108.0, "x1": 1516.8000000000002, "y1": 108.0, "w": 0.432, "color": "#232323", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 998.4000000000001, "y0": 172.8, "x1": 1516.8000000000002, "y1": 172.8, "w": 0.432, "color": "#232323", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 998.4000000000001, "y0": 237.6, "x1": 1516.8000000000002, "y1": 237.6, "w": 0.432, "color": "#232323", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 998.4000000000001, "y0": 302.4, "x1": 1516.8000000000002, "y1": 302.4, "w": 0.432, "color": "#232323", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 998.4000000000001, "y0": 367.2, "x1": 1516.8000000000002, "y1": 367.2, "w": 0.432, "color": "#232323", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 998.4000000000001, "y0": 432.0, "x1": 1516.8000000000002, "y1": 432.0, "w": 0.432, "color": "#232323", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 998.4000000000001, "y0": 496.79999999999995, "x1": 1516.8000000000002, "y1": 496.79999999999995, "w": 0.432, "color": "#232323", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 998.4000000000001, "y0": 561.5999999999999, "x1": 1516.8000000000002, "y1": 561.5999999999999, "w": 0.432, "color": "#232323", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 998.4000000000001, "y0": 626.4, "x1": 1516.8000000000002, "y1": 626.4, "w": 0.432, "color": "#232323", "alpha": 1.0, "layer": "发丝网格"}, {"t": "ring", "cx": 1267.2, "cy": 561.6, "r": 432.0, "w": 2.3760000000000003, "color": "#F2F2F2", "alpha": 1.0, "layer": "主圆环"}, {"t": "ring", "cx": 1267.2, "cy": 561.6, "r": 302.40000000000003, "w": 1.512, "color": "#5A5A5A", "alpha": 1.0, "layer": "内圆环"}, {"t": "line", "x0": 297.6, "y0": 108.0, "x1": 297.6, "y1": 993.6, "w": 1.512, "color": "#4A4A4A", "alpha": 1.0, "dash": null, "layer": "垂直轴"}, {"t": "text", "chars": [{"c": "P", "x": 105.6}, {"c": "L", "x": 243.74}, {"c": "A", "x": 370.38}, {"c": "N", "x": 520.02}, {"c": "E", "x": 669.66}], "baseline": 510.0, "size": 205, "family": "Arial", "weight": 700, "italic": false, "tracking": 1.64, "color": "#F2F2F2", "alpha": 1.0, "font_role": "arial-bold", "font_file": "arialbd.ttf", "advance": 702.2, "layer": "巨字"}, {"t": "text", "chars": [{"c": "平", "x": 111.36}, {"c": "面", "x": 154.0}, {"c": "构", "x": 196.64}, {"c": "成", "x": 239.28}, {"c": " ", "x": 281.92}, {"c": "/", "x": 292.56}, {"c": " ", "x": 310.2}, {"c": "规", "x": 320.84}, {"c": "范", "x": 363.48}, {"c": "库", "x": 406.12}], "baseline": 593.4, "size": 41, "family": "Noto Sans SC", "weight": 400, "italic": false, "tracking": 1.64, "color": "#F2F2F2", "alpha": 1.0, "font_role": "hei", "font_file": "NotoSansSC-Regular.otf", "advance": 337.4, "layer": "中文副标"}, {"t": "rect", "x": 111.36, "y": 624.24, "w": 56.16, "h": 11.879999999999999, "color": "#3B4BFF", "stroke_w": 0, "stroke_color": null, "alpha": 1.0, "layer": "强调块"}, {"t": "text", "chars": [{"c": "S", "x": 111.36}, {"c": "P", "x": 126.6}, {"c": "E", "x": 141.84}, {"c": "C", "x": 157.08}, {"c": " ", "x": 173.32}, {"c": "0", "x": 181.56}, {"c": "0", "x": 194.8}, {"c": "1", "x": 208.04}, {"c": " ", "x": 221.28}, {"c": "-", "x": 229.52}, {"c": " ", "x": 238.76}, {"c": "S", "x": 247.0}, {"c": "L", "x": 262.24}, {"c": "I", "x": 275.48}, {"c": "D", "x": 283.72}, {"c": "E", "x": 299.96}, {"c": " ", "x": 315.2}, {"c": "S", "x": 323.44}, {"c": "E", "x": 338.68}, {"c": "T", "x": 353.92}], "baseline": 669.9, "size": 18, "family": "Arial", "weight": 400, "italic": false, "tracking": 3.24, "color": "#9A9A9A", "alpha": 1.0, "font_role": "arial", "font_file": "arial.ttf", "advance": 256.8, "layer": "英文副标"}, {"t": "text", "chars": [{"c": "2", "x": 111.36}, {"c": "0", "x": 117.68}, {"c": "2", "x": 124.0}, {"c": "6", "x": 130.32}, {"c": ".", "x": 136.64}, {"c": "1", "x": 140.46}, {"c": "2", "x": 146.78}, {"c": ".", "x": 153.1}, {"c": "1", "x": 156.92}, {"c": "4", "x": 163.24}, {"c": " ", "x": 169.56}, {"c": "/", "x": 173.38}, {"c": " ", "x": 177.2}, {"c": "L", "x": 181.02}, {"c": "E", "x": 187.34}, {"c": "V", "x": 194.66}, {"c": "I", "x": 201.98}], "baseline": 987.9, "size": 11, "family": "Arial", "weight": 400, "italic": false, "tracking": 1.32, "color": "#8A8A8A", "alpha": 1.0, "font_role": "arial-narrow", "font_file": "ARIALN.TTF", "advance": 94.44, "layer": "页脚"}, {"t": "text", "chars": [{"c": "0", "x": 1737.6}, {"c": "1", "x": 1743.92}, {"c": " ", "x": 1750.24}, {"c": "/", "x": 1754.06}, {"c": " ", "x": 1757.88}, {"c": "0", "x": 1761.7}, {"c": "3", "x": 1768.02}], "baseline": 987.9, "size": 11, "family": "Arial", "weight": 400, "italic": false, "tracking": 1.32, "color": "#8A8A8A", "alpha": 1.0, "font_role": "arial-narrow", "font_file": "ARIALN.TTF", "advance": 36.74, "layer": "页码"}, {"t": "line", "x0": 76.8, "y0": 59.4, "x1": 76.8, "y1": 124.2, "w": 1.728, "color": "#8A8A8A", "alpha": 1.0, "dash": null, "layer": "括线左"}, {"t": "line", "x0": 1843.1999999999998, "y0": 59.4, "x1": 1843.1999999999998, "y1": 124.2, "w": 1.728, "color": "#8A8A8A", "alpha": 1.0, "dash": null, "layer": "括线右"}], "skipped": [], "notes": [], "fonts": [{"角色": "arial-bold", "字体状态": "候选命中", "字体文件": "arialbd.ttf"}, {"角色": "hei", "字体状态": "候选命中", "字体文件": "NotoSansSC-Regular.otf"}, {"角色": "arial", "字体状态": "候选命中", "字体文件": "arial.ttf"}, {"角色": "arial-narrow", "字体状态": "候选命中", "字体文件": "ARIALN.TTF"}, {"角色": "arial-narrow", "字体状态": "候选命中", "字体文件": "ARIALN.TTF"}], "ops_supported": ["axis", "circle", "ellipse", "frame", "grid", "line", "line_group", "poly", "rect", "ring", "roundrect", "text"]};
+
+function paint(ctx) {
+  const [W, H] = DL.canvas;
+  ctx.save();
+  ctx.fillStyle = DL.bg;
+  ctx.fillRect(0, 0, W, H);
+
+  for (const it of DL.items) {
+    ctx.save();
+    ctx.globalAlpha = (it.alpha === undefined ? 1 : it.alpha);
+    switch (it.t) {
+      case 'line':
+        ctx.strokeStyle = it.color; ctx.lineWidth = it.w; ctx.lineCap = 'butt';
+        ctx.setLineDash(it.dash ? it.dash : []);
+        ctx.beginPath(); ctx.moveTo(it.x0, it.y0); ctx.lineTo(it.x1, it.y1); ctx.stroke();
+        break;
+      case 'ring':
+        ctx.strokeStyle = it.color; ctx.lineWidth = it.w;
+        ctx.beginPath(); ctx.arc(it.cx, it.cy, it.r, 0, Math.PI * 2); ctx.stroke();
+        break;
+      case 'disc':
+        ctx.fillStyle = it.color;
+        ctx.beginPath(); ctx.arc(it.cx, it.cy, it.r, 0, Math.PI * 2); ctx.fill();
+        break;
+      case 'rect':
+        if (it.color) { ctx.fillStyle = it.color; ctx.fillRect(it.x, it.y, it.w, it.h); }
+        if (it.stroke_w) {
+          ctx.strokeStyle = it.stroke_color; ctx.lineWidth = it.stroke_w;
+          ctx.strokeRect(it.x, it.y, it.w, it.h);
+        }
+        break;
+      case 'ellipse':
+        if (it.color) { ctx.fillStyle = it.color; }
+        if (it.stroke_w) { ctx.strokeStyle = it.stroke_color; ctx.lineWidth = it.stroke_w; }
+        ctx.beginPath();
+        ctx.ellipse(it.cx, it.cy, it.rx, it.ry, 0, 0, Math.PI * 2);
+        if (it.color) ctx.fill();
+        if (it.stroke_w) ctx.stroke();
+        break;
+      case 'path': {
+        const p = new Path2D(it.d);
+        if (it.color) { ctx.fillStyle = it.color; ctx.fill(p); }
+        if (it.stroke_w) {
+          ctx.strokeStyle = it.stroke_color; ctx.lineWidth = it.stroke_w;
+          ctx.lineJoin = 'round'; ctx.stroke(p);
+        }
+        break;
+      }
+      case 'text':
+        // 逐字摆位：位置由 Python 侧按位图版同一套算法算好，这里只负责画
+        ctx.fillStyle = it.color;
+        ctx.textBaseline = 'alphabetic';
+        ctx.font = (it.italic ? 'italic ' : '') + it.weight + ' ' + it.size +
+                   'px "' + it.family + '", "Microsoft YaHei", "PingFang SC", sans-serif';
+        for (const ch of it.chars) ctx.fillText(ch.c, ch.x, it.baseline);
+        break;
+    }
+    ctx.restore();
+  }
+  ctx.restore();
+}
+
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const t0 = performance.now();
+paint(ctx);
+const ms = performance.now() - t0;
+
+if (location.search.indexOf('hud') >= 0) {
+  const hud = document.getElementById('hud');
+  hud.style.display = 'block';
+  hud.textContent = DL.canvas[0] + '×' + DL.canvas[1] + '　图元 ' + DL.items.length +
+    '　跳过 ' + DL.skipped.length + '　绘制 ' + ms.toFixed(1) + ' ms';
+}
+window.__hostDl = { meta: DL, paintMs: ms };
+</script>
+</body>
+</html>

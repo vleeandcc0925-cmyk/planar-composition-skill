@@ -1,0 +1,51 @@
+{
+ "name": "反例17 墨块有灰边，底色也没推白",
+ "canvas": {
+  "w": 960,
+  "h": 540
+ },
+ "palette": {
+  "bg": "#B9B9B9",
+  "fg": "#F2F2F2",
+  "accent": "#3B4BFF"
+ },
+ "still_t": 0.0,
+ "layers": [
+  {
+   "name": "墨块左",
+   "op": "smudge",
+   "params": {
+    "scale": 0.09,
+    "floor": 0.46,
+    "gain": 0.34,
+    "region": [
+     0.06,
+     0.2,
+     0.34,
+     0.8
+    ],
+    "feather": 0.08,
+    "color": "#000000",
+    "opacity": 0.74
+   }
+  },
+  {
+   "name": "墨块右",
+   "op": "smudge",
+   "params": {
+    "scale": 0.09,
+    "floor": 0.46,
+    "gain": 0.34,
+    "region": [
+     0.66,
+     0.2,
+     0.94,
+     0.8
+    ],
+    "feather": 0.08,
+    "color": "#000000",
+    "opacity": 0.74
+   }
+  }
+ ]
+}

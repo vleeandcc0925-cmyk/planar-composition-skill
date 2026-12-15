@@ -1,0 +1,167 @@
+{
+ "name": "反例27 FALSE 用蓝、TRUE 用红，语义反了",
+ "canvas": {
+  "w": 960,
+  "h": 540
+ },
+ "palette": {
+  "bg": "#0E0E0E",
+  "fg": "#F2F2F2",
+  "accent": "#3B4BFF"
+ },
+ "still_t": 0.0,
+ "layers": [
+  {
+   "name": "行1名",
+   "op": "text",
+   "params": {
+    "text": "图层",
+    "size": 0.0481,
+    "x": 0.0833,
+    "y": 0.2037,
+    "font": "hei",
+    "tracking": 0.0,
+    "color": "#F2F2F2"
+   }
+  },
+  {
+   "name": "行1值块",
+   "op": "rect",
+   "params": {
+    "x": 0.3125,
+    "y": 0.2074,
+    "w": 0.1667,
+    "h": 0.0407,
+    "color": "#3B4BFF",
+    "alpha": 1.0
+   }
+  },
+  {
+   "name": "行1值",
+   "op": "text",
+   "params": {
+    "text": "FALSE",
+    "size": 0.0278,
+    "x": 0.3187,
+    "y": 0.213,
+    "font": "arial",
+    "tracking": 0.0,
+    "color": "#F2F2F2"
+   }
+  },
+  {
+   "name": "行2名",
+   "op": "text",
+   "params": {
+    "text": "运动",
+    "size": 0.0481,
+    "x": 0.0833,
+    "y": 0.2963,
+    "font": "hei",
+    "tracking": 0.0,
+    "color": "#F2F2F2"
+   }
+  },
+  {
+   "name": "行2值块",
+   "op": "rect",
+   "params": {
+    "x": 0.3125,
+    "y": 0.3,
+    "w": 0.1667,
+    "h": 0.0407,
+    "color": "#3B4BFF",
+    "alpha": 1.0
+   }
+  },
+  {
+   "name": "行2值",
+   "op": "text",
+   "params": {
+    "text": "FALSE",
+    "size": 0.0278,
+    "x": 0.3187,
+    "y": 0.3056,
+    "font": "arial",
+    "tracking": 0.0,
+    "color": "#F2F2F2"
+   }
+  },
+  {
+   "name": "行3名",
+   "op": "text",
+   "params": {
+    "text": "父级",
+    "size": 0.0481,
+    "x": 0.0833,
+    "y": 0.3889,
+    "font": "hei",
+    "tracking": 0.0,
+    "color": "#F2F2F2"
+   }
+  },
+  {
+   "name": "行3值块",
+   "op": "rect",
+   "params": {
+    "x": 0.3125,
+    "y": 0.3926,
+    "w": 0.1667,
+    "h": 0.0407,
+    "color": "#E93B2E",
+    "alpha": 1.0
+   }
+  },
+  {
+   "name": "行3值",
+   "op": "text",
+   "params": {
+    "text": "TRUE",
+    "size": 0.0278,
+    "x": 0.325,
+    "y": 0.3981,
+    "font": "arial",
+    "tracking": 0.0,
+    "color": "#F2F2F2"
+   }
+  },
+  {
+   "name": "行4名",
+   "op": "text",
+   "params": {
+    "text": "引力捕获",
+    "size": 0.0481,
+    "x": 0.0833,
+    "y": 0.4815,
+    "font": "hei",
+    "tracking": 0.0,
+    "color": "#F2F2F2"
+   }
+  },
+  {
+   "name": "行4值块",
+   "op": "rect",
+   "params": {
+    "x": 0.3125,
+    "y": 0.4852,
+    "w": 0.1667,
+    "h": 0.0407,
+    "color": "#E93B2E",
+    "alpha": 1.0
+   }
+  },
+  {
+   "name": "行4值",
+   "op": "text",
+   "params": {
+    "text": "TRUE",
+    "size": 0.0278,
+    "x": 0.325,
+    "y": 0.4907,
+    "font": "arial",
+    "tracking": 0.0,
+    "color": "#F2F2F2"
+   }
+  }
+ ]
+}

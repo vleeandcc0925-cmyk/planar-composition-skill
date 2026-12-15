@@ -1,0 +1,31 @@
+{
+  "name": "示例2 短片（A3）：3 秒，0.2 秒一档跳变",
+  "canvas": { "w": 1280, "h": 720 },
+  "palette": { "bg": "#0E0E0E", "fg": "#F2F2F2", "accent": "#1A1AFF" },
+  "timeline": { "fps": 24, "duration": 3.0, "fade_in": 0.0, "fade_out": 0.0 },
+  "still_t": 0.0,
+  "layers": [
+    { "name": "网格", "op": "grid",
+      "params": { "x": 0.03, "y": 0.05, "cols": 12, "rows": 7, "cw": 0.045, "ch": 0.045, "stroke": 0.0008, "color": "#262626" } },
+    { "name": "主圆", "op": "ring",
+      "params": { "cx": 0.5, "cy": 0.52, "r": 0.34, "w": 0.0024, "color": "#F2F2F2" } },
+    { "name": "垂直轴", "op": "axis",
+      "params": { "x": 0.5, "y0": 0.04, "y1": 0.96, "w": 0.0016, "color": "#5A5A5A" } },
+    { "name": "档1方块", "op": "rect",
+      "params": { "x": 0.10, "y": 0.72, "w": 0.05, "h": 0.05, "color": "#F2F2F2" }, "t_in": 0.0 },
+    { "name": "档2方块", "op": "rect",
+      "params": { "x": 0.22, "y": 0.72, "w": 0.05, "h": 0.05, "color": "#F2F2F2" }, "t_in": 0.2 },
+    { "name": "档3方块", "op": "rect",
+      "params": { "x": 0.34, "y": 0.72, "w": 0.05, "h": 0.05, "color": "#F2F2F2" }, "t_in": 0.4 },
+    { "name": "档4方块", "op": "rect",
+      "params": { "x": 0.46, "y": 0.72, "w": 0.05, "h": 0.05, "color": "#F2F2F2" }, "t_in": 0.6 },
+    { "name": "档5方块", "op": "rect",
+      "params": { "x": 0.58, "y": 0.72, "w": 0.05, "h": 0.05, "color": "#F2F2F2" }, "t_in": 0.8 },
+    { "name": "档6方块", "op": "rect",
+      "params": { "x": 0.70, "y": 0.72, "w": 0.05, "h": 0.05, "color": "#3B4BFF" }, "t_in": 1.0 },
+    { "name": "标题", "op": "text",
+      "params": { "text": "STEP 0.2S", "x": 0.06, "y": 0.14, "size": 0.13, "font": "arial-bold", "tracking": 0.02, "color": "#F2F2F2" }, "t_in": 0.0 },
+    { "name": "时间码", "op": "text",
+      "params": { "text": "00:00 / 03:00", "x": 0.06, "y": 0.86, "size": 0.022, "font": "arial-narrow", "tracking": 0.12, "color": "#8A8A8A" }, "t_in": 0.0 }
+  ]
+}

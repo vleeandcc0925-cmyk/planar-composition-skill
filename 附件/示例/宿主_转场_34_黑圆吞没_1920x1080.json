@@ -1,0 +1,47 @@
+{
+  "name": "宿主转场 34 黑圆吞没（册 9 第 34 条）",
+  "canvas": {
+    "w": 1920,
+    "h": 1080
+  },
+  "timeline": {
+    "fps": 24,
+    "duration": 1.5,
+    "fade_in": 0,
+    "fade_out": 0
+  },
+  "note": "参数逐字照册 9 表 9-C 第 34 条：半径 110 → 700，约 0.35 秒，边缘带 200–600px 的放射状模糊条纹。原文没给太阳位置，取画面中心 (960,540)（自定）；条纹长度在 200–600px 内按 3° 一格随机取（seed 见 params）。",
+  "shots": [
+    {
+      "recipe": "宿主_转场_镜头B_白底黑太阳_1920x1080.json"
+    },
+    {
+      "recipe": "宿主_转场_镜头A_黑底太阳_1920x1080.json"
+    }
+  ],
+  "transitions": [
+    {
+      "name": "黑圆吞没",
+      "type": "black_circle",
+      "t0": 0.5,
+      "dur": 0.35,
+      "from": 0,
+      "to": 1,
+      "end": "cover",
+      "params": {
+        "center": [
+          960,
+          540
+        ],
+        "r0": 110,
+        "r1": 700,
+        "len_min": 200,
+        "len_max": 600,
+        "sector_deg": 3,
+        "soft": 40,
+        "seed": 0,
+        "ease": "linear"
+      }
+    }
+  ]
+}

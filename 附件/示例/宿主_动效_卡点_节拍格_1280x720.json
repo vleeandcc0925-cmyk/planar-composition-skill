@@ -1,0 +1,121 @@
+{
+  "name": "宿主验证 卡点（节拍格 73.99 BPM／周期 0.8109 秒）：四个色块各在一个格点上屏",
+  "canvas": {
+    "w": 1280,
+    "h": 720
+  },
+  "palette": {
+    "bg": "#0E0E0E",
+    "fg": "#F2F2F2",
+    "accent": "#3B4BFF"
+  },
+  "timeline": {
+    "fps": 24,
+    "duration": 3,
+    "fade_in": 0,
+    "fade_out": 0
+  },
+  "still_t": 0,
+  "note": "v2.4 验证用配方：t_in 取的节拍格点来自 measure_beat_grid.py 对包外音频 audio.wav（视频5 拆解·过程文件，不随包）的自相关＋相位扫描，不是手填。用来验「切点落在节拍格上」这件事在成片上成不成立。",
+  "layers": [
+    {
+      "name": "网格",
+      "op": "grid",
+      "params": {
+        "x": 0.02,
+        "y": 0.05,
+        "cols": 16,
+        "rows": 9,
+        "cw": 0.038,
+        "ch": 0.038,
+        "stroke": 0.0006,
+        "color": "#242424"
+      }
+    },
+    {
+      "name": "主圆",
+      "op": "ring",
+      "params": {
+        "cx": 0.5,
+        "cy": 0.52,
+        "r": 0.3,
+        "w": 0.0016,
+        "color": "#4A4A4A"
+      }
+    },
+    {
+      "name": "标题",
+      "op": "text",
+      "params": {
+        "text": "ON BEAT 73.99",
+        "x": 0.06,
+        "y": 0.16,
+        "size": 0.085,
+        "font": "arial-bold",
+        "tracking": 0.03,
+        "color": "#F2F2F2"
+      }
+    },
+    {
+      "name": "第1格",
+      "op": "rect",
+      "params": {
+        "x": 0.12,
+        "y": 0.55,
+        "w": 0.14,
+        "h": 0.16,
+        "color": "#FF3B3B"
+      },
+      "t_in": 0.04
+    },
+    {
+      "name": "第2格",
+      "op": "rect",
+      "params": {
+        "x": 0.32,
+        "y": 0.55,
+        "w": 0.14,
+        "h": 0.16,
+        "color": "#F2F2F2"
+      },
+      "t_in": 0.851
+    },
+    {
+      "name": "第3格",
+      "op": "rect",
+      "params": {
+        "x": 0.52,
+        "y": 0.55,
+        "w": 0.14,
+        "h": 0.16,
+        "color": "#3B4BFF"
+      },
+      "t_in": 1.662
+    },
+    {
+      "name": "第4格",
+      "op": "rect",
+      "params": {
+        "x": 0.7200000000000001,
+        "y": 0.55,
+        "w": 0.14,
+        "h": 0.16,
+        "color": "#FFC400"
+      },
+      "t_in": 2.473
+    },
+    {
+      "name": "脚注",
+      "op": "text",
+      "params": {
+        "text": "CUTS AT 0.040 / 0.851 / 1.662 / 2.473 S",
+        "x": 0.06,
+        "y": 0.86,
+        "size": 0.022,
+        "font": "arial-narrow",
+        "tracking": 0.08,
+        "color": "#8A8A8A"
+      }
+    }
+  ]
+}

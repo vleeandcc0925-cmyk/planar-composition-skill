@@ -1,0 +1,41 @@
+{
+  "name": "宿主转场 37 条纹撕裂（册 9 第 37 条）",
+  "canvas": {
+    "w": 1920,
+    "h": 1080
+  },
+  "timeline": {
+    "fps": 24,
+    "duration": 2,
+    "fade_in": 0,
+    "fade_out": 0
+  },
+  "note": "参数逐字照册 9 表 9-C 第 37 条：边界是 100–150px 宽的水平条纹带，每条 1–2px 高，约 3500px/秒，0.6 秒。原文给的是区间，本片带宽取区间中值 125px（自定）；方向原文没写，取从左往右（自定）。",
+  "shots": [
+    {
+      "recipe": "宿主_转场_镜头A_黑底太阳_1920x1080.json"
+    },
+    {
+      "recipe": "宿主_转场_镜头B_白底黑太阳_1920x1080.json"
+    }
+  ],
+  "transitions": [
+    {
+      "name": "条纹撕裂",
+      "type": "stripe_tear",
+      "t0": 0.5,
+      "dur": 0.6,
+      "from": 0,
+      "to": 1,
+      "end": "cover",
+      "params": {
+        "speed": 3500,
+        "band": 125,
+        "stripe_min": 1,
+        "stripe_max": 2,
+        "dir": "ltr",
+        "seed": 0
+      }
+    }
+  ]
+}

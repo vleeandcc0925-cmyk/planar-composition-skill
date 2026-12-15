@@ -1,0 +1,141 @@
+{
+  "version": "v1.0",
+  "note": "v1.0 2026-12-14 首版：演示结论页（B7）。重跑见 bat 第 5 步。",
+  "name": "示例11 演示结论页（B7）：1920x1080",
+  "canvas": {
+    "w": 1920,
+    "h": 1080
+  },
+  "palette": {
+    "bg": "#141414",
+    "fg": "#F2F2F2",
+    "accent": "#3B4BFF"
+  },
+  "still_t": 0,
+  "accent_ref": {
+    "w": 1920,
+    "h": 1080,
+    "area": 0.04,
+    "ruler": "甲R",
+    "width": 480,
+    "date": "2026-12-14"
+  },
+  "layers": [
+    {
+      "name": "发丝网格",
+      "op": "grid",
+      "params": {
+        "x": 0.06,
+        "y": 0.7,
+        "cols": 14,
+        "rows": 5,
+        "cw": 0.06,
+        "ch": 0.06,
+        "stroke": 0.0003,
+        "color": "#1F1F1F"
+      }
+    },
+    {
+      "name": "巨字1",
+      "op": "text",
+      "params": {
+        "text": "ONE ACCENT.",
+        "x": 0.06,
+        "y": 0.28,
+        "size": 0.075,
+        "font": "arial-bold",
+        "tracking": 0.01,
+        "color": "#F2F2F2"
+      }
+    },
+    {
+      "name": "巨字2",
+      "op": "text",
+      "params": {
+        "text": "NO GRADIENT.",
+        "x": 0.06,
+        "y": 0.385,
+        "size": 0.075,
+        "font": "arial-bold",
+        "tracking": 0.01,
+        "color": "#F2F2F2"
+      }
+    },
+    {
+      "name": "强调线",
+      "op": "rect",
+      "params": {
+        "x": 0.062,
+        "y": 0.495,
+        "w": 0.2,
+        "h": 0.006,
+        "color": "#3B4BFF"
+      }
+    },
+    {
+      "name": "注1",
+      "op": "text",
+      "params": {
+        "text": "EVERY VALUE IS A FLAT FILL OR A PATTERN.",
+        "x": 0.062,
+        "y": 0.545,
+        "size": 0.016,
+        "font": "arial",
+        "tracking": 0.04,
+        "color": "#C9C9C9"
+      }
+    },
+    {
+      "name": "注2",
+      "op": "text",
+      "params": {
+        "text": "GRADIENTS ARE NOT ALLOWED, HALFTONE IS.",
+        "x": 0.062,
+        "y": 0.588,
+        "size": 0.016,
+        "font": "arial",
+        "tracking": 0.04,
+        "color": "#C9C9C9"
+      }
+    },
+    {
+      "name": "注3",
+      "op": "text",
+      "params": {
+        "text": "IF IT NEEDS A BLUR TO READ, IT IS NOT DONE.",
+        "x": 0.062,
+        "y": 0.631,
+        "size": 0.016,
+        "font": "arial",
+        "tracking": 0.04,
+        "color": "#C9C9C9"
+      }
+    },
+    {
+      "name": "页脚",
+      "op": "text",
+      "params": {
+        "text": "2026.12.14 / LEVI",
+        "x": 0.06,
+        "y": 0.935,
+        "size": 0.0105,
+        "font": "arial-narrow",
+        "tracking": 0.12,
+        "color": "#8A8A8A"
+      }
+    },
+    {
+      "name": "页码",
+      "op": "text",
+      "params": {
+        "text": "03 / 03",
+        "x": 0.905,
+        "y": 0.935,
+        "size": 0.0105,
+        "font": "arial-narrow",
+        "tracking": 0.12,
+        "color": "#8A8A8A"
+      }
+    }
+  ]
+}

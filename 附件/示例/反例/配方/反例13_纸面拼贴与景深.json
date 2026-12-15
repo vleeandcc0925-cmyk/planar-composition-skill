@@ -1,0 +1,79 @@
+{
+ "name": "反例13 三层同速、同清晰度，没有景深",
+ "canvas": {
+  "w": 960,
+  "h": 540
+ },
+ "palette": {
+  "bg": "#0E0E0E",
+  "fg": "#F2F2F2",
+  "accent": "#3B4BFF"
+ },
+ "still_t": 0.0,
+ "layers": [
+  {
+   "name": "背景字",
+   "op": "text",
+   "params": {
+    "text": "PAPER",
+    "size": 0.3704,
+    "x": 0.0312,
+    "y": 0.3333,
+    "font": "arial-bold",
+    "color": "#2E2E2E"
+   },
+   "drift": {
+    "vx": 0.25,
+    "vy": 0.0
+   }
+  },
+  {
+   "name": "中景环",
+   "op": "ring",
+   "params": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "r": 0.2407,
+    "w": 0.0056,
+    "color": "#F2F2F2"
+   },
+   "drift": {
+    "vx": 0.25,
+    "vy": 0.0
+   }
+  },
+  {
+   "name": "前景字",
+   "op": "text",
+   "params": {
+    "text": "FOREGROUND",
+    "size": 0.0741,
+    "x": 0.3438,
+    "y": 0.7778,
+    "font": "arial-bold",
+    "tracking": 0.0,
+    "color": "#F2F2F2"
+   },
+   "drift": {
+    "vx": 0.25,
+    "vy": 0.0
+   }
+  },
+  {
+   "name": "前景块",
+   "op": "roundrect",
+   "params": {
+    "x": 0.3333,
+    "y": 0.463,
+    "w": 0.5926,
+    "h": 0.2222,
+    "r": 0.0185,
+    "color": "#3B4BFF"
+   },
+   "drift": {
+    "vx": 0.25,
+    "vy": 0.0
+   }
+  }
+ ]
+}

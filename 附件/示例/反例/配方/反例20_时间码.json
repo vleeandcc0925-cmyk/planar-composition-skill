@@ -1,0 +1,53 @@
+{
+ "name": "反例20 比例字体加左对齐，两行右端对不齐",
+ "canvas": {
+  "w": 960,
+  "h": 540
+ },
+ "palette": {
+  "bg": "#0E0E0E",
+  "fg": "#F2F2F2",
+  "accent": "#3B4BFF"
+ },
+ "still_t": 0.0,
+ "layers": [
+  {
+   "name": "第1行",
+   "op": "text",
+   "params": {
+    "text": "00:07 / 03:00",
+    "size": 0.0481,
+    "x": 0.6667,
+    "y": 0.1481,
+    "font": "arial",
+    "tracking": 0.0,
+    "color": "#8A8A8A"
+   }
+  },
+  {
+   "name": "第2行",
+   "op": "text",
+   "params": {
+    "text": "01:11 / 03:00",
+    "size": 0.0481,
+    "x": 0.6667,
+    "y": 0.2259,
+    "font": "arial",
+    "tracking": 0.0,
+    "color": "#8A8A8A"
+   }
+  },
+  {
+   "name": "对齐参考框（右端）",
+   "op": "frame",
+   "params": {
+    "x": 0.6625,
+    "y": 0.1296,
+    "w": 0.5556,
+    "h": 0.1667,
+    "stroke": 0.0019,
+    "color": "#2E2E2E"
+   }
+  }
+ ]
+}

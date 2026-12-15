@@ -1,0 +1,280 @@
+{
+ "A_最小线宽": {
+  "canvas_px": [
+   1819,
+   2551
+  ],
+  "dpi": 300.0,
+  "from_recipe": [
+   {
+    "layer": "裁切框",
+    "op": "frame",
+    "stroke_param": 0.0005,
+    "stroke_px(＝参数×画高)": 1.2755,
+    "mm@300dpi": 0.108,
+    "pt@300dpi": 0.3061
+   },
+   {
+    "layer": "横标记",
+    "op": "line",
+    "stroke_param": 0.0005,
+    "stroke_px(＝参数×画高)": 1.2755,
+    "mm@300dpi": 0.108,
+    "pt@300dpi": 0.3061
+   },
+   {
+    "layer": "竖标记",
+    "op": "line",
+    "stroke_param": 0.0005,
+    "stroke_px(＝参数×画高)": 1.2755,
+    "mm@300dpi": 0.108,
+    "pt@300dpi": 0.3061
+   },
+   {
+    "layer": "横标记",
+    "op": "line",
+    "stroke_param": 0.0005,
+    "stroke_px(＝参数×画高)": 1.2755,
+    "mm@300dpi": 0.108,
+    "pt@300dpi": 0.3061
+   },
+   {
+    "layer": "竖标记",
+    "op": "line",
+    "stroke_param": 0.0005,
+    "stroke_px(＝参数×画高)": 1.2755,
+    "mm@300dpi": 0.108,
+    "pt@300dpi": 0.3061
+   },
+   {
+    "layer": "横标记",
+    "op": "line",
+    "stroke_param": 0.0005,
+    "stroke_px(＝参数×画高)": 1.2755,
+    "mm@300dpi": 0.108,
+    "pt@300dpi": 0.3061
+   },
+   {
+    "layer": "竖标记",
+    "op": "line",
+    "stroke_param": 0.0005,
+    "stroke_px(＝参数×画高)": 1.2755,
+    "mm@300dpi": 0.108,
+    "pt@300dpi": 0.3061
+   },
+   {
+    "layer": "横标记",
+    "op": "line",
+    "stroke_param": 0.0005,
+    "stroke_px(＝参数×画高)": 1.2755,
+    "mm@300dpi": 0.108,
+    "pt@300dpi": 0.3061
+   },
+   {
+    "layer": "竖标记",
+    "op": "line",
+    "stroke_param": 0.0005,
+    "stroke_px(＝参数×画高)": 1.2755,
+    "mm@300dpi": 0.108,
+    "pt@300dpi": 0.3061
+   },
+   {
+    "layer": "竖轴",
+    "op": "axis",
+    "stroke_param": 0.0006,
+    "stroke_px(＝参数×画高)": 1.5306,
+    "mm@300dpi": 0.1296,
+    "pt@300dpi": 0.3673
+   }
+  ],
+  "from_png": [
+   {
+    "probe": "裁切框左边线",
+    "row_y": 1200,
+    "x_range": [
+     20,
+     50
+    ],
+    "line_color": "#6E6E6E",
+    "effective_width_px": 1.0,
+    "mm@300dpi": 0.0847,
+    "pt@300dpi": 0.24
+   },
+   {
+    "probe": "裁切框右边线",
+    "row_y": 1200,
+    "x_range": [
+     1768,
+     1799
+    ],
+    "line_color": "#6E6E6E",
+    "effective_width_px": 1.0,
+    "mm@300dpi": 0.0847,
+    "pt@300dpi": 0.24
+   },
+   {
+    "probe": "竖轴",
+    "row_y": 1000,
+    "x_range": [
+     100,
+     130
+    ],
+    "line_color": "#4A4A4A",
+    "effective_width_px": 1.5,
+    "mm@300dpi": 0.127,
+    "pt@300dpi": 0.36
+   }
+  ],
+  "换算复核（页面第 2 节第 4 条写的建议值）": {
+   "0.15mm 折 px@300dpi": 1.772,
+   "0.15mm 折 pt": 0.425,
+   "0.5pt 折 mm": 0.1764,
+   "0.5pt 折 px@300dpi": 2.083,
+   "页面写「≈0.43pt」": 0.425,
+   "页面写「0.5pt＝0.176mm」": 0.1764
+  }
+ },
+ "B_RGB转CMYK": {
+  "file": "附件/示例/输出/示例12_印刷_A5_300dpi.png",
+  "转换方式": "PIL Image.convert(\"CMYK\")，无 ICC 描述文件",
+  "pil_version": "12.2.0",
+  "solid_reference": [
+   {
+    "hex": "#141414",
+    "cmyk_pct": [
+     92.2,
+     92.2,
+     92.2,
+     0.0
+    ],
+    "TAC_pct": 276.5,
+    "roundtrip_rgb": [
+     20,
+     20,
+     20
+    ]
+   },
+   {
+    "hex": "#303030",
+    "cmyk_pct": [
+     81.2,
+     81.2,
+     81.2,
+     0.0
+    ],
+    "TAC_pct": 243.5,
+    "roundtrip_rgb": [
+     48,
+     48,
+     48
+    ]
+   },
+   {
+    "hex": "#3B4BFF",
+    "cmyk_pct": [
+     76.9,
+     70.6,
+     0.0,
+     0.0
+    ],
+    "TAC_pct": 147.5,
+    "roundtrip_rgb": [
+     59,
+     75,
+     255
+    ]
+   }
+  ],
+  "regions": [
+   {
+    "region": "底色区（与 v1.0 同一框）",
+    "box": [
+     36,
+     51,
+     181,
+     204
+    ],
+    "cmyk_mean_pct": [
+     92.2,
+     92.2,
+     92.2,
+     0.0
+    ],
+    "TAC_pct": 276.5,
+    "K_pct": 0.0,
+    "roundtrip_mean_rgb": [
+     20.0,
+     20.0,
+     20.0
+    ],
+    "roundtrip_dE76_vs_#141414": 0.0
+   },
+   {
+    "region": "强调色块（与 v1.0 同一框）",
+    "box": [
+     1709,
+     1683,
+     1819,
+     2295
+    ],
+    "cmyk_mean_pct": [
+     76.9,
+     70.7,
+     0.5,
+     0.0
+    ],
+    "TAC_pct": 148.1,
+    "K_pct": 0.0,
+    "roundtrip_mean_rgb": [
+     58.8,
+     74.7,
+     253.7
+    ],
+    "roundtrip_dE76_vs_#3B4BFF": 0.51
+   }
+  ],
+  "L*_校验（自实现的 CIELAB 对不对，用页面已登记的两个数验）": {
+   "#141414 L*": 6.32,
+   "页面登记": 13.55,
+   "#303030 L*": 19.87,
+   "ΔL*": 13.55
+  }
+ },
+ "C_网点与网线": {
+  "halftone_layer": "半调块",
+  "cell_px(配方)": 3,
+  "angle(配方)": 45,
+  "cell_mm@300dpi": 0.254,
+  "等效网线 lpi（25.4÷cell_mm）": 100.0,
+  "页面第 2 节第 3 条那句「133–175lpi 对应 cell 1.5–1.9px」的复算": {
+   "133lpi → cell_mm": 0.191,
+   "133lpi → cell_px@300dpi": 2.256,
+   "175lpi → cell_mm": 0.1451,
+   "175lpi → cell_px@300dpi": 1.714,
+   "1.5px@300dpi → lpi": 200.0,
+   "1.9px@300dpi → lpi": 157.9
+  },
+  "from_png_fft": {
+   "box": [
+    136,
+    867,
+    791,
+    1428
+   ],
+   "crop_px": [
+    655,
+    561
+   ],
+   "peak_freq_cycles_per_px": [
+    0.23511,
+    -0.23529
+   ],
+   "peak_magnitude": 0.33263,
+   "period_px(＝1/|f|)": 3.006,
+   "period_mm@300dpi": 0.2545,
+   "等效 lpi": 99.8,
+   "angle_deg": -45.0,
+   "peak_height_vs_median": 11638.2
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "name": "反例38 只在字上撒颗粒，字里没有图",
+ "canvas": {
+  "w": 960,
+  "h": 540
+ },
+ "palette": {
+  "bg": "#0E0E0E",
+  "fg": "#F2F2F2",
+  "accent": "#3B4BFF"
+ },
+ "still_t": 0.0,
+ "layers": [
+  {
+   "name": "字（实心色加颗粒）",
+   "op": "text",
+   "params": {
+    "text": "MIRROR",
+    "size": 0.3407,
+    "x": 0.1,
+    "y": 0.3148,
+    "font": "arial-bold",
+    "color": "#3B4BFF"
+   },
+   "texture": {
+    "kind": "grain",
+    "amount": 0.5,
+    "scale": 2.0
+   }
+  }
+ ]
+}

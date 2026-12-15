@@ -1,0 +1,103 @@
+{
+  "name": "品牌 名片 90x54mm（1063 x 638）",
+  "canvas": {
+    "w": 1063,
+    "h": 638
+  },
+  "palette": {
+    "bg": "#141414",
+    "fg": "#F2F2F2",
+    "accent": "#3B4BFF"
+  },
+  "still_t": 0.0,
+  "layers": [
+    {
+      "name": "发丝网格",
+      "op": "grid",
+      "params": {
+        "x": 0.04,
+        "y": 0.1,
+        "cols": 8,
+        "rows": 6,
+        "cw": 0.06,
+        "ch": 0.06,
+        "stroke": 0.0004,
+        "color": "#2A2A2A"
+      }
+    },
+    {
+      "name": "强调竖条",
+      "op": "axis",
+      "params": {
+        "x": 0.055,
+        "y0": 0.14,
+        "y1": 0.86,
+        "w": 0.005,
+        "color": "#3B4BFF"
+      }
+    },
+    {
+      "name": "强调小方块",
+      "op": "rect",
+      "params": {
+        "x": 0.1,
+        "y": 0.22999999999999998,
+        "w": 0.045,
+        "h": 0.008,
+        "color": "#3B4BFF"
+      }
+    },
+    {
+      "name": "姓名",
+      "op": "text",
+      "params": {
+        "text": "LEVI",
+        "x": 0.1,
+        "y": 0.3,
+        "size": 0.1666131858909486,
+        "font": "arial-bold",
+        "tracking": 0.01,
+        "color": "#F2F2F2"
+      }
+    },
+    {
+      "name": "职务",
+      "op": "text",
+      "params": {
+        "text": "PLANE COMPOSITION",
+        "x": 0.1,
+        "y": 0.52,
+        "size": 0.0555377286303162,
+        "font": "arial",
+        "tracking": 0.14,
+        "color": "#8A8A8A"
+      }
+    },
+    {
+      "name": "微字",
+      "op": "text",
+      "params": {
+        "text": "SPEC 001 / 2026",
+        "x": 0.1,
+        "y": 0.66,
+        "size": 0.03887641004122134,
+        "font": "arial-narrow",
+        "tracking": 0.1,
+        "color": "#8A8A8A"
+      }
+    },
+    {
+      "name": "页脚",
+      "op": "text",
+      "params": {
+        "text": "LEVI / MIT",
+        "x": 0.1,
+        "y": 0.88,
+        "size": 0.03887641004122134,
+        "font": "arial-narrow",
+        "tracking": 0.1,
+        "color": "#8A8A8A"
+      }
+    }
+  ]
+}

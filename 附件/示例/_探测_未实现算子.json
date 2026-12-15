@@ -1,0 +1,6 @@
+{
+  "name": "探测：调用未实现的算子",
+  "canvas": { "w": 320, "h": 180 },
+  "palette": { "bg": "#000000", "fg": "#FFFFFF", "accent": "#3B4BFF" },
+  "layers": [ { "name": "通道错位", "op": "channel_shift", "params": { "dx": 4, "dy": 0 } } ]
+}

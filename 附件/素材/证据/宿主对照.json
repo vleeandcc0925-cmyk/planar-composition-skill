@@ -1,0 +1,784 @@
+{
+  "SVG 图文卡": {
+    "label": "SVG 图文卡",
+    "recipe": "配方3_图文卡_1440x1440.json",
+    "canvas": [
+      1440,
+      1440
+    ],
+    "bitmap_px": [
+      1440,
+      1440
+    ],
+    "host_px": [
+      1440,
+      1440
+    ],
+    "accent_bitmap": {
+      "share_pct": 0.192,
+      "triple": "甲R（RGB 相对）｜容差 97.5（=距离 278.7 × k0.35）｜480 宽",
+      "tol": 97.5
+    },
+    "accent_host": {
+      "share_pct": 0.191,
+      "triple": "甲R（RGB 相对）｜容差 97.5（=距离 278.7 × k0.35）｜480 宽",
+      "tol": 97.5
+    },
+    "symmetry_bitmap": 0.9484,
+    "symmetry_host": 0.9484,
+    "text_span_recipe": 8.89,
+    "text_sizes_px": [
+      43.2,
+      43.2,
+      43.2,
+      37.4,
+      37.4,
+      37.4,
+      230.4,
+      25.9
+    ],
+    "diff": {
+      "diff_px_pct": 2.294,
+      "diff8_px_pct": 1.801,
+      "mae": 1.211,
+      "max": 235
+    },
+    "contrast_fg_bg": 15.74,
+    "contrast_accent_bg": 4.24
+  },
+  "SVG 演示封面(paths)": {
+    "label": "SVG 演示封面(paths)",
+    "recipe": "配方8_演示_封面_1920x1080.json",
+    "canvas": [
+      1920,
+      1080
+    ],
+    "bitmap_px": [
+      1920,
+      1080
+    ],
+    "host_px": [
+      1920,
+      1080
+    ],
+    "accent_bitmap": {
+      "share_pct": 0.032,
+      "triple": "甲R（RGB 相对）｜容差 85.6（=距离 244.5 × k0.35）｜480 宽",
+      "tol": 85.6
+    },
+    "accent_host": {
+      "share_pct": 0.032,
+      "triple": "甲R（RGB 相对）｜容差 85.6（=距离 244.5 × k0.35）｜480 宽",
+      "tol": 85.6
+    },
+    "symmetry_bitmap": 0.9517,
+    "symmetry_host": 0.951,
+    "text_span_recipe": 18.1,
+    "text_sizes_px": [
+      205.2,
+      41.0,
+      18.4,
+      11.3,
+      11.3
+    ],
+    "diff": {
+      "diff_px_pct": 1.807,
+      "diff8_px_pct": 0.888,
+      "mae": 0.593,
+      "max": 222
+    },
+    "contrast_fg_bg": 16.46,
+    "contrast_accent_bg": 3.19
+  },
+  "SVG 演示封面(text)": {
+    "label": "SVG 演示封面(text)",
+    "recipe": "配方8_演示_封面_1920x1080.json",
+    "canvas": [
+      1920,
+      1080
+    ],
+    "bitmap_px": [
+      1920,
+      1080
+    ],
+    "host_px": [
+      1920,
+      1080
+    ],
+    "accent_bitmap": {
+      "share_pct": 0.032,
+      "triple": "甲R（RGB 相对）｜容差 85.6（=距离 244.5 × k0.35）｜480 宽",
+      "tol": 85.6
+    },
+    "accent_host": {
+      "share_pct": 0.032,
+      "triple": "甲R（RGB 相对）｜容差 85.6（=距离 244.5 × k0.35）｜480 宽",
+      "tol": 85.6
+    },
+    "symmetry_bitmap": 0.9517,
+    "symmetry_host": 0.9499,
+    "text_span_recipe": 18.1,
+    "text_sizes_px": [
+      205.2,
+      41.0,
+      18.4,
+      11.3,
+      11.3
+    ],
+    "diff": {
+      "diff_px_pct": 1.91,
+      "diff8_px_pct": 1.041,
+      "mae": 0.734,
+      "max": 222
+    },
+    "contrast_fg_bg": 16.46,
+    "contrast_accent_bg": 3.19
+  },
+  "浏览器 图文卡": {
+    "label": "浏览器 图文卡",
+    "recipe": "配方3_图文卡_1440x1440.json",
+    "canvas": [
+      1440,
+      1440
+    ],
+    "bitmap_px": [
+      1440,
+      1440
+    ],
+    "host_px": [
+      1440,
+      1440
+    ],
+    "accent_bitmap": {
+      "share_pct": 0.192,
+      "triple": "甲R（RGB 相对）｜容差 97.5（=距离 278.7 × k0.35）｜480 宽",
+      "tol": 97.5
+    },
+    "accent_host": {
+      "share_pct": 0.191,
+      "triple": "甲R（RGB 相对）｜容差 97.5（=距离 278.7 × k0.35）｜480 宽",
+      "tol": 97.5
+    },
+    "symmetry_bitmap": 0.9484,
+    "symmetry_host": 0.9475,
+    "text_span_recipe": 8.89,
+    "text_sizes_px": [
+      43.2,
+      43.2,
+      43.2,
+      37.4,
+      37.4,
+      37.4,
+      230.4,
+      25.9
+    ],
+    "diff": {
+      "diff_px_pct": 2.591,
+      "diff8_px_pct": 2.14,
+      "mae": 1.717,
+      "max": 235
+    },
+    "contrast_fg_bg": 15.74,
+    "contrast_accent_bg": 4.24
+  },
+  "浏览器 演示封面": {
+    "label": "浏览器 演示封面",
+    "recipe": "配方8_演示_封面_1920x1080.json",
+    "canvas": [
+      1920,
+      1080
+    ],
+    "bitmap_px": [
+      1920,
+      1080
+    ],
+    "host_px": [
+      1920,
+      1080
+    ],
+    "accent_bitmap": {
+      "share_pct": 0.032,
+      "triple": "甲R（RGB 相对）｜容差 85.6（=距离 244.5 × k0.35）｜480 宽",
+      "tol": 85.6
+    },
+    "accent_host": {
+      "share_pct": 0.032,
+      "triple": "甲R（RGB 相对）｜容差 85.6（=距离 244.5 × k0.35）｜480 宽",
+      "tol": 85.6
+    },
+    "symmetry_bitmap": 0.9517,
+    "symmetry_host": 0.9499,
+    "text_span_recipe": 18.1,
+    "text_sizes_px": [
+      205.2,
+      41.0,
+      18.4,
+      11.3,
+      11.3
+    ],
+    "diff": {
+      "diff_px_pct": 1.91,
+      "diff8_px_pct": 1.007,
+      "mae": 0.719,
+      "max": 222
+    },
+    "contrast_fg_bg": 16.46,
+    "contrast_accent_bg": 3.19
+  },
+  "中文行·SVG(paths)": {
+    "label": "中文行·SVG(paths)",
+    "recipe": "配方8_演示_封面_1920x1080.json",
+    "canvas": [
+      1920,
+      1080
+    ],
+    "bitmap_px": [
+      556,
+      92
+    ],
+    "host_px": [
+      556,
+      92
+    ],
+    "accent_bitmap": {
+      "share_pct": 0.258,
+      "triple": "甲R（RGB 相对）｜容差 85.6（=距离 244.5 × k0.35）｜480 宽",
+      "tol": 85.6
+    },
+    "accent_host": {
+      "share_pct": 0.129,
+      "triple": "甲R（RGB 相对）｜容差 85.6（=距离 244.5 × k0.35）｜480 宽",
+      "tol": 85.6
+    },
+    "symmetry_bitmap": 0.8887,
+    "symmetry_host": 0.89,
+    "text_span_recipe": 18.1,
+    "text_sizes_px": [
+      205.2,
+      41.0,
+      18.4,
+      11.3,
+      11.3
+    ],
+    "diff": {
+      "diff_px_pct": 5.531,
+      "diff8_px_pct": 4.164,
+      "mae": 1.634,
+      "max": 142
+    },
+    "crop": [
+      0.05,
+      0.495,
+      0.34,
+      0.58
+    ],
+    "contrast_fg_bg": 16.46,
+    "contrast_accent_bg": 3.19
+  },
+  "中文行·SVG(text)": {
+    "label": "中文行·SVG(text)",
+    "recipe": "配方8_演示_封面_1920x1080.json",
+    "canvas": [
+      1920,
+      1080
+    ],
+    "bitmap_px": [
+      556,
+      92
+    ],
+    "host_px": [
+      556,
+      92
+    ],
+    "accent_bitmap": {
+      "share_pct": 0.258,
+      "triple": "甲R（RGB 相对）｜容差 85.6（=距离 244.5 × k0.35）｜480 宽",
+      "tol": 85.6
+    },
+    "accent_host": {
+      "share_pct": 0.156,
+      "triple": "甲R（RGB 相对）｜容差 85.6（=距离 244.5 × k0.35）｜480 宽",
+      "tol": 85.6
+    },
+    "symmetry_bitmap": 0.8887,
+    "symmetry_host": 0.8785,
+    "text_span_recipe": 18.1,
+    "text_sizes_px": [
+      205.2,
+      41.0,
+      18.4,
+      11.3,
+      11.3
+    ],
+    "diff": {
+      "diff_px_pct": 7.574,
+      "diff8_px_pct": 7.022,
+      "mae": 4.567,
+      "max": 215
+    },
+    "crop": [
+      0.05,
+      0.495,
+      0.34,
+      0.58
+    ],
+    "contrast_fg_bg": 16.46,
+    "contrast_accent_bg": 3.19
+  },
+  "中文行·浏览器": {
+    "label": "中文行·浏览器",
+    "recipe": "配方8_演示_封面_1920x1080.json",
+    "canvas": [
+      1920,
+      1080
+    ],
+    "bitmap_px": [
+      556,
+      92
+    ],
+    "host_px": [
+      556,
+      92
+    ],
+    "accent_bitmap": {
+      "share_pct": 0.258,
+      "triple": "甲R（RGB 相对）｜容差 85.6（=距离 244.5 × k0.35）｜480 宽",
+      "tol": 85.6
+    },
+    "accent_host": {
+      "share_pct": 0.129,
+      "triple": "甲R（RGB 相对）｜容差 85.6（=距离 244.5 × k0.35）｜480 宽",
+      "tol": 85.6
+    },
+    "symmetry_bitmap": 0.8887,
+    "symmetry_host": 0.8761,
+    "text_span_recipe": 18.1,
+    "text_sizes_px": [
+      205.2,
+      41.0,
+      18.4,
+      11.3,
+      11.3
+    ],
+    "diff": {
+      "diff_px_pct": 7.673,
+      "diff8_px_pct": 6.582,
+      "mae": 4.397,
+      "max": 211
+    },
+    "crop": [
+      0.05,
+      0.495,
+      0.34,
+      0.58
+    ],
+    "contrast_fg_bg": 16.46,
+    "contrast_accent_bg": 3.19
+  },
+  "SVG 海报（跳过 2 层）": {
+    "label": "SVG 海报（跳过 2 层）",
+    "recipe": "配方1_海报_1920x1080.json",
+    "canvas": [
+      1920,
+      1080
+    ],
+    "bitmap_px": [
+      1920,
+      1080
+    ],
+    "host_px": [
+      1920,
+      1080
+    ],
+    "accent_bitmap": {
+      "share_pct": 4.448,
+      "triple": "甲R（RGB 相对）｜容差 85.6（=距离 244.5 × k0.35）｜480 宽",
+      "tol": 85.6
+    },
+    "accent_host": {
+      "share_pct": 2.449,
+      "triple": "甲R（RGB 相对）｜容差 85.6（=距离 244.5 × k0.35）｜480 宽",
+      "tol": 85.6
+    },
+    "symmetry_bitmap": 0.9007,
+    "symmetry_host": 0.9699,
+    "text_span_recipe": 23.08,
+    "text_sizes_px": [
+      324.0,
+      21.6,
+      14.0
+    ],
+    "diff": {
+      "diff_px_pct": 19.273,
+      "diff8_px_pct": 18.365,
+      "mae": 9.942,
+      "max": 226
+    },
+    "crop": null,
+    "contrast_fg_bg": 16.46,
+    "contrast_accent_bg": 3.19
+  },
+  "浏览器 海报（跳过 2 层）": {
+    "label": "浏览器 海报（跳过 2 层）",
+    "recipe": "配方1_海报_1920x1080.json",
+    "canvas": [
+      1920,
+      1080
+    ],
+    "bitmap_px": [
+      1920,
+      1080
+    ],
+    "host_px": [
+      1920,
+      1080
+    ],
+    "accent_bitmap": {
+      "share_pct": 4.448,
+      "triple": "甲R（RGB 相对）｜容差 85.6（=距离 244.5 × k0.35）｜480 宽",
+      "tol": 85.6
+    },
+    "accent_host": {
+      "share_pct": 2.44,
+      "triple": "甲R（RGB 相对）｜容差 85.6（=距离 244.5 × k0.35）｜480 宽",
+      "tol": 85.6
+    },
+    "symmetry_bitmap": 0.9007,
+    "symmetry_host": 0.9699,
+    "text_span_recipe": 23.08,
+    "text_sizes_px": [
+      324.0,
+      21.6,
+      14.0
+    ],
+    "diff": {
+      "diff_px_pct": 19.32,
+      "diff8_px_pct": 18.397,
+      "mae": 9.961,
+      "max": 226
+    },
+    "crop": null,
+    "contrast_fg_bg": 16.46,
+    "contrast_accent_bg": 3.19
+  },
+  "中文行·paths对text": {
+    "label": "中文行·paths对text",
+    "recipe": "配方8_演示_封面_1920x1080.json",
+    "canvas": [
+      1920,
+      1080
+    ],
+    "bitmap_px": [
+      556,
+      92
+    ],
+    "host_px": [
+      556,
+      92
+    ],
+    "accent_bitmap": null,
+    "accent_host": null,
+    "symmetry_bitmap": null,
+    "symmetry_host": null,
+    "text_span_recipe": 18.1,
+    "text_sizes_px": [
+      205.2,
+      41.0,
+      18.4,
+      11.3,
+      11.3
+    ],
+    "diff": {
+      "diff_px_pct": 6.67,
+      "diff8_px_pct": 6.422,
+      "mae": 3.691,
+      "max": 203
+    },
+    "crop": [
+      0.05,
+      0.495,
+      0.34,
+      0.58
+    ],
+    "contrast_fg_bg": 16.46,
+    "contrast_accent_bg": 3.19
+  },
+  "满配方30层·成片帧 t=0": {
+    "label": "满配方30层·成片帧 t=0",
+    "recipe": "配方7_数据可视化_同配方169_1920x1080.json",
+    "canvas": [
+      1920,
+      1080
+    ],
+    "bitmap_px": [
+      1920,
+      1080
+    ],
+    "host_px": [
+      1920,
+      1080
+    ],
+    "accent_bitmap": {
+      "share_pct": 0.745,
+      "triple": "甲R（RGB 相对）｜容差 85.6（=距离 244.5 × k0.35）｜480 宽",
+      "tol": 85.6
+    },
+    "accent_host": {
+      "share_pct": 0.745,
+      "triple": "甲R（RGB 相对）｜容差 85.6（=距离 244.5 × k0.35）｜480 宽",
+      "tol": 85.6
+    },
+    "symmetry_bitmap": 0.9527,
+    "symmetry_host": 0.9524,
+    "text_span_recipe": 3.76,
+    "text_sizes_px": [
+      11.3,
+      11.3,
+      11.3,
+      11.3,
+      11.3,
+      11.3,
+      11.3,
+      10.3,
+      10.3,
+      10.3,
+      10.3,
+      10.3,
+      10.3,
+      10.3,
+      28.1,
+      11.3,
+      9.2,
+      34.6,
+      10.3
+    ],
+    "diff": {
+      "diff_px_pct": 96.597,
+      "diff8_px_pct": 0.161,
+      "mae": 1.011,
+      "max": 109
+    },
+    "crop": null,
+    "contrast_fg_bg": 16.46,
+    "contrast_accent_bg": 3.19
+  },
+  "满配方30层·成片帧 t=2.5": {
+    "label": "满配方30层·成片帧 t=2.5",
+    "recipe": "配方7_数据可视化_同配方169_1920x1080.json",
+    "canvas": [
+      1920,
+      1080
+    ],
+    "bitmap_px": [
+      1920,
+      1080
+    ],
+    "host_px": [
+      1920,
+      1080
+    ],
+    "accent_bitmap": {
+      "share_pct": 0.745,
+      "triple": "甲R（RGB 相对）｜容差 85.6（=距离 244.5 × k0.35）｜480 宽",
+      "tol": 85.6
+    },
+    "accent_host": {
+      "share_pct": 0.745,
+      "triple": "甲R（RGB 相对）｜容差 85.6（=距离 244.5 × k0.35）｜480 宽",
+      "tol": 85.6
+    },
+    "symmetry_bitmap": 0.9527,
+    "symmetry_host": 0.9524,
+    "text_span_recipe": 3.76,
+    "text_sizes_px": [
+      11.3,
+      11.3,
+      11.3,
+      11.3,
+      11.3,
+      11.3,
+      11.3,
+      10.3,
+      10.3,
+      10.3,
+      10.3,
+      10.3,
+      10.3,
+      10.3,
+      28.1,
+      11.3,
+      9.2,
+      34.6,
+      10.3
+    ],
+    "diff": {
+      "diff_px_pct": 96.601,
+      "diff8_px_pct": 0.159,
+      "mae": 1.01,
+      "max": 109
+    },
+    "crop": null,
+    "contrast_fg_bg": 16.46,
+    "contrast_accent_bg": 3.19
+  },
+  "满配方30层·最小脚本 t=0": {
+    "label": "满配方30层·最小脚本 t=0",
+    "recipe": "配方7_数据可视化_同配方169_1920x1080.json",
+    "canvas": [
+      1920,
+      1080
+    ],
+    "bitmap_px": [
+      1920,
+      1080
+    ],
+    "host_px": [
+      960,
+      540
+    ],
+    "accent_bitmap": {
+      "share_pct": 0.745,
+      "triple": "甲R（RGB 相对）｜容差 85.6（=距离 244.5 × k0.35）｜480 宽",
+      "tol": 85.6
+    },
+    "accent_host": {
+      "share_pct": 0.745,
+      "triple": "甲R（RGB 相对）｜容差 85.6（=距离 244.5 × k0.35）｜480 宽",
+      "tol": 85.6
+    },
+    "symmetry_bitmap": 0.9527,
+    "symmetry_host": 0.9553,
+    "text_span_recipe": 3.76,
+    "text_sizes_px": [
+      11.3,
+      11.3,
+      11.3,
+      11.3,
+      11.3,
+      11.3,
+      11.3,
+      10.3,
+      10.3,
+      10.3,
+      10.3,
+      10.3,
+      10.3,
+      10.3,
+      28.1,
+      11.3,
+      9.2,
+      34.6,
+      10.3
+    ],
+    "diff": {
+      "diff_px_pct": 97.321,
+      "diff8_px_pct": 1.413,
+      "mae": 1.816,
+      "max": 236
+    },
+    "crop": null,
+    "contrast_fg_bg": 16.46,
+    "contrast_accent_bg": 3.19
+  },
+  "配方2·复现核对 t=0.10": {
+    "label": "配方2·复现核对 t=0.10",
+    "recipe": "配方2_短片_1280x720.json",
+    "canvas": [
+      1280,
+      720
+    ],
+    "bitmap_px": [
+      1280,
+      720
+    ],
+    "host_px": [
+      1280,
+      720
+    ],
+    "accent_bitmap": {
+      "share_pct": 0.0,
+      "triple": "甲R（RGB 相对）｜容差 84.6（=距离 241.6 × k0.35）｜480 宽",
+      "tol": 84.6
+    },
+    "accent_host": {
+      "share_pct": 0.0,
+      "triple": "甲R（RGB 相对）｜容差 84.6（=距离 241.6 × k0.35）｜480 宽",
+      "tol": 84.6
+    },
+    "symmetry_bitmap": 0.9709,
+    "symmetry_host": 0.9706,
+    "text_span_recipe": 5.91,
+    "text_sizes_px": [
+      93.6,
+      15.8
+    ],
+    "diff": {
+      "diff_px_pct": 98.891,
+      "diff8_px_pct": 0.005,
+      "mae": 1.009,
+      "max": 17
+    },
+    "crop": null,
+    "contrast_fg_bg": 17.24,
+    "contrast_accent_bg": 2.42
+  },
+  "满配方30层·整片首尾 t=0.10 对 t=4.90": {
+    "label": "满配方30层·整片首尾 t=0.10 对 t=4.90",
+    "recipe": "配方7_数据可视化_同配方169_1920x1080.json",
+    "canvas": [
+      1920,
+      1080
+    ],
+    "bitmap_px": [
+      1920,
+      1080
+    ],
+    "host_px": [
+      1920,
+      1080
+    ],
+    "accent_bitmap": {
+      "share_pct": 0.745,
+      "triple": "甲R（RGB 相对）｜容差 85.6（=距离 244.5 × k0.35）｜480 宽",
+      "tol": 85.6
+    },
+    "accent_host": {
+      "share_pct": 0.745,
+      "triple": "甲R（RGB 相对）｜容差 85.6（=距离 244.5 × k0.35）｜480 宽",
+      "tol": 85.6
+    },
+    "symmetry_bitmap": 0.9524,
+    "symmetry_host": 0.9524,
+    "text_span_recipe": 3.76,
+    "text_sizes_px": [
+      11.3,
+      11.3,
+      11.3,
+      11.3,
+      11.3,
+      11.3,
+      11.3,
+      10.3,
+      10.3,
+      10.3,
+      10.3,
+      10.3,
+      10.3,
+      10.3,
+      28.1,
+      11.3,
+      9.2,
+      34.6,
+      10.3
+    ],
+    "diff": {
+      "diff_px_pct": 0.011,
+      "diff8_px_pct": 0.0,
+      "mae": 0.0,
+      "max": 48
+    },
+    "crop": null,
+    "contrast_fg_bg": 16.46,
+    "contrast_accent_bg": 3.19
+  }
+}

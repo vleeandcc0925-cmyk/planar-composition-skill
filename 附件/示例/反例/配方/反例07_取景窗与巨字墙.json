@@ -1,0 +1,74 @@
+{
+ "name": "反例07 视差两层同速，等于没有视差",
+ "canvas": {
+  "w": 960,
+  "h": 540
+ },
+ "palette": {
+  "bg": "#0E0E0E",
+  "fg": "#F2F2F2",
+  "accent": "#3B4BFF"
+ },
+ "still_t": 0.0,
+ "layers": [
+  {
+   "name": "背景巨字",
+   "op": "text",
+   "params": {
+    "text": "PARALLAX",
+    "size": 0.3407,
+    "x": 0.0208,
+    "y": 0.3333,
+    "font": "arial-bold",
+    "color": "#6E6E6E"
+   },
+   "tween": [
+    {
+     "param": "x",
+     "from": 0.0208,
+     "to": 0.1406,
+     "t0": 0.0,
+     "t1": 1.0,
+     "ease": "linear"
+    }
+   ]
+  },
+  {
+   "name": "取景窗",
+   "op": "roundrect",
+   "params": {
+    "x": 0.1562,
+    "y": 0.2222,
+    "w": 0.7037,
+    "h": 0.5556,
+    "r": 0.0741,
+    "outline": {
+     "w": 0.0056,
+     "color": "#F2F2F2"
+    }
+   },
+   "tween": [
+    {
+     "param": "x",
+     "from": 0.1562,
+     "to": 0.276,
+     "t0": 0.0,
+     "t1": 1.0,
+     "ease": "linear"
+    }
+   ]
+  },
+  {
+   "name": "窗内占位条",
+   "op": "rect",
+   "params": {
+    "x": 0.1688,
+    "y": 0.2444,
+    "w": 0.0148,
+    "h": 0.5111,
+    "color": "#3A3A3A",
+    "alpha": 1.0
+   }
+  }
+ ]
+}

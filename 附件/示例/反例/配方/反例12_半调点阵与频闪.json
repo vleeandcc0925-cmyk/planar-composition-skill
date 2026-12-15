@@ -1,0 +1,31 @@
+{
+ "name": "反例12 点太密，糊成一片灰",
+ "canvas": {
+  "w": 960,
+  "h": 540
+ },
+ "palette": {
+  "bg": "#0E0E0E",
+  "fg": "#F2F2F2",
+  "accent": "#3B4BFF"
+ },
+ "still_t": 0.0,
+ "layers": [
+  {
+   "name": "半调圆",
+   "op": "circle",
+   "params": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "r": 0.3,
+    "color": "#F2F2F2"
+   },
+   "texture": {
+    "kind": "halftone",
+    "cell": 2,
+    "angle": 45.0,
+    "amount": 0.6
+   }
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "name": "反例18 最高亮度远超 25%，失去暗调",
+ "canvas": {
+  "w": 960,
+  "h": 540
+ },
+ "palette": {
+  "bg": "#101018",
+  "fg": "#F2F2F2",
+  "accent": "#3B4BFF"
+ },
+ "still_t": 0.0,
+ "layers": [
+  {
+   "name": "亮字",
+   "op": "text",
+   "params": {
+    "text": "REPLAY",
+    "size": 0.3407,
+    "x": 0.125,
+    "y": 0.2778,
+    "font": "arial-bold",
+    "tracking": 0.0,
+    "color": "#F2F2F2"
+   }
+  },
+  {
+   "name": "亮块",
+   "op": "rect",
+   "params": {
+    "x": 0.125,
+    "y": 0.7037,
+    "w": 1.3333,
+    "h": 0.1667,
+    "color": "#C9C9C9",
+    "alpha": 1.0
+   }
+  }
+ ]
+}

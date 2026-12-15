@@ -1,0 +1,44 @@
+{
+ "name": "反例01 整体缩放，线宽与扫描线一起变粗",
+ "canvas": {
+  "w": 960,
+  "h": 540
+ },
+ "palette": {
+  "bg": "#0E0E0E",
+  "fg": "#F2F2F2",
+  "accent": "#3B4BFF"
+ },
+ "still_t": 0.0,
+ "layers": [
+  {
+   "name": "巨型字加扫描线",
+   "op": "text",
+   "params": {
+    "text": "RUN",
+    "size": 0.4407,
+    "x": 0.0208,
+    "y": 0.2593,
+    "font": "arial-bold",
+    "color": "#F2F2F2"
+   },
+   "texture": {
+    "kind": "scanlines",
+    "period": 3,
+    "amount": 0.4
+   }
+  },
+  {
+   "name": "线框",
+   "op": "frame",
+   "params": {
+    "x": 0.0292,
+    "y": 0.0481,
+    "w": 1.6741,
+    "h": 0.9037,
+    "stroke": 0.0041,
+    "color": "#F2F2F2"
+   }
+  }
+ ]
+}

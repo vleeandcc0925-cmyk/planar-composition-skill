@@ -1,0 +1,69 @@
+{
+ "name": "反例08 只对菱形那一层反相，整幅没反",
+ "canvas": {
+  "w": 960,
+  "h": 540
+ },
+ "palette": {
+  "bg": "#0E0E0E",
+  "fg": "#F2F2F2",
+  "accent": "#3B4BFF"
+ },
+ "still_t": 0.0,
+ "layers": [
+  {
+   "name": "底字",
+   "op": "text",
+   "params": {
+    "text": "PARENTING",
+    "size": 0.1778,
+    "x": 0.1562,
+    "y": 0.2037,
+    "font": "arial-bold",
+    "tracking": 0.0,
+    "color": "#4A4A4A"
+   }
+  },
+  {
+   "name": "菱形（被单独反相）",
+   "op": "poly",
+   "params": {
+    "points": [
+     [
+      0.5,
+      0.2907
+     ],
+     [
+      0.7,
+      0.5
+     ],
+     [
+      0.5,
+      0.7093
+     ],
+     [
+      0.3,
+      0.5
+     ]
+    ],
+    "color": "#3B4BFF"
+   },
+   "fx": {
+    "invert": {}
+   }
+  },
+  {
+   "name": "菱形内字",
+   "op": "text",
+   "params": {
+    "text": "INVERT",
+    "size": 0.1,
+    "x": 0.4208,
+    "y": 0.4556,
+    "font": "arial-bold",
+    "tracking": 0.0,
+    "color": "#F2F2F2"
+   }
+  }
+ ]
+}

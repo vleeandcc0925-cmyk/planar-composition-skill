@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <rect width="1440" height="900" fill="#141414"/>
+  <defs>
+    <pattern id="hair" width="54" height="54" patternUnits="userSpaceOnUse">
+      <path d="M54 0H0V54" fill="none" stroke="#F2F2F2" stroke-opacity="0.10" stroke-width="1"/>
+    </pattern>
+    <pattern id="main" width="216" height="216" patternUnits="userSpaceOnUse">
+      <path d="M216 0H0V216" fill="none" stroke="#F2F2F2" stroke-opacity="0.22" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect x="60" y="56" width="864" height="468" fill="url(#hair)"/>
+  <rect x="60" y="56" width="864" height="468" fill="url(#main)"/>
+  <circle cx="630" cy="450" r="330" fill="none" stroke="#F2F2F2" stroke-width="1.5"/>
+  <line x1="630" y1="40" x2="630" y2="860" stroke="#F2F2F2" stroke-opacity="0.35" stroke-width="1"/>
+  <rect x="62" y="180" width="196" height="34" fill="#3B4BFF"/>
+  <text x="76" y="203" font-family="Arial" font-size="13" letter-spacing="2" fill="#FFFFFF">PLANE / SVG</text>
+  <text x="62" y="380" font-family="Arial" font-size="150" font-weight="700" fill="#F2F2F2">FORM</text>
+  <text x="62" y="520" font-family="Arial" font-size="150" font-weight="700" fill="#F2F2F2">VECTOR</text>
+  <text x="62" y="600" font-family="Arial" font-size="16" fill="#C9C9C9">同一份骨架的矢量版：网格、主圆、垂直轴、强调色条。</text>
+  <text x="62" y="828" font-family="Arial" font-size="12" letter-spacing="2" fill="#8A8A8A">1440 x 900 / SVG 1.1 / 1px HAIRLINE</text>
+</svg>

@@ -1,0 +1,66 @@
+{
+ "name": "反例21 边框四角没缺口、标签与参数同字号",
+ "canvas": {
+  "w": 960,
+  "h": 540
+ },
+ "palette": {
+  "bg": "#0E0E0E",
+  "fg": "#F2F2F2",
+  "accent": "#3B4BFF"
+ },
+ "still_t": 0.0,
+ "layers": [
+  {
+   "name": "参数框（四角完整）",
+   "op": "frame",
+   "params": {
+    "x": 0.6208,
+    "y": 0.1037,
+    "w": 0.5556,
+    "h": 0.1889,
+    "stroke": 0.0026,
+    "color": "#F2F2F2"
+   }
+  },
+  {
+   "name": "英文标签",
+   "op": "text",
+   "params": {
+    "text": "GRAVITY",
+    "size": 0.0296,
+    "x": 0.6375,
+    "y": 0.1259,
+    "font": "arial",
+    "tracking": 0.0,
+    "color": "#9A9A9A"
+   }
+  },
+  {
+   "name": "中文名（与参数同字号）",
+   "op": "text",
+   "params": {
+    "text": "引力",
+    "size": 0.0333,
+    "x": 0.6375,
+    "y": 0.1704,
+    "font": "hei",
+    "tracking": 0.0,
+    "color": "#F2F2F2"
+   }
+  },
+  {
+   "name": "参数行",
+   "op": "text",
+   "params": {
+    "text": "G = 0.42",
+    "size": 0.0333,
+    "x": 0.6375,
+    "y": 0.2222,
+    "font": "arial",
+    "tracking": 0.0,
+    "color": "#F2F2F2"
+   }
+  }
+ ]
+}

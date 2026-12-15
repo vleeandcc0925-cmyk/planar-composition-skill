@@ -1,0 +1,193 @@
+{
+  "films": {
+    "linear": {
+      "file": "宿主_动效_连续运动_线性_24fps_3秒.mp4",
+      "container": {
+        "px": [
+          1280,
+          720
+        ],
+        "fps": 24.0,
+        "frames": 72,
+        "duration_s": 3.0,
+        "codec": "h264",
+        "bytes": 47908
+      },
+      "steps_px": {
+        "n": 48,
+        "min": 15.23,
+        "max": 16.9,
+        "mean": 16.02,
+        "std": 0.22
+      },
+      "x_at": {
+        "0.5": 0.1449,
+        "1.0": 0.2949,
+        "1.5": 0.4449,
+        "2.0": 0.5949,
+        "2.5": 0.7457
+      },
+      "net_travel_px": 769.02,
+      "y_span_px": 2.23,
+      "fit_residual_px": {
+        "linear": 1.3,
+        "in": 125.32,
+        "out": 126.38,
+        "inout": 96.02
+      },
+      "best_curve": "linear",
+      "adjacent": {
+        "n_pairs": 49,
+        "d8_min": 0.345,
+        "d8_max": 1.081,
+        "d8_mean": 0.591
+      }
+    },
+    "in": {
+      "file": "宿主_动效_连续运动_in_24fps_3秒.mp4",
+      "container": {
+        "px": [
+          1280,
+          720
+        ],
+        "fps": 24.0,
+        "frames": 72,
+        "duration_s": 3.0,
+        "codec": "h264",
+        "bytes": 50653
+      },
+      "steps_px": {
+        "n": 48,
+        "min": 0.0,
+        "max": 32.77,
+        "mean": 16.02,
+        "std": 9.29
+      },
+      "x_at": {
+        "0.5": 0.1449,
+        "1.0": 0.1824,
+        "1.5": 0.2949,
+        "2.0": 0.4824,
+        "2.5": 0.7457
+      },
+      "net_travel_px": 769.02,
+      "y_span_px": 1.8,
+      "fit_residual_px": {
+        "linear": 126.23,
+        "in": 0.89,
+        "out": 251.56,
+        "inout": 130.31
+      },
+      "best_curve": "in",
+      "adjacent": {
+        "n_pairs": 49,
+        "d8_min": 0.313,
+        "d8_max": 1.212,
+        "d8_mean": 0.593
+      },
+      "vs_baseline": {
+        "max_dx_px": 192.0,
+        "at_t": 1.458
+      }
+    },
+    "out": {
+      "file": "宿主_动效_连续运动_out_24fps_3秒.mp4",
+      "container": {
+        "px": [
+          1280,
+          720
+        ],
+        "fps": 24.0,
+        "frames": 72,
+        "duration_s": 3.0,
+        "codec": "h264",
+        "bytes": 49834
+      },
+      "steps_px": {
+        "n": 48,
+        "min": 0.0,
+        "max": 32.0,
+        "mean": 16.02,
+        "std": 9.23
+      },
+      "x_at": {
+        "0.5": 0.1449,
+        "1.0": 0.4074,
+        "1.5": 0.5949,
+        "2.0": 0.7069,
+        "2.5": 0.7457
+      },
+      "net_travel_px": 769.02,
+      "y_span_px": 2.23,
+      "fit_residual_px": {
+        "linear": 125.33,
+        "in": 250.67,
+        "out": 1.94,
+        "inout": 130.18
+      },
+      "best_curve": "out",
+      "adjacent": {
+        "n_pairs": 49,
+        "d8_min": 0.264,
+        "d8_max": 1.042,
+        "d8_mean": 0.589
+      },
+      "vs_baseline": {
+        "max_dx_px": 192.0,
+        "at_t": 1.542
+      }
+    },
+    "inout": {
+      "file": "宿主_动效_连续运动_缓动_24fps_3秒.mp4",
+      "container": {
+        "px": [
+          1280,
+          720
+        ],
+        "fps": 24.0,
+        "frames": 72,
+        "duration_s": 3.0,
+        "codec": "h264",
+        "bytes": 49008
+      },
+      "steps_px": {
+        "n": 48,
+        "min": 0.0,
+        "max": 32.0,
+        "mean": 16.02,
+        "std": 9.28
+      },
+      "x_at": {
+        "0.5": 0.1449,
+        "1.0": 0.2199,
+        "1.5": 0.4449,
+        "2.0": 0.6693,
+        "2.5": 0.7457
+      },
+      "net_travel_px": 769.02,
+      "y_span_px": 2.38,
+      "fit_residual_px": {
+        "linear": 96.2,
+        "in": 131.45,
+        "out": 131.59,
+        "inout": 1.7
+      },
+      "best_curve": "inout",
+      "adjacent": {
+        "n_pairs": 49,
+        "d8_min": 0.346,
+        "d8_max": 0.969,
+        "d8_mean": 0.583
+      },
+      "vs_baseline": {
+        "max_dx_px": 96.0,
+        "at_t": 1.042
+      }
+    }
+  },
+  "baseline": "linear",
+  "window": [
+    0.5,
+    2.5
+  ]
+}

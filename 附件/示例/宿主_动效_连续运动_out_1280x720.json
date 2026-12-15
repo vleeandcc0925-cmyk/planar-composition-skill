@@ -1,0 +1,192 @@
+{
+  "name": "宿主验证 连续运动与缓动（慢停 out）：3 秒，位移 0.5→2.5 秒连续插值",
+  "canvas": {
+    "w": 1280,
+    "h": 720
+  },
+  "palette": {
+    "bg": "#0E0E0E",
+    "fg": "#F2F2F2",
+    "accent": "#3B4BFF"
+  },
+  "timeline": {
+    "fps": 24,
+    "duration": 3,
+    "fade_in": 0,
+    "fade_out": 0
+  },
+  "still_t": 0,
+  "note": "v2.4 验证用配方：与「线性／缓动 inout」两份同一套 10 层，只把滑块那条 tween 的 ease 换成 out。",
+  "layers": [
+    {
+      "name": "网格",
+      "op": "grid",
+      "params": {
+        "x": 0.02,
+        "y": 0.04,
+        "cols": 16,
+        "rows": 9,
+        "cw": 0.038,
+        "ch": 0.038,
+        "stroke": 0.0006,
+        "color": "#242424"
+      }
+    },
+    {
+      "name": "主圆",
+      "op": "ring",
+      "params": {
+        "cx": 0.5,
+        "cy": 0.52,
+        "r": 0.3,
+        "w": 0.0016,
+        "color": "#4A4A4A"
+      }
+    },
+    {
+      "name": "垂直轴",
+      "op": "axis",
+      "params": {
+        "x": 0.5,
+        "y0": 0.05,
+        "y1": 0.95,
+        "w": 0.0012,
+        "color": "#3A3A3A"
+      }
+    },
+    {
+      "name": "标题",
+      "op": "text",
+      "params": {
+        "text": "MOTION TEST",
+        "x": 0.06,
+        "y": 0.215,
+        "size": 0.085,
+        "font": "arial-bold",
+        "tracking": 0.03,
+        "color": "#F2F2F2"
+      },
+      "tween": [
+        {
+          "param": "y",
+          "from": 0.235,
+          "to": 0.155,
+          "t0": 0.2,
+          "t1": 1.2,
+          "ease": "out"
+        }
+      ]
+    },
+    {
+      "name": "滑块",
+      "op": "rect",
+      "params": {
+        "x": 0.12,
+        "y": 0.34,
+        "w": 0.09,
+        "h": 0.055,
+        "color": "#FF3B3B"
+      },
+      "tween": [
+        {
+          "param": "x",
+          "from": 0.12,
+          "to": 0.72,
+          "t0": 0.5,
+          "t1": 2.5,
+          "ease": "out"
+        }
+      ]
+    },
+    {
+      "name": "缩放块",
+      "op": "rect",
+      "params": {
+        "x": 0.12,
+        "y": 0.46,
+        "w": 0.04,
+        "h": 0.05,
+        "color": "#F2F2F2"
+      },
+      "tween": [
+        {
+          "param": "w",
+          "from": 0.04,
+          "to": 0.22,
+          "t0": 0.5,
+          "t1": 2.5,
+          "ease": "inout"
+        }
+      ]
+    },
+    {
+      "name": "淡入块",
+      "op": "rect",
+      "params": {
+        "x": 0.12,
+        "y": 0.6,
+        "w": 0.14,
+        "h": 0.05,
+        "color": "#FFC400"
+      },
+      "t_in": 2,
+      "reveal": {
+        "mode": "fade",
+        "dur": 0.7
+      }
+    },
+    {
+      "name": "擦入条",
+      "op": "rect",
+      "params": {
+        "x": 0.12,
+        "y": 0.7,
+        "w": 0.3,
+        "h": 0.03,
+        "color": "#3B4BFF"
+      },
+      "t_in": 2,
+      "reveal": {
+        "mode": "wipe",
+        "dur": 0.7,
+        "from": "left",
+        "soft": 0.06
+      }
+    },
+    {
+      "name": "漂移圆",
+      "op": "ring",
+      "params": {
+        "cx": 0.3,
+        "cy": 0.86,
+        "r": 0.045,
+        "w": 0.0045,
+        "color": "#00C46A"
+      },
+      "drift": {
+        "vx": 0.06,
+        "vy": 0
+      }
+    },
+    {
+      "name": "点列",
+      "op": "dot_chain",
+      "params": {
+        "count": 12,
+        "arc": {
+          "cx": 0.72,
+          "cy": 0.55,
+          "r": 0.16,
+          "a0": 200,
+          "a1": 340
+        },
+        "size0": 0.03,
+        "size1": 0.008,
+        "t0": 0.1,
+        "interval": 0.1,
+        "pop": 0.25,
+        "color": "#E040FB"
+      }
+    }
+  ]
+}

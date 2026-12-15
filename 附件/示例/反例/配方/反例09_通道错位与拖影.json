@@ -1,0 +1,60 @@
+{
+ "name": "反例09 只在单层错位，且绿通道也动了",
+ "canvas": {
+  "w": 960,
+  "h": 540
+ },
+ "palette": {
+  "bg": "#0E0E0E",
+  "fg": "#F2F2F2",
+  "accent": "#3B4BFF"
+ },
+ "still_t": 0.0,
+ "layers": [
+  {
+   "name": "网格",
+   "op": "grid",
+   "params": {
+    "x": 0.0417,
+    "y": 0.0741,
+    "cols": 9,
+    "rows": 5,
+    "cw": 0.1852,
+    "ch": 0.1852,
+    "stroke": 0.0019,
+    "color": "#242424"
+   }
+  },
+  {
+   "name": "卡片（单层错位）",
+   "op": "roundrect",
+   "params": {
+    "x": 0.3125,
+    "y": 0.3519,
+    "w": 0.6667,
+    "h": 0.2963,
+    "r": 0.0185,
+    "color": "#3B4BFF"
+   },
+   "fx": {
+    "channel_shift": {
+     "dx": 0.012,
+     "gx": -0.009
+    }
+   }
+  },
+  {
+   "name": "字",
+   "op": "text",
+   "params": {
+    "text": "CHANNEL",
+    "size": 0.1148,
+    "x": 0.3542,
+    "y": 0.4444,
+    "font": "arial-bold",
+    "tracking": 0.0,
+    "color": "#F2F2F2"
+   }
+  }
+ ]
+}

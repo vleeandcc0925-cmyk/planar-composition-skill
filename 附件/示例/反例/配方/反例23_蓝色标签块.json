@@ -1,0 +1,52 @@
+{
+ "name": "反例23 深蓝底上压蓝块，圆角变胶囊",
+ "canvas": {
+  "w": 960,
+  "h": 540
+ },
+ "palette": {
+  "bg": "#0E0E0E",
+  "fg": "#F2F2F2",
+  "accent": "#3B4BFF"
+ },
+ "still_t": 0.0,
+ "layers": [
+  {
+   "name": "深蓝底",
+   "op": "rect",
+   "params": {
+    "x": 0.0,
+    "y": 0.0,
+    "w": 1.7778,
+    "h": 1.0,
+    "color": "#1B2BB0",
+    "alpha": 1.0
+   }
+  },
+  {
+   "name": "标签（胶囊圆角）",
+   "op": "roundrect",
+   "params": {
+    "x": 0.3125,
+    "y": 0.437,
+    "w": 0.5556,
+    "h": 0.1444,
+    "r": 0.0722,
+    "color": "#3B4BFF"
+   }
+  },
+  {
+   "name": "标签字",
+   "op": "text",
+   "params": {
+    "text": "引力 GRAVITY",
+    "size": 0.0556,
+    "x": 0.3646,
+    "y": 0.4778,
+    "font": "hei",
+    "tracking": 0.0,
+    "color": "#F2F2F2"
+   }
+  }
+ ]
+}

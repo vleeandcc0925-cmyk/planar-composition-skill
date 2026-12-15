@@ -1,0 +1,52 @@
+{
+  "name": "示例16-18 品牌令牌 v2：字号按物理单位（mm）",
+  "version": "v1.0",
+  "date": "2026-12-14",
+  "note": "改成 mm + 每件物料 dpi，生成时换算成像素；三件物料主字物理尺寸一致。",
+  "palette": {
+    "bg": "#141414",
+    "fg": "#F2F2F2",
+    "accent": "#3B4BFF",
+    "secondary": "#8A8A8A",
+    "hairline": "#2A2A2A"
+  },
+  "type": {
+    "mode": "mm",
+    "display_mm": 9,
+    "role_mm": 3,
+    "micro_mm": 2.1
+  },
+  "dpi": 300,
+  "materials": [
+    {
+      "key": "名片",
+      "label": "名片 90x54mm",
+      "w": 1063,
+      "h": 638,
+      "nameY": 0.3,
+      "roleY": 0.52,
+      "microY": 0.66,
+      "no": 16
+    },
+    {
+      "key": "头像",
+      "label": "头像 1080x1080",
+      "w": 1080,
+      "h": 1080,
+      "nameY": 0.42,
+      "roleY": 0.6,
+      "microY": 0.72,
+      "no": 17
+    },
+    {
+      "key": "横幅",
+      "label": "横幅 1400x400",
+      "w": 1400,
+      "h": 400,
+      "nameY": 0.2,
+      "roleY": 0.54,
+      "microY": 0.72,
+      "no": 18
+    }
+  ]
+}

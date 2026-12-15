@@ -1,0 +1,53 @@
+{
+ "name": "反例37 单条硬直边界：没有水平条纹带",
+ "canvas": {
+  "w": 960,
+  "h": 540
+ },
+ "palette": {
+  "bg": "#0E0E0E",
+  "fg": "#F2F2F2",
+  "accent": "#3B4BFF"
+ },
+ "still_t": 0.0,
+ "layers": [
+  {
+   "name": "旧画面字",
+   "op": "text",
+   "params": {
+    "text": "OLD FRAME",
+    "size": 0.0778,
+    "x": 0.0938,
+    "y": 0.463,
+    "font": "arial-bold",
+    "tracking": 0.0,
+    "color": "#3A3A3A"
+   }
+  },
+  {
+   "name": "旧画面环",
+   "op": "ring",
+   "params": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "r": 0.2778,
+    "w": 0.0046,
+    "color": "#3A3A3A"
+   }
+  },
+  {
+   "name": "白区（单条硬边）",
+   "op": "clip",
+   "params": {
+    "color": "#F2F2F2",
+    "shape": {
+     "type": "rect",
+     "x": 0.5813,
+     "y": 0.0,
+     "w": 0.7444,
+     "h": 1.0
+    }
+   }
+  }
+ ]
+}

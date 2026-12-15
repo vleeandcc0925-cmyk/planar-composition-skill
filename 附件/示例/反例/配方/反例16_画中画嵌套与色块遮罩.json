@@ -1,0 +1,140 @@
+{
+ "name": "反例16 递归 5 层，中心糊成一团",
+ "canvas": {
+  "w": 960,
+  "h": 540
+ },
+ "palette": {
+  "bg": "#0E0E0E",
+  "fg": "#F2F2F2",
+  "accent": "#3B4BFF"
+ },
+ "still_t": 0.0,
+ "layers": [
+  {
+   "name": "第1层",
+   "op": "roundrect",
+   "params": {
+    "x": 0.3125,
+    "y": 0.3704,
+    "w": 0.6667,
+    "h": 0.2593,
+    "r": 0.0148,
+    "color": "#F2F2F2"
+   }
+  },
+  {
+   "name": "第1层字",
+   "op": "text",
+   "params": {
+    "text": "NEST",
+    "size": 0.0815,
+    "x": 0.3333,
+    "y": 0.4296,
+    "font": "arial-bold",
+    "tracking": 0.0,
+    "color": "#141414"
+   }
+  },
+  {
+   "name": "第2层",
+   "op": "roundrect",
+   "params": {
+    "x": 0.4062,
+    "y": 0.4537,
+    "w": 0.3333,
+    "h": 0.1296,
+    "r": 0.0111,
+    "color": "#141414"
+   }
+  },
+  {
+   "name": "第2层字",
+   "op": "text",
+   "params": {
+    "text": "NEST",
+    "size": 0.0407,
+    "x": 0.4167,
+    "y": 0.4852,
+    "font": "arial-bold",
+    "tracking": 0.0,
+    "color": "#F2F2F2"
+   }
+  },
+  {
+   "name": "第3层",
+   "op": "roundrect",
+   "params": {
+    "x": 0.4531,
+    "y": 0.4944,
+    "w": 0.1667,
+    "h": 0.0648,
+    "r": 0.0074,
+    "color": "#F2F2F2"
+   }
+  },
+  {
+   "name": "第3层字",
+   "op": "text",
+   "params": {
+    "text": "NEST",
+    "size": 0.0204,
+    "x": 0.4583,
+    "y": 0.5074,
+    "font": "arial-bold",
+    "tracking": 0.0,
+    "color": "#141414"
+   }
+  },
+  {
+   "name": "第4层",
+   "op": "roundrect",
+   "params": {
+    "x": 0.476,
+    "y": 0.5148,
+    "w": 0.0833,
+    "h": 0.0333,
+    "r": 0.0056,
+    "color": "#141414"
+   }
+  },
+  {
+   "name": "第4层字",
+   "op": "text",
+   "params": {
+    "text": "NEST",
+    "size": 0.0111,
+    "x": 0.4781,
+    "y": 0.5222,
+    "font": "arial-bold",
+    "tracking": 0.0,
+    "color": "#F2F2F2"
+   }
+  },
+  {
+   "name": "第5层",
+   "op": "roundrect",
+   "params": {
+    "x": 0.4875,
+    "y": 0.5259,
+    "w": 0.0407,
+    "h": 0.0167,
+    "r": 0.0037,
+    "color": "#F2F2F2"
+   }
+  },
+  {
+   "name": "第5层字",
+   "op": "text",
+   "params": {
+    "text": "NEST",
+    "size": 0.0056,
+    "x": 0.4875,
+    "y": 0.5278,
+    "font": "arial-bold",
+    "tracking": 0.0,
+    "color": "#141414"
+   }
+  }
+ ]
+}

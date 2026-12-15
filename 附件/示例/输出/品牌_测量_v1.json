@@ -1,0 +1,61 @@
+{
+  "token": "<素材根>\\平面构成设计_skill\\附件\\示例\\品牌\\品牌令牌_v1_比例.json",
+  "mode": "ratio",
+  "materials": [
+    {
+      "label": "名片 90x54mm",
+      "canvas": [
+        1063,
+        638
+      ],
+      "display_px": 114.84,
+      "display_mm": 9.723,
+      "display_pt": 27.56,
+      "role_px": 28.71,
+      "micro_px": 14.04,
+      "micro_mm": 1.188,
+      "micro_pt": 3.37,
+      "type_ratio": 8.18,
+      "png": "<素材根>\\平面构成设计_skill\\附件\\示例\\输出\\示例13_品牌_名片_1063x638.png"
+    },
+    {
+      "label": "头像 1080x1080",
+      "canvas": [
+        1080,
+        1080
+      ],
+      "display_px": 194.4,
+      "display_mm": 16.459,
+      "display_pt": 46.66,
+      "role_px": 48.6,
+      "micro_px": 23.76,
+      "micro_mm": 2.012,
+      "micro_pt": 5.7,
+      "type_ratio": 8.18,
+      "png": "<素材根>\\平面构成设计_skill\\附件\\示例\\输出\\示例14_品牌_头像_1080x1080.png"
+    },
+    {
+      "label": "横幅 1400x400",
+      "canvas": [
+        1400,
+        400
+      ],
+      "display_px": 72.0,
+      "display_mm": 6.096,
+      "display_pt": 17.28,
+      "role_px": 18.0,
+      "micro_px": 8.8,
+      "micro_mm": 0.745,
+      "micro_pt": 2.11,
+      "type_ratio": 8.18,
+      "png": "<素材根>\\平面构成设计_skill\\附件\\示例\\输出\\示例15_品牌_横幅_1400x400.png"
+    }
+  ],
+  "contrast": {
+    "fg_on_bg": 16.46,
+    "secondary_on_bg": 5.34,
+    "accent_on_bg": 3.19,
+    "fg_on_accent": 5.16,
+    "accent_on_fg": 5.16
+  }
+}

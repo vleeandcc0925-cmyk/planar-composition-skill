@@ -1,0 +1,281 @@
+{
+ "C-2-01_pairs": [
+  {
+   "case": "印刷样张 藏字#303030 压底#141414",
+   "note": "形式-印刷.md:22 自称差 13.55、落在 12–15 里",
+   "bg": "#141414",
+   "fg": "#303030",
+   "bg_gray8": 20.0,
+   "fg_gray8": 48.0,
+   "delta_gray8": 28.0,
+   "ruler_A_share_of_fullscale_pct": 10.98,
+   "ruler_B_relative_to_bg_pct": 140.0,
+   "bg_Lstar": 6.32,
+   "fg_Lstar": 19.87,
+   "ruler_C_delta_Lstar": 13.55,
+   "ruler_D_contrast_ratio": 1.4
+  },
+  {
+   "case": "反例10 藏字#4E4E52 压底#3A3A3E",
+   "note": "示例/反例/清单.md:53 自称差 33.7%",
+   "bg": "#3A3A3E",
+   "fg": "#4E4E52",
+   "bg_gray8": 58.29,
+   "fg_gray8": 78.29,
+   "delta_gray8": 20.0,
+   "ruler_A_share_of_fullscale_pct": 7.84,
+   "ruler_B_relative_to_bg_pct": 34.31,
+   "bg_Lstar": 24.56,
+   "fg_Lstar": 33.3,
+   "ruler_C_delta_Lstar": 8.75,
+   "ruler_D_contrast_ratio": 1.37
+  },
+  {
+   "case": "RUNNING镜12 参照 底#070707 字#1B1B1B",
+   "note": "原文「只比底色亮约 8%」的一种可能取值",
+   "bg": "#070707",
+   "fg": "#1B1B1B",
+   "bg_gray8": 7.0,
+   "fg_gray8": 27.0,
+   "delta_gray8": 20.0,
+   "ruler_A_share_of_fullscale_pct": 7.84,
+   "ruler_B_relative_to_bg_pct": 285.71,
+   "bg_Lstar": 1.92,
+   "fg_Lstar": 9.77,
+   "ruler_C_delta_Lstar": 7.85,
+   "ruler_D_contrast_ratio": 1.17
+  }
+ ],
+ "C-2-02_contrast": [
+  {
+   "case": "示例4 网页 主色#F2F2F2 对底#141414",
+   "contrast": 16.46,
+   "说明.md 写的": 16.46
+  },
+  {
+   "case": "示例4 网页 次色#C9C9C9 对底#141414",
+   "contrast": 11.13,
+   "说明.md 写的": 11.13
+  },
+  {
+   "case": "示例4 网页 小字#8A8A8A 对底#141414",
+   "contrast": 5.34,
+   "说明.md 写的": 5.34
+  },
+  {
+   "case": "示例4 网页 强调色#3B4BFF 对底#141414",
+   "contrast": 3.19,
+   "说明.md 写的": 3.19
+  },
+  {
+   "case": "白字#FFFFFF 压强调色#3B4BFF",
+   "contrast": 5.77,
+   "说明.md 写的": 5.77
+  }
+ ],
+ "C-2-02_png": {
+  "file": "附件/示例/输出/示例15_品牌_横幅_1400x400.png",
+  "top_quantized_colors": [
+   {
+    "rgb": "#101010",
+    "share_pct": 98.43
+   },
+   {
+    "rgb": "#F0F0F0",
+    "share_pct": 0.58
+   },
+   {
+    "rgb": "#181818",
+    "share_pct": 0.44
+   },
+   {
+    "rgb": "#283088",
+    "share_pct": 0.11
+   },
+   {
+    "rgb": "#888888",
+    "share_pct": 0.06
+   },
+   {
+    "rgb": "#3848F8",
+    "share_pct": 0.06
+   },
+   {
+    "rgb": "#808080",
+    "share_pct": 0.04
+   },
+   {
+    "rgb": "#202020",
+    "share_pct": 0.04
+   }
+  ],
+  "accent_median_hex": "#3B4BFF",
+  "white_median_hex": "#F2F2F2",
+  "contrast_white_on_accent_measured": 5.16
+ },
+ "C-2-12_geometry": {
+  "file": "附件/示例/配方11_印刷_A5_300dpi.json",
+  "canvas_px": [
+   1819,
+   2551
+  ],
+  "dpi": 300.0,
+  "bleed_px_from_border_to_trim": 35.0,
+  "bleed_mm": 2.96,
+  "h_mark_span_px": [
+   7.0,
+   51.0
+  ],
+  "h_mark_len_px": 44.0,
+  "v_mark_span_px": [
+   7.0,
+   51.0
+  ],
+  "v_mark_len_px": 44.0,
+  "trim_line_x_px": 35.0,
+  "trim_line_y_px": 35.0,
+  "overhang_outside_trim_px": 28.0,
+  "kept_inside_trim_px": 16.0,
+  "overhang_mm": 2.371,
+  "pct_of_mark_cut": 63.64,
+  "overhang_within_bleed": true
+ },
+ "RUNNING_frame": {
+  "frame": "RUNNING 7.0s",
+  "mean_gray": 10.92,
+  "levels_0_40": [
+   {
+    "gray8": 0,
+    "share_pct": 39.72
+   },
+   {
+    "gray8": 1,
+    "share_pct": 12.29
+   },
+   {
+    "gray8": 2,
+    "share_pct": 7.45
+   },
+   {
+    "gray8": 3,
+    "share_pct": 3.78
+   },
+   {
+    "gray8": 4,
+    "share_pct": 2.88
+   },
+   {
+    "gray8": 5,
+    "share_pct": 2.64
+   },
+   {
+    "gray8": 6,
+    "share_pct": 2.46
+   },
+   {
+    "gray8": 7,
+    "share_pct": 0.1
+   },
+   {
+    "gray8": 8,
+    "share_pct": 2.28
+   },
+   {
+    "gray8": 9,
+    "share_pct": 2.16
+   },
+   {
+    "gray8": 10,
+    "share_pct": 1.97
+   },
+   {
+    "gray8": 11,
+    "share_pct": 1.67
+   },
+   {
+    "gray8": 12,
+    "share_pct": 1.47
+   },
+   {
+    "gray8": 13,
+    "share_pct": 1.28
+   },
+   {
+    "gray8": 14,
+    "share_pct": 0.05
+   },
+   {
+    "gray8": 15,
+    "share_pct": 1.15
+   },
+   {
+    "gray8": 16,
+    "share_pct": 1.02
+   },
+   {
+    "gray8": 17,
+    "share_pct": 1.15
+   },
+   {
+    "gray8": 18,
+    "share_pct": 0.99
+   },
+   {
+    "gray8": 19,
+    "share_pct": 1.1
+   },
+   {
+    "gray8": 20,
+    "share_pct": 1.12
+   },
+   {
+    "gray8": 22,
+    "share_pct": 0.98
+   },
+   {
+    "gray8": 23,
+    "share_pct": 0.93
+   },
+   {
+    "gray8": 24,
+    "share_pct": 0.88
+   },
+   {
+    "gray8": 25,
+    "share_pct": 0.65
+   },
+   {
+    "gray8": 26,
+    "share_pct": 0.4
+   },
+   {
+    "gray8": 27,
+    "share_pct": 0.35
+   },
+   {
+    "gray8": 29,
+    "share_pct": 0.28
+   },
+   {
+    "gray8": 30,
+    "share_pct": 0.22
+   },
+   {
+    "gray8": 31,
+    "share_pct": 0.9
+   },
+   {
+    "gray8": 32,
+    "share_pct": 0.52
+   },
+   {
+    "gray8": 33,
+    "share_pct": 0.24
+   },
+   {
+    "gray8": 34,
+    "share_pct": 0.12
+   }
+  ]
+ }
+}

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>示例1 海报（A1）：1920x1080 · Canvas 宿主</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #141414; overflow: hidden; }
+  canvas { display: block; }
+  #hud { position: fixed; left: 8px; top: 8px; padding: 6px 10px; display: none;
+         font: 12px/1.5 Consolas, "Courier New", monospace; color: #9A9A9A;
+         background: rgba(0,0,0,.55); border: 1px solid #333; pointer-events: none; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<div id="hud"></div>
+<script>
+// 显示列表：由 附件/技术/代码/browser_page.py 从配方翻译而来（与 SVG 那条路同一份几何）
+const DL = {"source": "示例1 海报（A1）：1920x1080", "canvas": [1920, 1080], "bg": "#141414", "fg": "#F2F2F2", "accent": "#3B4BFF", "still_t": 0.0, "items": [{"t": "line", "x0": 76.8, "y0": 64.8, "x1": 76.8, "y1": 570.2399999999999, "w": 0.756, "color": "#2B2B2B", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 132.95999999999998, "y0": 64.8, "x1": 132.95999999999998, "y1": 570.2399999999999, "w": 0.756, "color": "#2B2B2B", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 189.12, "y0": 64.8, "x1": 189.12, "y1": 570.2399999999999, "w": 0.756, "color": "#2B2B2B", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 245.27999999999997, "y0": 64.8, "x1": 245.27999999999997, "y1": 570.2399999999999, "w": 0.756, "color": "#2B2B2B", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 301.44, "y0": 64.8, "x1": 301.44, "y1": 570.2399999999999, "w": 0.756, "color": "#2B2B2B", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 357.59999999999997, "y0": 64.8, "x1": 357.59999999999997, "y1": 570.2399999999999, "w": 0.756, "color": "#2B2B2B", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 413.76, "y0": 64.8, "x1": 413.76, "y1": 570.2399999999999, "w": 0.756, "color": "#2B2B2B", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 469.92, "y0": 64.8, "x1": 469.92, "y1": 570.2399999999999, "w": 0.756, "color": "#2B2B2B", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 526.0799999999999, "y0": 64.8, "x1": 526.0799999999999, "y1": 570.2399999999999, "w": 0.756, "color": "#2B2B2B", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 582.2399999999999, "y0": 64.8, "x1": 582.2399999999999, "y1": 570.2399999999999, "w": 0.756, "color": "#2B2B2B", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 76.8, "y0": 64.8, "x1": 582.2399999999999, "y1": 64.8, "w": 0.756, "color": "#2B2B2B", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 76.8, "y0": 120.96, "x1": 582.2399999999999, "y1": 120.96, "w": 0.756, "color": "#2B2B2B", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 76.8, "y0": 177.12, "x1": 582.2399999999999, "y1": 177.12, "w": 0.756, "color": "#2B2B2B", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 76.8, "y0": 233.27999999999997, "x1": 582.2399999999999, "y1": 233.27999999999997, "w": 0.756, "color": "#2B2B2B", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 76.8, "y0": 289.44, "x1": 582.2399999999999, "y1": 289.44, "w": 0.756, "color": "#2B2B2B", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 76.8, "y0": 345.59999999999997, "x1": 582.2399999999999, "y1": 345.59999999999997, "w": 0.756, "color": "#2B2B2B", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 76.8, "y0": 401.76, "x1": 582.2399999999999, "y1": 401.76, "w": 0.756, "color": "#2B2B2B", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 76.8, "y0": 457.92, "x1": 582.2399999999999, "y1": 457.92, "w": 0.756, "color": "#2B2B2B", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 76.8, "y0": 514.0799999999999, "x1": 582.2399999999999, "y1": 514.0799999999999, "w": 0.756, "color": "#2B2B2B", "alpha": 1.0, "layer": "发丝网格"}, {"t": "line", "x0": 76.8, "y0": 570.2399999999999, "x1": 582.2399999999999, "y1": 570.2399999999999, "w": 0.756, "color": "#2B2B2B", "alpha": 1.0, "layer": "发丝网格"}, {"t": "ring", "cx": 768.0, "cy": 540.0, "r": 397.44, "w": 2.3760000000000003, "color": "#F2F2F2", "alpha": 1.0, "layer": "主圆骨架"}, {"t": "line", "x0": 768.0, "y0": 43.2, "x1": 768.0, "y1": 1036.8, "w": 1.728, "color": "#6E6E6E", "alpha": 1.0, "dash": null, "layer": "垂直轴"}, {"t": "line", "x0": 1152.0, "y0": 0.0, "x1": 5224.935059634514, "y1": 4072.935059634514, "w": 1.2959999999999998, "color": "#5A5A5A", "alpha": 1.0, "dash": null, "layer": "斜线组"}, {"t": "line", "x0": 1257.6000000000001, "y0": 0.0, "x1": 5330.535059634514, "y1": 4072.935059634514, "w": 1.2959999999999998, "color": "#5A5A5A", "alpha": 1.0, "dash": null, "layer": "斜线组"}, {"t": "line", "x0": 1363.1999999999998, "y0": 0.0, "x1": 5436.135059634514, "y1": 4072.935059634514, "w": 1.2959999999999998, "color": "#5A5A5A", "alpha": 1.0, "dash": null, "layer": "斜线组"}, {"t": "path", "d": "M 1249.20 97.20 L 1551.60 97.20 A 10.80 10.80 0 0 1 1562.40 108.00 L 1562.40 248.40 A 10.80 10.80 0 0 1 1551.60 259.20 L 1249.20 259.20 A 10.80 10.80 0 0 1 1238.40 248.40 L 1238.40 108.00 A 10.80 10.80 0 0 1 1249.20 97.20 Z", "color": "#3B4BFF", "alpha": 1.0, "stroke_w": 1.728, "stroke_color": "#F2F2F2", "layer": "信息卡"}, {"t": "text", "chars": [{"c": "P", "x": 1271.04}, {"c": "L", "x": 1289.66}, {"c": "A", "x": 1305.78}, {"c": "N", "x": 1324.4}, {"c": "E", "x": 1344.02}, {"c": " ", "x": 1362.64}, {"c": "/", "x": 1373.26}, {"c": " ", "x": 1383.88}, {"c": "0", "x": 1394.5}, {"c": "1", "x": 1410.62}], "baseline": 136.14, "size": 21, "family": "Arial", "weight": 400, "italic": false, "tracking": 4.62, "color": "#F2F2F2", "alpha": 1.0, "font_role": "arial", "font_file": "arial.ttf", "advance": 155.7, "layer": "卡内标签"}, {"t": "text", "chars": [{"c": "1", "x": 1271.04}, {"c": "9", "x": 1278.94}, {"c": "2", "x": 1286.84}, {"c": "0", "x": 1294.74}, {"c": " ", "x": 1302.64}, {"c": "X", "x": 1307.04}, {"c": " ", "x": 1315.94}, {"c": "1", "x": 1320.34}, {"c": "0", "x": 1328.24}, {"c": "8", "x": 1336.14}, {"c": "0", "x": 1344.04}, {"c": " ", "x": 1351.94}, {"c": "-", "x": 1356.34}, {"c": " ", "x": 1361.74}, {"c": "G", "x": 1366.14}, {"c": "R", "x": 1376.54}, {"c": "I", "x": 1386.44}, {"c": "D", "x": 1390.84}, {"c": " ", "x": 1400.74}, {"c": "0", "x": 1405.14}, {"c": ".", "x": 1413.04}, {"c": "0", "x": 1417.44}, {"c": "5", "x": 1425.34}, {"c": "2", "x": 1433.24}, {"c": "H", "x": 1441.14}], "baseline": 175.5, "size": 14, "family": "Arial", "weight": 400, "italic": false, "tracking": 1.4, "color": "#9A9A9A", "alpha": 1.0, "font_role": "arial-narrow", "font_file": "ARIALN.TTF", "advance": 180.0, "layer": "卡内参数"}, {"t": "rect", "x": 1238.4, "y": 286.2, "w": 81.0, "h": 23.759999999999998, "color": "#3B4BFF", "stroke_w": 0, "stroke_color": null, "alpha": 1.0, "layer": "强调色标签"}, {"t": "line", "x0": 67.2, "y0": 32.4, "x1": 67.2, "y1": 108.0, "w": 1.944, "color": "#8A8A8A", "alpha": 1.0, "dash": null, "layer": "四角括线左"}, {"t": "line", "x0": 1847.04, "y0": 32.4, "x1": 1847.04, "y1": 108.0, "w": 1.944, "color": "#8A8A8A", "alpha": 1.0, "dash": null, "layer": "四角括线右"}], "skipped": [{"层": 5, "name": "字里塞图主字", "op": "glyph_fill", "why": "本版不覆盖这个算子"}, {"层": 6, "name": "右下裁切照片", "op": "clip", "why": "本版不覆盖这个算子"}], "notes": [], "fonts": [{"角色": "arial", "字体状态": "候选命中", "字体文件": "arial.ttf"}, {"角色": "arial-narrow", "字体状态": "候选命中", "字体文件": "ARIALN.TTF"}], "ops_supported": ["axis", "circle", "ellipse", "frame", "grid", "line", "line_group", "poly", "rect", "ring", "roundrect", "text"]};
+
+function paint(ctx) {
+  const [W, H] = DL.canvas;
+  ctx.save();
+  ctx.fillStyle = DL.bg;
+  ctx.fillRect(0, 0, W, H);
+
+  for (const it of DL.items) {
+    ctx.save();
+    ctx.globalAlpha = (it.alpha === undefined ? 1 : it.alpha);
+    switch (it.t) {
+      case 'line':
+        ctx.strokeStyle = it.color; ctx.lineWidth = it.w; ctx.lineCap = 'butt';
+        ctx.setLineDash(it.dash ? it.dash : []);
+        ctx.beginPath(); ctx.moveTo(it.x0, it.y0); ctx.lineTo(it.x1, it.y1); ctx.stroke();
+        break;
+      case 'ring':
+        ctx.strokeStyle = it.color; ctx.lineWidth = it.w;
+        ctx.beginPath(); ctx.arc(it.cx, it.cy, it.r, 0, Math.PI * 2); ctx.stroke();
+        break;
+      case 'disc':
+        ctx.fillStyle = it.color;
+        ctx.beginPath(); ctx.arc(it.cx, it.cy, it.r, 0, Math.PI * 2); ctx.fill();
+        break;
+      case 'rect':
+        if (it.color) { ctx.fillStyle = it.color; ctx.fillRect(it.x, it.y, it.w, it.h); }
+        if (it.stroke_w) {
+          ctx.strokeStyle = it.stroke_color; ctx.lineWidth = it.stroke_w;
+          ctx.strokeRect(it.x, it.y, it.w, it.h);
+        }
+        break;
+      case 'ellipse':
+        if (it.color) { ctx.fillStyle = it.color; }
+        if (it.stroke_w) { ctx.strokeStyle = it.stroke_color; ctx.lineWidth = it.stroke_w; }
+        ctx.beginPath();
+        ctx.ellipse(it.cx, it.cy, it.rx, it.ry, 0, 0, Math.PI * 2);
+        if (it.color) ctx.fill();
+        if (it.stroke_w) ctx.stroke();
+        break;
+      case 'path': {
+        const p = new Path2D(it.d);
+        if (it.color) { ctx.fillStyle = it.color; ctx.fill(p); }
+        if (it.stroke_w) {
+          ctx.strokeStyle = it.stroke_color; ctx.lineWidth = it.stroke_w;
+          ctx.lineJoin = 'round'; ctx.stroke(p);
+        }
+        break;
+      }
+      case 'text':
+        // 逐字摆位：位置由 Python 侧按位图版同一套算法算好，这里只负责画
+        ctx.fillStyle = it.color;
+        ctx.textBaseline = 'alphabetic';
+        ctx.font = (it.italic ? 'italic ' : '') + it.weight + ' ' + it.size +
+                   'px "' + it.family + '", "Microsoft YaHei", "PingFang SC", sans-serif';
+        for (const ch of it.chars) ctx.fillText(ch.c, ch.x, it.baseline);
+        break;
+    }
+    ctx.restore();
+  }
+  ctx.restore();
+}
+
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const t0 = performance.now();
+paint(ctx);
+const ms = performance.now() - t0;
+
+if (location.search.indexOf('hud') >= 0) {
+  const hud = document.getElementById('hud');
+  hud.style.display = 'block';
+  hud.textContent = DL.canvas[0] + '×' + DL.canvas[1] + '　图元 ' + DL.items.length +
+    '　跳过 ' + DL.skipped.length + '　绘制 ' + ms.toFixed(1) + ' ms';
+}
+window.__hostDl = { meta: DL, paintMs: ms };
+</script>
+</body>
+</html>

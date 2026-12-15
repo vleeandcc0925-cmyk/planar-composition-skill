@@ -1,0 +1,43 @@
+{
+  "name": "宿主探针 多参数 tween（param 写成 \"x,y\"）",
+  "canvas": {
+    "w": 640,
+    "h": 360
+  },
+  "palette": {
+    "bg": "#0E0E0E",
+    "fg": "#F2F2F2",
+    "accent": "#3B4BFF"
+  },
+  "timeline": {
+    "fps": 24,
+    "duration": 3,
+    "fade_in": 0,
+    "fade_out": 0
+  },
+  "still_t": 0,
+  "note": "试探 1：一条 tween 把两个参数名塞进一个字符串。看代码是报错还是静默不动。",
+  "layers": [
+    {
+      "name": "滑块",
+      "op": "rect",
+      "params": {
+        "x": 0.12,
+        "y": 0.34,
+        "w": 0.14,
+        "h": 0.1,
+        "color": "#FF3B3B"
+      },
+      "tween": [
+        {
+          "param": "x,y",
+          "from": 0.12,
+          "to": 0.72,
+          "t0": 0.5,
+          "t1": 2.5,
+          "ease": "linear"
+        }
+      ]
+    }
+  ]
+}

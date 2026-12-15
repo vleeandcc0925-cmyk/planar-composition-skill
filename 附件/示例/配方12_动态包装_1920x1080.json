@@ -1,0 +1,205 @@
+{
+  "version": "v1.0",
+  "note": "v1.0 2026-12-14 首版：动态包装（B8）用代码库 animate.py 那套时间轴写的配方。只有 t_in，没有 t_out，所以是「逐档加上」不是「换装」。由 build_motion.py 生成。",
+  "name": "示例45 动态包装（B8）：1920x1080 / 10fps / 2.4 秒",
+  "canvas": {
+    "w": 1920,
+    "h": 1080
+  },
+  "palette": {
+    "bg": "#141414",
+    "fg": "#F2F2F2",
+    "accent": "#3B4BFF"
+  },
+  "seed": 5,
+  "timeline": {
+    "fps": 10,
+    "duration": 2.4
+  },
+  "still_t": 1.2,
+  "layers": [
+    {
+      "name": "发丝网格",
+      "op": "grid",
+      "params": {
+        "x": 0.05,
+        "y": 0.08,
+        "cols": 13,
+        "rows": 8,
+        "cw": 0.072,
+        "ch": 0.104,
+        "stroke": 0.0004,
+        "color": "#232323"
+      }
+    },
+    {
+      "name": "四角括线-左",
+      "op": "line",
+      "params": {
+        "x0": 0.05,
+        "y0": 0.07,
+        "x1": 0.072,
+        "y1": 0.07,
+        "w": 0.002,
+        "color": "#8A8A8A"
+      }
+    },
+    {
+      "name": "四角括线-左竖",
+      "op": "line",
+      "params": {
+        "x0": 0.05,
+        "y0": 0.07,
+        "x1": 0.05,
+        "y1": 0.11,
+        "w": 0.002,
+        "color": "#8A8A8A"
+      }
+    },
+    {
+      "name": "章节头框",
+      "op": "frame",
+      "params": {
+        "x": 0.052,
+        "y": 0.075,
+        "w": 0.074,
+        "h": 0.051,
+        "stroke": 0.0012,
+        "color": "#F2F2F2"
+      }
+    },
+    {
+      "name": "章节头字",
+      "op": "text",
+      "params": {
+        "text": "SEC",
+        "x": 0.058,
+        "y": 0.082,
+        "size": 0.03,
+        "font": "arial-bold",
+        "tracking": 0.06,
+        "color": "#F2F2F2"
+      }
+    },
+    {
+      "name": "章节头小标",
+      "op": "text",
+      "params": {
+        "text": "MOTION PACKAGE",
+        "x": 0.052,
+        "y": 0.135,
+        "size": 0.0105,
+        "font": "arial-narrow",
+        "tracking": 0.2,
+        "color": "#9A9A9A"
+      }
+    },
+    {
+      "name": "时间码块",
+      "op": "rect",
+      "params": {
+        "x": 0.876,
+        "y": 0.082,
+        "w": 0.0065,
+        "h": 0.0074,
+        "color": "#3B4BFF"
+      }
+    },
+    {
+      "name": "时间码",
+      "op": "text",
+      "params": {
+        "text": "00:00:00",
+        "x": 0.89,
+        "y": 0.078,
+        "size": 0.024,
+        "font": "arial",
+        "tracking": 0.04,
+        "color": "#F2F2F2"
+      }
+    },
+    {
+      "name": "参数框",
+      "op": "roundrect",
+      "t_in": 0.6,
+      "params": {
+        "x": 0.052,
+        "y": 0.66,
+        "w": 0.2,
+        "h": 0.1,
+        "r": 0.004,
+        "outline": {
+          "w": 0.0012,
+          "color": "#F2F2F2"
+        }
+      }
+    },
+    {
+      "name": "参数框标签",
+      "op": "text",
+      "t_in": 0.6,
+      "params": {
+        "text": "LAYER  /  PACKAGE",
+        "x": 0.062,
+        "y": 0.675,
+        "size": 0.0125,
+        "font": "arial-narrow",
+        "tracking": 0.14,
+        "color": "#9A9A9A"
+      }
+    },
+    {
+      "name": "参数框读数",
+      "op": "text",
+      "t_in": 0.6,
+      "params": {
+        "text": "07",
+        "x": 0.062,
+        "y": 0.7,
+        "size": 0.036,
+        "font": "arial-bold",
+        "tracking": 0.02,
+        "color": "#F2F2F2"
+      }
+    },
+    {
+      "name": "字幕条底",
+      "op": "rect",
+      "t_in": 1.2,
+      "params": {
+        "x": 0.052,
+        "y": 0.815,
+        "w": 0.34,
+        "h": 0.052,
+        "color": "#0A0A0A",
+        "alpha": 0.55
+      }
+    },
+    {
+      "name": "字幕条字",
+      "op": "text",
+      "t_in": 1.2,
+      "params": {
+        "text": "PACKAGE OVER LIVE FOOTAGE",
+        "x": 0.062,
+        "y": 0.826,
+        "size": 0.02,
+        "font": "arial-bold",
+        "tracking": 0.1,
+        "color": "#F2F2F2"
+      }
+    },
+    {
+      "name": "第四条强调块",
+      "op": "rect",
+      "t_in": 1.8,
+      "params": {
+        "x": 0.052,
+        "y": 0.6,
+        "w": 0.021,
+        "h": 0.0074,
+        "color": "#3B4BFF"
+      }
+    }
+  ]
+}

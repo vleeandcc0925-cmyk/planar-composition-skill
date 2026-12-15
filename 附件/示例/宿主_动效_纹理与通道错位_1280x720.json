@@ -1,0 +1,129 @@
+{
+  "name": "宿主验证 纹理与通道错位（开）：3 秒，三种纹理 + 一层 fx.channel_shift",
+  "canvas": {
+    "w": 1280,
+    "h": 720
+  },
+  "palette": {
+    "bg": "#0E0E0E",
+    "fg": "#F2F2F2",
+    "accent": "#3B4BFF"
+  },
+  "timeline": {
+    "fps": 24,
+    "duration": 3,
+    "fade_in": 0,
+    "fade_out": 0
+  },
+  "still_t": 1,
+  "note": "v2.4 验证用配方：三个纯色块各挂一种纹理（grain／halftone／scanlines），另有一层挂 fx.channel_shift。全部图层不写 tween／t_in，所以画面应当逐帧完全一样——用来验「纹理与 fx 在成片上稳不稳（会不会闪）」。",
+  "layers": [
+    {
+      "name": "网格",
+      "op": "grid",
+      "params": {
+        "x": 0.02,
+        "y": 0.04,
+        "cols": 16,
+        "rows": 9,
+        "cw": 0.038,
+        "ch": 0.038,
+        "stroke": 0.0006,
+        "color": "#242424"
+      }
+    },
+    {
+      "name": "标题",
+      "op": "text",
+      "params": {
+        "text": "TEXTURES + FX",
+        "x": 0.08,
+        "y": 0.145,
+        "size": 0.07,
+        "font": "arial-bold",
+        "tracking": 0.03,
+        "color": "#F2F2F2"
+      }
+    },
+    {
+      "name": "颗粒",
+      "op": "rect",
+      "params": {
+        "x": 0.08,
+        "y": 0.22,
+        "w": 0.22,
+        "h": 0.18,
+        "color": "#FF3B3B"
+      },
+      "texture": {
+        "kind": "grain",
+        "amount": 0.35,
+        "scale": 1,
+        "seed": 7
+      }
+    },
+    {
+      "name": "半调",
+      "op": "rect",
+      "params": {
+        "x": 0.34,
+        "y": 0.22,
+        "w": 0.22,
+        "h": 0.18,
+        "color": "#909090"
+      },
+      "texture": {
+        "kind": "halftone",
+        "amount": 0.95,
+        "cell": 5,
+        "angle": 45
+      }
+    },
+    {
+      "name": "扫描线",
+      "op": "rect",
+      "params": {
+        "x": 0.6,
+        "y": 0.22,
+        "w": 0.22,
+        "h": 0.18,
+        "color": "#3B4BFF"
+      },
+      "texture": {
+        "kind": "scanlines",
+        "amount": 0.5,
+        "period": 4
+      }
+    },
+    {
+      "name": "错位圆环",
+      "op": "ring",
+      "params": {
+        "cx": 0.5,
+        "cy": 0.62,
+        "r": 0.14,
+        "w": 0.006,
+        "color": "#F2F2F2"
+      },
+      "fx": {
+        "channel_shift": {
+          "dx": 0.004,
+          "bx": -0.004
+        }
+      }
+    },
+    {
+      "name": "脚注",
+      "op": "text",
+      "params": {
+        "text": "GRAIN / HALFTONE / SCANLINES / CHANNEL SHIFT",
+        "x": 0.08,
+        "y": 0.86,
+        "size": 0.022,
+        "font": "arial-narrow",
+        "tracking": 0.1,
+        "color": "#8A8A8A"
+      }
+    }
+  ]
+}

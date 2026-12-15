@@ -1,0 +1,106 @@
+{
+  "name": "宿主探针 纹理与通道错位（关）：同一套层，去掉 texture 与 fx",
+  "canvas": {
+    "w": 1280,
+    "h": 720
+  },
+  "palette": {
+    "bg": "#0E0E0E",
+    "fg": "#F2F2F2",
+    "accent": "#3B4BFF"
+  },
+  "timeline": {
+    "fps": 24,
+    "duration": 3,
+    "fade_in": 0,
+    "fade_out": 0
+  },
+  "still_t": 1,
+  "note": "v2.4 对照用配方：与「开」那份图层、坐标、颜色一字不差，只去掉 texture 与 fx。用来做静帧对照，把纹理与通道错位的强度量出来。",
+  "layers": [
+    {
+      "name": "网格",
+      "op": "grid",
+      "params": {
+        "x": 0.02,
+        "y": 0.04,
+        "cols": 16,
+        "rows": 9,
+        "cw": 0.038,
+        "ch": 0.038,
+        "stroke": 0.0006,
+        "color": "#242424"
+      }
+    },
+    {
+      "name": "标题",
+      "op": "text",
+      "params": {
+        "text": "TEXTURES + FX",
+        "x": 0.08,
+        "y": 0.145,
+        "size": 0.07,
+        "font": "arial-bold",
+        "tracking": 0.03,
+        "color": "#F2F2F2"
+      }
+    },
+    {
+      "name": "颗粒",
+      "op": "rect",
+      "params": {
+        "x": 0.08,
+        "y": 0.22,
+        "w": 0.22,
+        "h": 0.18,
+        "color": "#FF3B3B"
+      }
+    },
+    {
+      "name": "半调",
+      "op": "rect",
+      "params": {
+        "x": 0.34,
+        "y": 0.22,
+        "w": 0.22,
+        "h": 0.18,
+        "color": "#909090"
+      }
+    },
+    {
+      "name": "扫描线",
+      "op": "rect",
+      "params": {
+        "x": 0.6,
+        "y": 0.22,
+        "w": 0.22,
+        "h": 0.18,
+        "color": "#3B4BFF"
+      }
+    },
+    {
+      "name": "错位圆环",
+      "op": "ring",
+      "params": {
+        "cx": 0.5,
+        "cy": 0.62,
+        "r": 0.14,
+        "w": 0.006,
+        "color": "#F2F2F2"
+      }
+    },
+    {
+      "name": "脚注",
+      "op": "text",
+      "params": {
+        "text": "GRAIN / HALFTONE / SCANLINES / CHANNEL SHIFT",
+        "x": 0.08,
+        "y": 0.86,
+        "size": 0.022,
+        "font": "arial-narrow",
+        "tracking": 0.1,
+        "color": "#8A8A8A"
+      }
+    }
+  ]
+}
