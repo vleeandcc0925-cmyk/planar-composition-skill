@@ -20,15 +20,20 @@ from pc.core import Canvas
 from pc.layer import render_layer, resolve_paths
 from pc import post
 
+# 常见安装位置（只是省事用，不写死任何一台机器的路径）；真正的兜底是下面的 PATH 查找。
+# Windows 上装好 ffmpeg 后一般在 PATH 里，shutil.which 能直接找到，不需要在这里列。
 FFMPEG_CANDIDATES = [
-    r"C:\Users\<你的用户名>\AppData\Local\Microsoft\WinGet\Packages\<厂商包名>\ffmpeg-8.1.2-full_build\bin\ffmpeg.exe",
+    "/opt/homebrew/bin/ffmpeg",   # macOS（Apple Silicon 的 Homebrew）
+    "/usr/local/bin/ffmpeg",      # macOS（Intel 的 Homebrew）／部分 Linux
+    "/usr/bin/ffmpeg",            # Linux 发行版自带
+    "/snap/bin/ffmpeg",           # Ubuntu snap
 ]
 
 
 def find_ffmpeg():
-    """找 ffmpeg：环境变量 PC_FFMPEG > 候选列表 > PATH。
+    """找 ffmpeg：环境变量 PC_FFMPEG > 常见安装位置 > PATH（Windows／macOS／Linux 通用）。
 
-    换机器时最省事的办法：set PC_FFMPEG=D:\ffmpeg\bin\ffmpeg.exe
+    换机器时最省事的办法：把 ffmpeg 装进 PATH，或设 PC_FFMPEG 指向它的可执行文件。
     """
     env = os.environ.get("PC_FFMPEG")
     if env:
@@ -41,7 +46,7 @@ def find_ffmpeg():
     w = shutil.which("ffmpeg")
     if w:
         return w
-    raise SystemExit("找不到 ffmpeg：设 PC_FFMPEG 指向 ffmpeg.exe，或把它加进 PATH。")
+    raise SystemExit("找不到 ffmpeg：设 PC_FFMPEG 指向 ffmpeg 可执行文件，或把它加进 PATH。")
 
 
 def render_frame(recipe, t, cache):

@@ -455,8 +455,24 @@ def package_font_dir():
     return os.path.join(root, "fonts")
 
 
+def _posix_font_dirs():
+    """macOS / Linux 的常见字体目录。追加在最后：Windows 上这些路径都不存在，
+    原有查找顺序与结果一个字不变。"""
+    home = os.path.expanduser("~")
+    return [
+        "/System/Library/Fonts",
+        "/Library/Fonts",
+        os.path.join(home, "Library", "Fonts"),
+        "/usr/share/fonts",
+        "/usr/local/share/fonts",
+        os.path.join(home, ".local", "share", "fonts"),
+        os.path.join(home, ".fonts"),
+    ]
+
+
 def font_dirs():
-    """去哪儿找字体文件：PC_FONT_DIR > 包内 fonts 目录 > 系统字体目录 > 用户字体目录。"""
+    """去哪儿找字体文件：PC_FONT_DIR > 包内 fonts 目录 > 系统字体目录 > 用户字体目录
+    （Windows 目录在前，macOS／Linux 目录追加在最后）。"""
     dirs = []
     env = os.environ.get("PC_FONT_DIR")
     if env:
@@ -468,6 +484,7 @@ def font_dirs():
     local = os.environ.get("LOCALAPPDATA")
     if local:
         dirs.append(os.path.join(local, "Microsoft", "Windows", "Fonts"))
+    dirs.extend(_posix_font_dirs())
     return [d for d in dirs if d]
 
 

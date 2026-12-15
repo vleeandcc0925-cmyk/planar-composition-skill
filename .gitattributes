@@ -1,0 +1,4 @@
+# .sh 必须保持 LF 换行。
+# Windows 上按 Git 默认设置克隆时，Git 会把文本文件的 LF 转成 CRLF；
+# .sh 一旦变成 CRLF，bash 会直接报「/usr/bin/env: 'bash\r': 没有那个文件或目录」。
+*.sh text eol=lf

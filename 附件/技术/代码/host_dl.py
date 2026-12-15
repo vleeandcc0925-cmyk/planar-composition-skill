@@ -80,6 +80,11 @@ def font_dirs(extra=None):
     local = os.environ.get("LOCALAPPDATA")
     if local:
         ds.append(os.path.join(local, "Microsoft", "Windows", "Fonts"))
+    # macOS / Linux 的常见字体目录，追加在最后；下面会按 isdir 过滤，Windows 上不影响结果
+    home = os.path.expanduser("~")
+    ds += ["/System/Library/Fonts", "/Library/Fonts", os.path.join(home, "Library", "Fonts"),
+           "/usr/share/fonts", "/usr/local/share/fonts",
+           os.path.join(home, ".local", "share", "fonts"), os.path.join(home, ".fonts")]
     out, seen = [], set()
     for d in ds:
         if d and os.path.isdir(d):

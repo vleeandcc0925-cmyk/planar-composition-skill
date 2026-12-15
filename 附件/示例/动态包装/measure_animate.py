@@ -26,16 +26,29 @@ R = {}
 
 def ffmpeg_exe():
     cand = [os.environ.get("PC_FFMPEG", ""),
-            r"C:\Users\<你的用户名>\AppData\Local\Microsoft\WinGet\Packages\<厂商包名>\ffmpeg-8.1.2-full_build\bin\ffmpeg.exe",
+            "/opt/homebrew/bin/ffmpeg", "/usr/local/bin/ffmpeg", "/usr/bin/ffmpeg", "/snap/bin/ffmpeg",
             shutil.which("ffmpeg") or ""]
     for c in cand:
         if c and os.path.isfile(c):
             return c
-    raise SystemExit("找不到 ffmpeg")
+    raise SystemExit("找不到 ffmpeg：设 PC_FFMPEG 指向 ffmpeg 可执行文件，或把它加进 PATH")
+
+
+def ffprobe_exe(ff):
+    """ffprobe 一般与 ffmpeg 同目录；Windows 带 .exe，macOS／Linux 不带。"""
+    d = os.path.dirname(ff)
+    for name in ("ffprobe.exe", "ffprobe"):
+        p = os.path.join(d, name)
+        if os.path.isfile(p):
+            return p
+    w = shutil.which("ffprobe")
+    if w:
+        return w
+    raise SystemExit("找不到 ffprobe：设 PC_FFPROBE 指向 ffprobe 可执行文件，或把它加进 PATH")
 
 
 ff = ffmpeg_exe()
-fp = os.path.join(os.path.dirname(ff), "ffprobe.exe")
+fp = ffprobe_exe(ff)
 o = subprocess.run([fp, "-v", "error", "-select_streams", "v:0", "-show_entries",
                     "stream=codec_name,pix_fmt,width,height,nb_frames,r_frame_rate,duration",
                     "-of", "default=nw=1", MOV], capture_output=True, text=True).stdout
