@@ -1,0 +1,288 @@
+{
+  "frames": 501,
+  "fps": 30,
+  "diff_rule": "480x300 相邻帧平均绝对差",
+  "boundary_profiles": [
+    {
+      "boundary_frame": 56,
+      "t_sec": 1.867,
+      "diff_before_after": [
+        9.0,
+        8.4,
+        12.4,
+        16.9,
+        19.0,
+        22.7,
+        42.1,
+        57.4,
+        56.0,
+        51.8,
+        50.3,
+        45.7,
+        41.3
+      ],
+      "peak_at_boundary": 42.1,
+      "local_median": 41.3
+    },
+    {
+      "boundary_frame": 57,
+      "t_sec": 1.9,
+      "diff_before_after": [
+        8.4,
+        12.4,
+        16.9,
+        19.0,
+        22.7,
+        42.1,
+        57.4,
+        56.0,
+        51.8,
+        50.3,
+        45.7,
+        41.3,
+        36.9
+      ],
+      "peak_at_boundary": 57.4,
+      "local_median": 41.3
+    },
+    {
+      "boundary_frame": 151,
+      "t_sec": 5.033,
+      "diff_before_after": [
+        47.2,
+        44.3,
+        45.4,
+        45.4,
+        48.5,
+        51.9,
+        52.0,
+        54.8,
+        49.5,
+        54.1,
+        50.2,
+        44.7,
+        40.2
+      ],
+      "peak_at_boundary": 52.0,
+      "local_median": 48.5
+    },
+    {
+      "boundary_frame": 199,
+      "t_sec": 6.633,
+      "diff_before_after": [
+        45.3,
+        45.4,
+        48.0,
+        50.9,
+        50.3,
+        45.4,
+        44.1,
+        37.6,
+        25.6,
+        18.9,
+        17.1,
+        17.8,
+        17.9
+      ],
+      "peak_at_boundary": 44.1,
+      "local_median": 44.1
+    },
+    {
+      "boundary_frame": 200,
+      "t_sec": 6.667,
+      "diff_before_after": [
+        45.4,
+        48.0,
+        50.9,
+        50.3,
+        45.4,
+        44.1,
+        37.6,
+        25.6,
+        18.9,
+        17.1,
+        17.8,
+        17.9,
+        18.2
+      ],
+      "peak_at_boundary": 37.6,
+      "local_median": 37.6
+    },
+    {
+      "boundary_frame": 268,
+      "t_sec": 8.933,
+      "diff_before_after": [
+        8.2,
+        12.9,
+        17.6,
+        21.9,
+        27.5,
+        26.0,
+        31.2,
+        28.2,
+        22.8,
+        21.6,
+        20.2,
+        17.5,
+        16.0
+      ],
+      "peak_at_boundary": 31.2,
+      "local_median": 21.6
+    },
+    {
+      "boundary_frame": 318,
+      "t_sec": 10.6,
+      "diff_before_after": [
+        31.1,
+        28.1,
+        26.1,
+        26.1,
+        28.2,
+        34.4,
+        36.9,
+        33.5,
+        23.4,
+        16.3,
+        14.6,
+        13.4,
+        12.9
+      ],
+      "peak_at_boundary": 36.9,
+      "local_median": 26.1
+    },
+    {
+      "boundary_frame": 319,
+      "t_sec": 10.633,
+      "diff_before_after": [
+        28.1,
+        26.1,
+        26.1,
+        28.2,
+        34.4,
+        36.9,
+        33.5,
+        23.4,
+        16.3,
+        14.6,
+        13.4,
+        12.9,
+        13.9
+      ],
+      "peak_at_boundary": 33.5,
+      "local_median": 26.1
+    },
+    {
+      "boundary_frame": 360,
+      "t_sec": 12.0,
+      "diff_before_after": [
+        8.5,
+        9.8,
+        11.1,
+        13.1,
+        16.9,
+        26.8,
+        36.4,
+        36.7,
+        36.1,
+        31.5,
+        27.0,
+        24.2,
+        23.3
+      ],
+      "peak_at_boundary": 36.4,
+      "local_median": 24.2
+    },
+    {
+      "boundary_frame": 362,
+      "t_sec": 12.067,
+      "diff_before_after": [
+        11.1,
+        13.1,
+        16.9,
+        26.8,
+        36.4,
+        36.7,
+        36.1,
+        31.5,
+        27.0,
+        24.2,
+        23.3,
+        22.6,
+        22.8
+      ],
+      "peak_at_boundary": 36.1,
+      "local_median": 24.2
+    }
+  ],
+  "audio": {
+    "sr": 22050,
+    "frames": 500,
+    "onset_threshold": 0.2603,
+    "onset_count": 11,
+    "onset_times_sec": [
+      0.3,
+      0.533,
+      0.733,
+      0.933,
+      1.367,
+      1.567,
+      1.8,
+      3.5,
+      6.933,
+      7.8,
+      13.8
+    ]
+  },
+  "boundary_vs_onset": [
+    {
+      "boundary_t": 1.867,
+      "nearest_onset_t": 1.8,
+      "delta_sec": -0.067
+    },
+    {
+      "boundary_t": 1.9,
+      "nearest_onset_t": 1.8,
+      "delta_sec": -0.1
+    },
+    {
+      "boundary_t": 5.033,
+      "nearest_onset_t": 3.5,
+      "delta_sec": -1.533
+    },
+    {
+      "boundary_t": 6.633,
+      "nearest_onset_t": 6.933,
+      "delta_sec": 0.3
+    },
+    {
+      "boundary_t": 6.667,
+      "nearest_onset_t": 6.933,
+      "delta_sec": 0.266
+    },
+    {
+      "boundary_t": 8.933,
+      "nearest_onset_t": 7.8,
+      "delta_sec": -1.133
+    },
+    {
+      "boundary_t": 10.6,
+      "nearest_onset_t": 7.8,
+      "delta_sec": -2.8
+    },
+    {
+      "boundary_t": 10.633,
+      "nearest_onset_t": 7.8,
+      "delta_sec": -2.833
+    },
+    {
+      "boundary_t": 12.0,
+      "nearest_onset_t": 13.8,
+      "delta_sec": 1.8
+    },
+    {
+      "boundary_t": 12.067,
+      "nearest_onset_t": 13.8,
+      "delta_sec": 1.733
+    }
+  ]
+}

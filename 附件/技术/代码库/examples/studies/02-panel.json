@@ -1,0 +1,38 @@
+{
+  "name": "02 / 气流",
+  "canvas": {
+    "w": 960,
+    "h": 540
+  },
+  "palette": {
+    "bg": "#10192C",
+    "fg": "#F5F1E8",
+    "accent": "#CBFD60"
+  },
+  "layers": [
+    {"name": "系列", "op": "text", "params": {"x": 0.046875, "y": 0.05, "text": "FORM   /   STUDIES", "size": 0.0222222, "color": "#C4CEF0", "font": "hei", "tracking": 0.07}},
+    {"name": "编号", "op": "text", "params": {"x": 0.8791667, "y": 0.05, "text": "02    —    04", "size": 0.0222222, "color": "#C4CEF0", "font": "hei", "tracking": 0.04}},
+    {"name": "页眉线", "op": "line", "params": {"x0": 0.0479167, "y0": 0.112963, "x1": 0.9520833, "y1": 0.112963, "color": "#C4CEF0", "w": 0.0018519}},
+    {"name": "大字", "op": "text", "params": {"x": 0.04375, "y": 0.2037037, "text": "气流", "size": 0.2296296, "color": "#F5F1E8", "font": "hei", "tracking": -0.05}},
+    {"name": "英文", "op": "text", "params": {"x": 0.0510417, "y": 0.5351852, "text": "AIRFLOW", "size": 0.0481481, "color": "#CBFD60", "font": "hei", "tracking": 0.17}},
+    {"name": "索引", "op": "text", "params": {"x": 0.05, "y": 0.8722222, "text": "02    /    面板与内屏", "size": 0.0314815, "color": "#C4CEF0", "font": "hei", "tracking": 0}},
+    {"name": "远层", "op": "roundrect", "params": {"x": 0.6979167, "y": 0.2703704, "w": 0.3925926, "h": 0.4518519, "color": "#283965", "radius_h": 0.0592593}},
+    {"name": "远层信息", "op": "text", "params": {"x": 0.775, "y": 0.3351852, "text": "09     /     18", "size": 0.0314815, "color": "#C4CEF0", "font": "hei", "tracking": 0}},
+    {"name": "柱0", "op": "roundrect", "params": {"x": 0.7989583, "y": 0.562963, "w": 0.0222222, "h": 0.0759259, "color": "#7888BD", "radius_h": 0.0111111}},
+    {"name": "柱1", "op": "roundrect", "params": {"x": 0.8229167, "y": 0.5037037, "w": 0.0222222, "h": 0.1351852, "color": "#7888BD", "radius_h": 0.0111111}},
+    {"name": "柱2", "op": "roundrect", "params": {"x": 0.846875, "y": 0.5203704, "w": 0.0222222, "h": 0.1185185, "color": "#CBFD60", "radius_h": 0.0111111}},
+    {"name": "柱3", "op": "roundrect", "params": {"x": 0.8708333, "y": 0.4481481, "w": 0.0222222, "h": 0.1907407, "color": "#7888BD", "radius_h": 0.0111111}},
+    {"name": "卡片外框", "op": "roundrect", "params": {"x": 0.4104167, "y": 0.1907407, "w": 0.6296296, "h": 0.6296296, "color": "#93A0F4", "radius_h": 0.112963}},
+    {"name": "内屏", "op": "roundrect", "params": {"x": 0.4229167, "y": 0.212963, "w": 0.5851852, "h": 0.5851852, "color": "#4257D8", "radius_h": 0.0944444}},
+    {"name": "卡片主文", "op": "text", "params": {"x": 0.45, "y": 0.237037, "text": "17°", "size": 0.1518519, "color": "#F5F1E8", "font": "hei", "tracking": 0}},
+    {"name": "城市", "op": "text", "params": {"x": 0.6489583, "y": 0.3, "text": "南 风", "size": 0.0425926, "color": "#F5F1E8", "font": "hei", "tracking": 0}},
+    {"name": "时间", "op": "text", "params": {"x": 0.6541667, "y": 0.3777778, "text": "14:20", "size": 0.0333333, "color": "#F5F1E8", "font": "hei", "tracking": 0}},
+    {"name": "太阳", "op": "circle", "params": {"cx": 0.65, "cy": 0.5685185, "r": 0.0944444, "color": "#CBFD60"}},
+    {"name": "气流0", "op": "ellipse", "params": {"cx": 0.565625, "cy": 0.6259259, "rx": 0.1981481, "ry": 0.0351852, "outline": {"color": "#F5F1E8", "w": 0.0027778}}},
+    {"name": "气流1", "op": "ellipse", "params": {"cx": 0.565625, "cy": 0.6444444, "rx": 0.1981481, "ry": 0.0351852, "outline": {"color": "#F5F1E8", "w": 0.0027778}}},
+    {"name": "气流2", "op": "ellipse", "params": {"cx": 0.565625, "cy": 0.662963, "rx": 0.1981481, "ry": 0.0351852, "outline": {"color": "#F5F1E8", "w": 0.0027778}}},
+    {"name": "气流3", "op": "ellipse", "params": {"cx": 0.565625, "cy": 0.6814815, "rx": 0.1981481, "ry": 0.0351852, "outline": {"color": "#F5F1E8", "w": 0.0027778}}},
+    {"name": "气流4", "op": "ellipse", "params": {"cx": 0.565625, "cy": 0.7, "rx": 0.1981481, "ry": 0.0351852, "outline": {"color": "#F5F1E8", "w": 0.0027778}}},
+    {"name": "注记", "op": "text", "params": {"x": 0.79375, "y": 0.8722222, "text": "S   /   3.2 m/s", "size": 0.0296296, "color": "#C4CEF0", "font": "hei", "tracking": 0}}
+  ]
+}

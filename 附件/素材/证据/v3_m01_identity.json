@@ -1,0 +1,110 @@
+{
+  "video": "13442240306497374.mp4",
+  "decoded_1fps_frames": 17,
+  "ffmpeg_err": "",
+  "identity_rows": [
+    {
+      "file": "001.jpg",
+      "t_sec": 0.0,
+      "mean_abs_diff": 1.538,
+      "p99_abs_diff": 5.0
+    },
+    {
+      "file": "002.jpg",
+      "t_sec": 1.0,
+      "mean_abs_diff": 1.505,
+      "p99_abs_diff": 5.0
+    },
+    {
+      "file": "003.jpg",
+      "t_sec": 2.0,
+      "mean_abs_diff": 1.487,
+      "p99_abs_diff": 6.0
+    },
+    {
+      "file": "004.jpg",
+      "t_sec": 3.0,
+      "mean_abs_diff": 1.499,
+      "p99_abs_diff": 6.0
+    },
+    {
+      "file": "005.jpg",
+      "t_sec": 4.0,
+      "mean_abs_diff": 1.423,
+      "p99_abs_diff": 5.0
+    },
+    {
+      "file": "006.jpg",
+      "t_sec": 5.0,
+      "mean_abs_diff": 0.715,
+      "p99_abs_diff": 5.0
+    },
+    {
+      "file": "007.jpg",
+      "t_sec": 6.0,
+      "mean_abs_diff": 1.282,
+      "p99_abs_diff": 6.0
+    },
+    {
+      "file": "008.jpg",
+      "t_sec": 7.0,
+      "mean_abs_diff": 1.158,
+      "p99_abs_diff": 4.0
+    },
+    {
+      "file": "009.jpg",
+      "t_sec": 8.0,
+      "mean_abs_diff": 1.306,
+      "p99_abs_diff": 5.0
+    },
+    {
+      "file": "010.jpg",
+      "t_sec": 9.0,
+      "mean_abs_diff": 1.317,
+      "p99_abs_diff": 5.0
+    },
+    {
+      "file": "011.jpg",
+      "t_sec": 10.0,
+      "mean_abs_diff": 1.35,
+      "p99_abs_diff": 5.0
+    },
+    {
+      "file": "012.jpg",
+      "t_sec": 11.0,
+      "mean_abs_diff": 1.286,
+      "p99_abs_diff": 4.0
+    },
+    {
+      "file": "013.jpg",
+      "t_sec": 12.0,
+      "mean_abs_diff": 1.523,
+      "p99_abs_diff": 6.0
+    },
+    {
+      "file": "014.jpg",
+      "t_sec": 13.0,
+      "mean_abs_diff": 1.54,
+      "p99_abs_diff": 6.0
+    },
+    {
+      "file": "015.jpg",
+      "t_sec": 14.0,
+      "mean_abs_diff": 0.785,
+      "p99_abs_diff": 4.0
+    },
+    {
+      "file": "016.jpg",
+      "t_sec": 15.0,
+      "mean_abs_diff": 0.758,
+      "p99_abs_diff": 4.0
+    },
+    {
+      "file": "017.jpg",
+      "t_sec": 16.0,
+      "mean_abs_diff": 1.509,
+      "p99_abs_diff": 5.0
+    }
+  ],
+  "identity_mean_of_means": 1.293
+}

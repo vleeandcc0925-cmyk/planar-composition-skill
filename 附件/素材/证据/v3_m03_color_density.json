@@ -1,0 +1,1740 @@
+{
+  "sample_width": 480,
+  "k": 0.35,
+  "rows": [
+    {
+      "frame": "001.jpg",
+      "t_sec": 0,
+      "bg_hex": "#231916",
+      "bg_share_pct": 4.492,
+      "accent_hex": "#1B130C",
+      "accent_share_pct": 2.844,
+      "accent_rule": "自定：与底色 RGB 距离最大且占比>=1% 的量化色（读帧核对见拆解文件）",
+      "dist_rgb_accent_bg": 14.18,
+      "tol_rel_k035": 4.96,
+      "accent_area_pct_relRGB_k035": 3.163,
+      "accent_area_pct_absRGB_tol60": 65.549,
+      "dE76_accent_bg": 3.87,
+      "accent_area_pct_relLAB_k035": 0.643,
+      "bg_lum_border": 21.7,
+      "huebins": 4,
+      "hue_share_12": [
+        0.738,
+        0.211,
+        0.001,
+        0.001,
+        0.006,
+        0.021,
+        0.0,
+        0.0,
+        0.018,
+        0.001,
+        0.001,
+        0.002
+      ],
+      "highsat_share": 0.6182,
+      "sym": 0.8449,
+      "density": {
+        "edge_center": 0.0685,
+        "edge_ring": 0.0328,
+        "edge_diff": 0.0357,
+        "dev_center": 0.1581,
+        "dev_ring": 0.1483,
+        "dev_diff": 0.0098,
+        "blk_center": 0.1603,
+        "blk_ring": 0.1492,
+        "blk_diff": 0.0111,
+        "blk_range": 0.6948,
+        "blk_cv": 1.2307
+      },
+      "top6_dominant": [
+        {
+          "hex": "#231916",
+          "rgb": [
+            35.3,
+            25.3,
+            21.6
+          ],
+          "share_pct": 4.492
+        },
+        {
+          "hex": "#1C1412",
+          "rgb": [
+            28.4,
+            19.9,
+            18.4
+          ],
+          "share_pct": 3.939
+        },
+        {
+          "hex": "#251B19",
+          "rgb": [
+            36.8,
+            26.5,
+            25.0
+          ],
+          "share_pct": 3.565
+        },
+        {
+          "hex": "#2B1D1B",
+          "rgb": [
+            42.9,
+            29.1,
+            26.7
+          ],
+          "share_pct": 2.975
+        },
+        {
+          "hex": "#1B130C",
+          "rgb": [
+            27.1,
+            19.0,
+            11.9
+          ],
+          "share_pct": 2.844
+        },
+        {
+          "hex": "#221614",
+          "rgb": [
+            33.7,
+            22.0,
+            19.9
+          ],
+          "share_pct": 2.119
+        }
+      ]
+    },
+    {
+      "frame": "002.jpg",
+      "t_sec": 1,
+      "bg_hex": "#2B1D1B",
+      "bg_share_pct": 4.931,
+      "accent_hex": "#1C130C",
+      "accent_share_pct": 2.626,
+      "accent_rule": "自定：与底色 RGB 距离最大且占比>=1% 的量化色（读帧核对见拆解文件）",
+      "dist_rgb_accent_bg": 23.61,
+      "tol_rel_k035": 8.26,
+      "accent_area_pct_relRGB_k035": 7.319,
+      "accent_area_pct_absRGB_tol60": 57.233,
+      "dE76_accent_bg": 6.73,
+      "accent_area_pct_relLAB_k035": 2.654,
+      "bg_lum_border": 34.3,
+      "huebins": 2,
+      "hue_share_12": [
+        0.725,
+        0.272,
+        0.001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.001
+      ],
+      "highsat_share": 0.7253,
+      "sym": 0.771,
+      "density": {
+        "edge_center": 0.1224,
+        "edge_ring": 0.0229,
+        "edge_diff": 0.0995,
+        "dev_center": 0.2327,
+        "dev_ring": 0.2089,
+        "dev_diff": 0.0238,
+        "blk_center": 0.2375,
+        "blk_ring": 0.2102,
+        "blk_diff": 0.0273,
+        "blk_range": 0.6926,
+        "blk_cv": 1.0732
+      },
+      "top6_dominant": [
+        {
+          "hex": "#2B1D1B",
+          "rgb": [
+            43.2,
+            29.4,
+            26.5
+          ],
+          "share_pct": 4.931
+        },
+        {
+          "hex": "#241A15",
+          "rgb": [
+            36.0,
+            25.8,
+            20.6
+          ],
+          "share_pct": 4.429
+        },
+        {
+          "hex": "#33221D",
+          "rgb": [
+            51.3,
+            33.8,
+            29.2
+          ],
+          "share_pct": 3.555
+        },
+        {
+          "hex": "#1C130C",
+          "rgb": [
+            27.9,
+            18.9,
+            11.9
+          ],
+          "share_pct": 2.626
+        },
+        {
+          "hex": "#24130C",
+          "rgb": [
+            35.7,
+            18.8,
+            11.6
+          ],
+          "share_pct": 2.393
+        },
+        {
+          "hex": "#2D211C",
+          "rgb": [
+            44.8,
+            33.0,
+            28.0
+          ],
+          "share_pct": 2.242
+        }
+      ]
+    },
+    {
+      "frame": "003.jpg",
+      "t_sec": 2,
+      "bg_hex": "#FFFFFE",
+      "bg_share_pct": 6.956,
+      "accent_hex": "#B5857C",
+      "accent_share_pct": 5.365,
+      "accent_rule": "自定：与底色 RGB 距离最大且占比>=1% 的量化色（读帧核对见拆解文件）",
+      "dist_rgb_accent_bg": 192.96,
+      "tol_rel_k035": 67.54,
+      "accent_area_pct_relRGB_k035": 36.578,
+      "accent_area_pct_absRGB_tol60": 32.966,
+      "dE76_accent_bg": 45.14,
+      "accent_area_pct_relLAB_k035": 30.187,
+      "bg_lum_border": 168.7,
+      "huebins": 6,
+      "hue_share_12": [
+        0.762,
+        0.044,
+        0.09,
+        0.064,
+        0.005,
+        0.016,
+        0.001,
+        0.002,
+        0.013,
+        0.0,
+        0.001,
+        0.002
+      ],
+      "highsat_share": 0.5248,
+      "sym": 0.7032,
+      "density": {
+        "edge_center": 0.1733,
+        "edge_ring": 0.1353,
+        "edge_diff": 0.0381,
+        "dev_center": 0.2511,
+        "dev_ring": 0.2063,
+        "dev_diff": 0.0448,
+        "blk_center": 0.2518,
+        "blk_ring": 0.2077,
+        "blk_diff": 0.044,
+        "blk_range": 0.3524,
+        "blk_cv": 0.3963
+      },
+      "top6_dominant": [
+        {
+          "hex": "#FFFFFE",
+          "rgb": [
+            254.7,
+            254.6,
+            254.1
+          ],
+          "share_pct": 6.956
+        },
+        {
+          "hex": "#B5857C",
+          "rgb": [
+            180.7,
+            132.6,
+            124.2
+          ],
+          "share_pct": 5.365
+        },
+        {
+          "hex": "#ECD6D1",
+          "rgb": [
+            235.9,
+            213.6,
+            209.2
+          ],
+          "share_pct": 2.758
+        },
+        {
+          "hex": "#BCA5A1",
+          "rgb": [
+            188.4,
+            164.7,
+            161.1
+          ],
+          "share_pct": 2.675
+        },
+        {
+          "hex": "#BAA29E",
+          "rgb": [
+            185.8,
+            161.7,
+            157.6
+          ],
+          "share_pct": 2.231
+        },
+        {
+          "hex": "#C2AAA6",
+          "rgb": [
+            194.2,
+            169.9,
+            165.7
+          ],
+          "share_pct": 2.055
+        }
+      ]
+    },
+    {
+      "frame": "004.jpg",
+      "t_sec": 3,
+      "bg_hex": "#B4847D",
+      "bg_share_pct": 4.033,
+      "accent_hex": "#F3DDD9",
+      "accent_share_pct": 2.025,
+      "accent_rule": "自定：与底色 RGB 距离最大且占比>=1% 的量化色（读帧核对见拆解文件）",
+      "dist_rgb_accent_bg": 143.03,
+      "tol_rel_k035": 50.06,
+      "accent_area_pct_relRGB_k035": 12.236,
+      "accent_area_pct_absRGB_tol60": 15.974,
+      "dE76_accent_bg": 32.65,
+      "accent_area_pct_relLAB_k035": 11.729,
+      "bg_lum_border": 161.7,
+      "huebins": 5,
+      "hue_share_12": [
+        0.742,
+        0.081,
+        0.062,
+        0.026,
+        0.002,
+        0.008,
+        0.001,
+        0.001,
+        0.006,
+        0.0,
+        0.0,
+        0.071
+      ],
+      "highsat_share": 0.5803,
+      "sym": 0.7986,
+      "density": {
+        "edge_center": 0.1699,
+        "edge_ring": 0.1332,
+        "edge_diff": 0.0367,
+        "dev_center": 0.214,
+        "dev_ring": 0.173,
+        "dev_diff": 0.041,
+        "blk_center": 0.2128,
+        "blk_ring": 0.1746,
+        "blk_diff": 0.0383,
+        "blk_range": 0.3617,
+        "blk_cv": 0.4199
+      },
+      "top6_dominant": [
+        {
+          "hex": "#B4847D",
+          "rgb": [
+            180.0,
+            132.3,
+            124.8
+          ],
+          "share_pct": 4.033
+        },
+        {
+          "hex": "#BAA29E",
+          "rgb": [
+            186.0,
+            161.8,
+            157.7
+          ],
+          "share_pct": 2.055
+        },
+        {
+          "hex": "#AD9592",
+          "rgb": [
+            173.3,
+            149.4,
+            145.8
+          ],
+          "share_pct": 2.028
+        },
+        {
+          "hex": "#F3DDD9",
+          "rgb": [
+            243.1,
+            221.5,
+            217.1
+          ],
+          "share_pct": 2.025
+        },
+        {
+          "hex": "#B59D99",
+          "rgb": [
+            180.8,
+            156.8,
+            153.3
+          ],
+          "share_pct": 1.946
+        },
+        {
+          "hex": "#B58681",
+          "rgb": [
+            181.1,
+            134.0,
+            128.8
+          ],
+          "share_pct": 1.633
+        }
+      ]
+    },
+    {
+      "frame": "005.jpg",
+      "t_sec": 4,
+      "bg_hex": "#FFFFFF",
+      "bg_share_pct": 4.246,
+      "accent_hex": "#B4847C",
+      "accent_share_pct": 4.235,
+      "accent_rule": "自定：与底色 RGB 距离最大且占比>=1% 的量化色（读帧核对见拆解文件）",
+      "dist_rgb_accent_bg": 193.81,
+      "tol_rel_k035": 67.83,
+      "accent_area_pct_relRGB_k035": 51.396,
+      "accent_area_pct_absRGB_tol60": 47.44,
+      "dE76_accent_bg": 45.17,
+      "accent_area_pct_relLAB_k035": 46.542,
+      "bg_lum_border": 153.0,
+      "huebins": 2,
+      "hue_share_12": [
+        0.87,
+        0.114,
+        0.001,
+        0.0,
+        0.0,
+        0.007,
+        0.0,
+        0.0,
+        0.004,
+        0.0,
+        0.0,
+        0.003
+      ],
+      "highsat_share": 0.4832,
+      "sym": 0.8194,
+      "density": {
+        "edge_center": 0.1527,
+        "edge_ring": 0.1154,
+        "edge_diff": 0.0373,
+        "dev_center": 0.1687,
+        "dev_ring": 0.1497,
+        "dev_diff": 0.0189,
+        "blk_center": 0.1687,
+        "blk_ring": 0.1493,
+        "blk_diff": 0.0194,
+        "blk_range": 0.2137,
+        "blk_cv": 0.3797
+      },
+      "top6_dominant": [
+        {
+          "hex": "#FFFFFF",
+          "rgb": [
+            254.8,
+            254.6,
+            254.7
+          ],
+          "share_pct": 4.246
+        },
+        {
+          "hex": "#B4847C",
+          "rgb": [
+            179.8,
+            132.3,
+            124.4
+          ],
+          "share_pct": 4.235
+        },
+        {
+          "hex": "#AD9591",
+          "rgb": [
+            173.1,
+            149.2,
+            145.4
+          ],
+          "share_pct": 3.586
+        },
+        {
+          "hex": "#EEDCDC",
+          "rgb": [
+            238.0,
+            219.6,
+            219.9
+          ],
+          "share_pct": 3.134
+        },
+        {
+          "hex": "#A58D8A",
+          "rgb": [
+            165.2,
+            141.5,
+            137.9
+          ],
+          "share_pct": 2.919
+        },
+        {
+          "hex": "#AB928D",
+          "rgb": [
+            170.6,
+            146.0,
+            141.5
+          ],
+          "share_pct": 2.432
+        }
+      ]
+    },
+    {
+      "frame": "006.jpg",
+      "t_sec": 5,
+      "bg_hex": "#FFFFFF",
+      "bg_share_pct": 39.775,
+      "accent_hex": "#9C9B9C",
+      "accent_share_pct": 1.119,
+      "accent_rule": "自定：与底色 RGB 距离最大且占比>=1% 的量化色（读帧核对见拆解文件）",
+      "dist_rgb_accent_bg": 171.7,
+      "tol_rel_k035": 60.1,
+      "accent_area_pct_relRGB_k035": 41.151,
+      "accent_area_pct_absRGB_tol60": 41.147,
+      "dE76_accent_bg": 35.72,
+      "accent_area_pct_relLAB_k035": 39.899,
+      "bg_lum_border": 219.0,
+      "huebins": 6,
+      "hue_share_12": [
+        0.324,
+        0.454,
+        0.139,
+        0.044,
+        0.006,
+        0.014,
+        0.001,
+        0.002,
+        0.011,
+        0.0,
+        0.0,
+        0.005
+      ],
+      "highsat_share": 0.0676,
+      "sym": 0.7826,
+      "density": {
+        "edge_center": 0.1633,
+        "edge_ring": 0.0825,
+        "edge_diff": 0.0809,
+        "dev_center": 0.2772,
+        "dev_ring": 0.1602,
+        "dev_diff": 0.1169,
+        "blk_center": 0.2787,
+        "blk_ring": 0.1604,
+        "blk_diff": 0.1183,
+        "blk_range": 0.4884,
+        "blk_cv": 0.4722
+      },
+      "top6_dominant": [
+        {
+          "hex": "#FFFFFF",
+          "rgb": [
+            254.7,
+            254.6,
+            254.7
+          ],
+          "share_pct": 39.775
+        },
+        {
+          "hex": "#ACACAC",
+          "rgb": [
+            171.6,
+            171.5,
+            171.9
+          ],
+          "share_pct": 26.46
+        },
+        {
+          "hex": "#B1B1B1",
+          "rgb": [
+            177.0,
+            176.9,
+            177.0
+          ],
+          "share_pct": 3.775
+        },
+        {
+          "hex": "#A4A4A4",
+          "rgb": [
+            164.3,
+            163.9,
+            164.2
+          ],
+          "share_pct": 1.956
+        },
+        {
+          "hex": "#F4F3F4",
+          "rgb": [
+            243.8,
+            243.5,
+            243.7
+          ],
+          "share_pct": 1.526
+        },
+        {
+          "hex": "#9C9B9C",
+          "rgb": [
+            155.6,
+            155.4,
+            155.6
+          ],
+          "share_pct": 1.119
+        }
+      ]
+    },
+    {
+      "frame": "007.jpg",
+      "t_sec": 6,
+      "bg_hex": "#FEFEFE",
+      "bg_share_pct": 12.944,
+      "accent_hex": "#0C967A",
+      "accent_share_pct": 2.374,
+      "accent_rule": "自定：与底色 RGB 距离最大且占比>=1% 的量化色（读帧核对见拆解文件）",
+      "dist_rgb_accent_bg": 294.9,
+      "tol_rel_k035": 103.22,
+      "accent_area_pct_relRGB_k035": 23.63,
+      "accent_area_pct_absRGB_tol60": 12.148,
+      "dE76_accent_bg": 60.06,
+      "accent_area_pct_relLAB_k035": 17.088,
+      "bg_lum_border": 218.3,
+      "huebins": 3,
+      "hue_share_12": [
+        0.002,
+        0.066,
+        0.003,
+        0.001,
+        0.003,
+        0.872,
+        0.051,
+        0.0,
+        0.001,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "highsat_share": 0.3488,
+      "sym": 0.8057,
+      "density": {
+        "edge_center": 0.15,
+        "edge_ring": 0.105,
+        "edge_diff": 0.0451,
+        "dev_center": 0.2166,
+        "dev_ring": 0.2938,
+        "dev_diff": -0.0773,
+        "blk_center": 0.2168,
+        "blk_ring": 0.2927,
+        "blk_diff": -0.0759,
+        "blk_range": 0.4744,
+        "blk_cv": 0.4308
+      },
+      "top6_dominant": [
+        {
+          "hex": "#FEFEFE",
+          "rgb": [
+            254.1,
+            253.9,
+            254.3
+          ],
+          "share_pct": 12.944
+        },
+        {
+          "hex": "#ABA9AA",
+          "rgb": [
+            171.0,
+            169.4,
+            170.4
+          ],
+          "share_pct": 4.515
+        },
+        {
+          "hex": "#B8AACB",
+          "rgb": [
+            184.3,
+            170.1,
+            203.5
+          ],
+          "share_pct": 4.283
+        },
+        {
+          "hex": "#0C967A",
+          "rgb": [
+            11.6,
+            150.4,
+            122.2
+          ],
+          "share_pct": 2.374
+        },
+        {
+          "hex": "#B6AACA",
+          "rgb": [
+            182.1,
+            170.1,
+            202.2
+          ],
+          "share_pct": 2.351
+        },
+        {
+          "hex": "#F4F3F4",
+          "rgb": [
+            243.8,
+            243.5,
+            244.5
+          ],
+          "share_pct": 2.345
+        }
+      ]
+    },
+    {
+      "frame": "008.jpg",
+      "t_sec": 7,
+      "bg_hex": "#B8AACB",
+      "bg_share_pct": 64.292,
+      "accent_hex": "#FFFDFE",
+      "accent_share_pct": 3.256,
+      "accent_rule": "自定：与底色 RGB 距离最大且占比>=1% 的量化色（读帧核对见拆解文件）",
+      "dist_rgb_accent_bg": 120.27,
+      "tol_rel_k035": 42.09,
+      "accent_area_pct_relRGB_k035": 4.338,
+      "accent_area_pct_absRGB_tol60": 5.312,
+      "dE76_accent_bg": 33.01,
+      "accent_area_pct_relLAB_k035": 4.203,
+      "bg_lum_border": 186.0,
+      "huebins": 1,
+      "hue_share_12": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.992,
+        0.008,
+        0.0,
+        0.0
+      ],
+      "highsat_share": 0.0251,
+      "sym": 0.9367,
+      "density": {
+        "edge_center": 0.0448,
+        "edge_ring": 0.0528,
+        "edge_diff": -0.008,
+        "dev_center": 0.0314,
+        "dev_ring": 0.0451,
+        "dev_diff": -0.0137,
+        "blk_center": 0.0314,
+        "blk_ring": 0.0447,
+        "blk_diff": -0.0133,
+        "blk_range": 0.1208,
+        "blk_cv": 0.8603
+      },
+      "top6_dominant": [
+        {
+          "hex": "#B8AACB",
+          "rgb": [
+            184.1,
+            170.1,
+            203.3
+          ],
+          "share_pct": 64.292
+        },
+        {
+          "hex": "#D2C4E3",
+          "rgb": [
+            209.8,
+            195.5,
+            227.4
+          ],
+          "share_pct": 4.179
+        },
+        {
+          "hex": "#D0C6DF",
+          "rgb": [
+            208.0,
+            198.0,
+            222.9
+          ],
+          "share_pct": 3.497
+        },
+        {
+          "hex": "#B6AACA",
+          "rgb": [
+            182.5,
+            169.6,
+            202.4
+          ],
+          "share_pct": 3.269
+        },
+        {
+          "hex": "#FFFDFE",
+          "rgb": [
+            254.6,
+            253.0,
+            254.5
+          ],
+          "share_pct": 3.256
+        },
+        {
+          "hex": "#B2A5C4",
+          "rgb": [
+            178.1,
+            164.7,
+            196.3
+          ],
+          "share_pct": 1.337
+        }
+      ]
+    },
+    {
+      "frame": "009.jpg",
+      "t_sec": 8,
+      "bg_hex": "#E1F5F6",
+      "bg_share_pct": 24.242,
+      "accent_hex": "#C4AEDC",
+      "accent_share_pct": 5.411,
+      "accent_rule": "自定：与底色 RGB 距离最大且占比>=1% 的量化色（读帧核对见拆解文件）",
+      "dist_rgb_accent_bg": 80.75,
+      "tol_rel_k035": 28.26,
+      "accent_area_pct_relRGB_k035": 7.249,
+      "accent_area_pct_absRGB_tol60": 52.196,
+      "dE76_accent_bg": 35.6,
+      "accent_area_pct_relLAB_k035": 7.815,
+      "bg_lum_border": 236.3,
+      "huebins": 3,
+      "hue_share_12": [
+        0.006,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.005,
+        0.006,
+        0.83,
+        0.138,
+        0.014,
+        0.0,
+        0.0
+      ],
+      "highsat_share": 0.4949,
+      "sym": 0.9102,
+      "density": {
+        "edge_center": 0.1129,
+        "edge_ring": 0.0219,
+        "edge_diff": 0.091,
+        "dev_center": 0.1414,
+        "dev_ring": 0.0549,
+        "dev_diff": 0.0865,
+        "blk_center": 0.1418,
+        "blk_ring": 0.0553,
+        "blk_diff": 0.0864,
+        "blk_range": 0.2549,
+        "blk_cv": 0.6885
+      },
+      "top6_dominant": [
+        {
+          "hex": "#E1F5F6",
+          "rgb": [
+            224.6,
+            244.8,
+            245.7
+          ],
+          "share_pct": 24.242
+        },
+        {
+          "hex": "#B3D0FC",
+          "rgb": [
+            178.9,
+            208.2,
+            252.0
+          ],
+          "share_pct": 18.839
+        },
+        {
+          "hex": "#B5CEFC",
+          "rgb": [
+            181.0,
+            206.3,
+            252.2
+          ],
+          "share_pct": 13.361
+        },
+        {
+          "hex": "#E1F5F9",
+          "rgb": [
+            224.7,
+            244.6,
+            248.5
+          ],
+          "share_pct": 5.967
+        },
+        {
+          "hex": "#C4AEDC",
+          "rgb": [
+            195.9,
+            173.9,
+            219.8
+          ],
+          "share_pct": 5.411
+        },
+        {
+          "hex": "#DEF5F5",
+          "rgb": [
+            222.1,
+            244.9,
+            245.3
+          ],
+          "share_pct": 4.059
+        }
+      ]
+    },
+    {
+      "frame": "010.jpg",
+      "t_sec": 9,
+      "bg_hex": "#DDC7C9",
+      "bg_share_pct": 16.858,
+      "accent_hex": "#B38A8D",
+      "accent_share_pct": 3.055,
+      "accent_rule": "自定：与底色 RGB 距离最大且占比>=1% 的量化色（读帧核对见拆解文件）",
+      "dist_rgb_accent_bg": 95.59,
+      "tol_rel_k035": 33.45,
+      "accent_area_pct_relRGB_k035": 32.91,
+      "accent_area_pct_absRGB_tol60": 61.113,
+      "dE76_accent_bg": 22.42,
+      "accent_area_pct_relLAB_k035": 33.174,
+      "bg_lum_border": 177.7,
+      "huebins": 4,
+      "hue_share_12": [
+        0.038,
+        0.024,
+        0.007,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.027,
+        0.0,
+        0.0,
+        0.0,
+        0.903
+      ],
+      "highsat_share": 0.5861,
+      "sym": 0.8642,
+      "density": {
+        "edge_center": 0.1604,
+        "edge_ring": 0.0959,
+        "edge_diff": 0.0645,
+        "dev_center": 0.1183,
+        "dev_ring": 0.0855,
+        "dev_diff": 0.0328,
+        "blk_center": 0.1178,
+        "blk_ring": 0.086,
+        "blk_diff": 0.0319,
+        "blk_range": 0.2411,
+        "blk_cv": 0.5012
+      },
+      "top6_dominant": [
+        {
+          "hex": "#DDC7C9",
+          "rgb": [
+            221.3,
+            198.9,
+            201.0
+          ],
+          "share_pct": 16.858
+        },
+        {
+          "hex": "#D4A2A6",
+          "rgb": [
+            211.6,
+            161.7,
+            166.4
+          ],
+          "share_pct": 8.424
+        },
+        {
+          "hex": "#CC9CA2",
+          "rgb": [
+            203.8,
+            156.4,
+            161.5
+          ],
+          "share_pct": 5.18
+        },
+        {
+          "hex": "#D4A2A9",
+          "rgb": [
+            212.4,
+            161.8,
+            168.7
+          ],
+          "share_pct": 4.992
+        },
+        {
+          "hex": "#C2969A",
+          "rgb": [
+            194.5,
+            149.5,
+            154.2
+          ],
+          "share_pct": 4.028
+        },
+        {
+          "hex": "#B38A8D",
+          "rgb": [
+            178.7,
+            137.6,
+            141.3
+          ],
+          "share_pct": 3.055
+        }
+      ]
+    },
+    {
+      "frame": "011.jpg",
+      "t_sec": 10,
+      "bg_hex": "#DDC7C9",
+      "bg_share_pct": 13.312,
+      "accent_hex": "#AD858A",
+      "accent_share_pct": 2.396,
+      "accent_rule": "自定：与底色 RGB 距离最大且占比>=1% 的量化色（读帧核对见拆解文件）",
+      "dist_rgb_accent_bg": 103.45,
+      "tol_rel_k035": 36.21,
+      "accent_area_pct_relRGB_k035": 26.494,
+      "accent_area_pct_absRGB_tol60": 57.444,
+      "dE76_accent_bg": 24.02,
+      "accent_area_pct_relLAB_k035": 24.696,
+      "bg_lum_border": 177.3,
+      "huebins": 3,
+      "hue_share_12": [
+        0.037,
+        0.175,
+        0.005,
+        0.002,
+        0.0,
+        0.004,
+        0.005,
+        0.002,
+        0.0,
+        0.0,
+        0.0,
+        0.768
+      ],
+      "highsat_share": 0.6304,
+      "sym": 0.8845,
+      "density": {
+        "edge_center": 0.1733,
+        "edge_ring": 0.0691,
+        "edge_diff": 0.1041,
+        "dev_center": 0.1665,
+        "dev_ring": 0.0766,
+        "dev_diff": 0.0899,
+        "blk_center": 0.1678,
+        "blk_ring": 0.0767,
+        "blk_diff": 0.0911,
+        "blk_range": 0.341,
+        "blk_cv": 0.5723
+      },
+      "top6_dominant": [
+        {
+          "hex": "#DDC7C9",
+          "rgb": [
+            221.4,
+            198.7,
+            201.0
+          ],
+          "share_pct": 13.312
+        },
+        {
+          "hex": "#D3A2A6",
+          "rgb": [
+            211.5,
+            161.7,
+            166.4
+          ],
+          "share_pct": 6.562
+        },
+        {
+          "hex": "#D4A2A9",
+          "rgb": [
+            212.2,
+            162.0,
+            168.8
+          ],
+          "share_pct": 5.726
+        },
+        {
+          "hex": "#CC9CA2",
+          "rgb": [
+            203.8,
+            156.2,
+            161.7
+          ],
+          "share_pct": 4.81
+        },
+        {
+          "hex": "#C3959A",
+          "rgb": [
+            194.6,
+            149.3,
+            154.3
+          ],
+          "share_pct": 3.803
+        },
+        {
+          "hex": "#AD858A",
+          "rgb": [
+            172.9,
+            132.8,
+            137.7
+          ],
+          "share_pct": 2.396
+        }
+      ]
+    },
+    {
+      "frame": "012.jpg",
+      "t_sec": 11,
+      "bg_hex": "#BCAA65",
+      "bg_share_pct": 6.024,
+      "accent_hex": "#DBC98B",
+      "accent_share_pct": 5.841,
+      "accent_rule": "自定：与底色 RGB 距离最大且占比>=1% 的量化色（读帧核对见拆解文件）",
+      "dist_rgb_accent_bg": 57.95,
+      "tol_rel_k035": 20.28,
+      "accent_area_pct_relRGB_k035": 37.842,
+      "accent_area_pct_absRGB_tol60": 77.595,
+      "dE76_accent_bg": 12.29,
+      "accent_area_pct_relLAB_k035": 25.506,
+      "bg_lum_border": 181.0,
+      "huebins": 3,
+      "hue_share_12": [
+        0.024,
+        0.952,
+        0.001,
+        0.0,
+        0.001,
+        0.015,
+        0.0,
+        0.0,
+        0.008,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "highsat_share": 0.945,
+      "sym": 0.895,
+      "density": {
+        "edge_center": 0.0761,
+        "edge_ring": 0.0284,
+        "edge_diff": 0.0477,
+        "dev_center": 0.166,
+        "dev_ring": 0.0762,
+        "dev_diff": 0.0897,
+        "blk_center": 0.1667,
+        "blk_ring": 0.0764,
+        "blk_diff": 0.0904,
+        "blk_range": 0.327,
+        "blk_cv": 0.86
+      },
+      "top6_dominant": [
+        {
+          "hex": "#BCAA65",
+          "rgb": [
+            188.1,
+            170.3,
+            101.2
+          ],
+          "share_pct": 6.024
+        },
+        {
+          "hex": "#DBC98B",
+          "rgb": [
+            218.5,
+            201.4,
+            139.5
+          ],
+          "share_pct": 5.841
+        },
+        {
+          "hex": "#D5C483",
+          "rgb": [
+            212.7,
+            195.5,
+            130.6
+          ],
+          "share_pct": 5.714
+        },
+        {
+          "hex": "#C3B26D",
+          "rgb": [
+            195.5,
+            178.0,
+            109.1
+          ],
+          "share_pct": 5.153
+        },
+        {
+          "hex": "#CEBC79",
+          "rgb": [
+            205.5,
+            187.8,
+            121.3
+          ],
+          "share_pct": 4.726
+        },
+        {
+          "hex": "#D2C17D",
+          "rgb": [
+            210.3,
+            193.0,
+            125.3
+          ],
+          "share_pct": 4.716
+        }
+      ]
+    },
+    {
+      "frame": "013.jpg",
+      "t_sec": 12,
+      "bg_hex": "#D3E4AC",
+      "bg_share_pct": 28.781,
+      "accent_hex": "#FDFFFB",
+      "accent_share_pct": 4.533,
+      "accent_rule": "自定：与底色 RGB 距离最大且占比>=1% 的量化色（读帧核对见拆解文件）",
+      "dist_rgb_accent_bg": 93.94,
+      "tol_rel_k035": 32.88,
+      "accent_area_pct_relRGB_k035": 14.719,
+      "accent_area_pct_absRGB_tol60": 19.777,
+      "dE76_accent_bg": 30.14,
+      "accent_area_pct_relLAB_k035": 12.21,
+      "bg_lum_border": 203.0,
+      "huebins": 1,
+      "hue_share_12": [
+        0.0,
+        0.001,
+        0.998,
+        0.001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "highsat_share": 0.7193,
+      "sym": 0.8864,
+      "density": {
+        "edge_center": 0.2104,
+        "edge_ring": 0.1841,
+        "edge_diff": 0.0263,
+        "dev_center": 0.1019,
+        "dev_ring": 0.0723,
+        "dev_diff": 0.0296,
+        "blk_center": 0.1011,
+        "blk_ring": 0.0727,
+        "blk_diff": 0.0284,
+        "blk_range": 0.1038,
+        "blk_cv": 0.2786
+      },
+      "top6_dominant": [
+        {
+          "hex": "#D3E4AC",
+          "rgb": [
+            211.2,
+            228.0,
+            171.9
+          ],
+          "share_pct": 28.781
+        },
+        {
+          "hex": "#B5C393",
+          "rgb": [
+            180.6,
+            195.0,
+            146.5
+          ],
+          "share_pct": 7.452
+        },
+        {
+          "hex": "#FDFFFB",
+          "rgb": [
+            253.4,
+            254.9,
+            251.4
+          ],
+          "share_pct": 4.533
+        },
+        {
+          "hex": "#BDCB9A",
+          "rgb": [
+            188.8,
+            203.1,
+            154.2
+          ],
+          "share_pct": 4.016
+        },
+        {
+          "hex": "#C5D3A2",
+          "rgb": [
+            196.8,
+            211.2,
+            162.1
+          ],
+          "share_pct": 2.661
+        },
+        {
+          "hex": "#FBFEF4",
+          "rgb": [
+            250.9,
+            254.2,
+            244.3
+          ],
+          "share_pct": 2.494
+        }
+      ]
+    },
+    {
+      "frame": "014.jpg",
+      "t_sec": 13,
+      "bg_hex": "#D3E4AC",
+      "bg_share_pct": 23.767,
+      "accent_hex": "#FDFFFC",
+      "accent_share_pct": 6.751,
+      "accent_rule": "自定：与底色 RGB 距离最大且占比>=1% 的量化色（读帧核对见拆解文件）",
+      "dist_rgb_accent_bg": 94.85,
+      "tol_rel_k035": 33.2,
+      "accent_area_pct_relRGB_k035": 14.706,
+      "accent_area_pct_absRGB_tol60": 19.367,
+      "dE76_accent_bg": 30.81,
+      "accent_area_pct_relLAB_k035": 13.312,
+      "bg_lum_border": 197.0,
+      "huebins": 5,
+      "hue_share_12": [
+        0.017,
+        0.018,
+        0.914,
+        0.003,
+        0.001,
+        0.005,
+        0.01,
+        0.005,
+        0.011,
+        0.0,
+        0.0,
+        0.016
+      ],
+      "highsat_share": 0.7132,
+      "sym": 0.8052,
+      "density": {
+        "edge_center": 0.1837,
+        "edge_ring": 0.1439,
+        "edge_diff": 0.0398,
+        "dev_center": 0.2207,
+        "dev_ring": 0.0913,
+        "dev_diff": 0.1294,
+        "blk_center": 0.2226,
+        "blk_ring": 0.0914,
+        "blk_diff": 0.1312,
+        "blk_range": 0.4518,
+        "blk_cv": 0.827
+      },
+      "top6_dominant": [
+        {
+          "hex": "#D3E4AC",
+          "rgb": [
+            211.3,
+            228.1,
+            171.7
+          ],
+          "share_pct": 23.767
+        },
+        {
+          "hex": "#FDFFFC",
+          "rgb": [
+            253.2,
+            254.8,
+            252.5
+          ],
+          "share_pct": 6.751
+        },
+        {
+          "hex": "#B5C393",
+          "rgb": [
+            180.8,
+            194.9,
+            146.6
+          ],
+          "share_pct": 6.215
+        },
+        {
+          "hex": "#BDCB9A",
+          "rgb": [
+            188.9,
+            203.1,
+            154.1
+          ],
+          "share_pct": 3.208
+        },
+        {
+          "hex": "#C5D3A2",
+          "rgb": [
+            197.1,
+            211.4,
+            162.0
+          ],
+          "share_pct": 2.256
+        },
+        {
+          "hex": "#EFF6E2",
+          "rgb": [
+            238.6,
+            246.1,
+            225.8
+          ],
+          "share_pct": 2.192
+        }
+      ]
+    },
+    {
+      "frame": "015.jpg",
+      "t_sec": 14,
+      "bg_hex": "#FFFFFF",
+      "bg_share_pct": 39.682,
+      "accent_hex": "#CEEEE6",
+      "accent_share_pct": 2.481,
+      "accent_rule": "自定：与底色 RGB 距离最大且占比>=1% 的量化色（读帧核对见拆解文件）",
+      "dist_rgb_accent_bg": 56.65,
+      "tol_rel_k035": 19.83,
+      "accent_area_pct_relRGB_k035": 36.254,
+      "accent_area_pct_absRGB_tol60": 85.088,
+      "dE76_accent_bg": 14.38,
+      "accent_area_pct_relLAB_k035": 35.723,
+      "bg_lum_border": 191.7,
+      "huebins": 4,
+      "hue_share_12": [
+        0.006,
+        0.012,
+        0.742,
+        0.0,
+        0.006,
+        0.142,
+        0.001,
+        0.001,
+        0.086,
+        0.003,
+        0.0,
+        0.0
+      ],
+      "highsat_share": 0.1184,
+      "sym": 0.8943,
+      "density": {
+        "edge_center": 0.0469,
+        "edge_ring": 0.0381,
+        "edge_diff": 0.0088,
+        "dev_center": 0.1796,
+        "dev_ring": 0.1835,
+        "dev_diff": -0.0039,
+        "blk_center": 0.1807,
+        "blk_ring": 0.1837,
+        "blk_diff": -0.003,
+        "blk_range": 0.1853,
+        "blk_cv": 0.1965
+      },
+      "top6_dominant": [
+        {
+          "hex": "#FFFFFF",
+          "rgb": [
+            254.5,
+            254.8,
+            254.6
+          ],
+          "share_pct": 39.682
+        },
+        {
+          "hex": "#CFF0E7",
+          "rgb": [
+            206.7,
+            240.2,
+            230.9
+          ],
+          "share_pct": 11.354
+        },
+        {
+          "hex": "#D0EFE7",
+          "rgb": [
+            208.1,
+            239.0,
+            230.9
+          ],
+          "share_pct": 9.267
+        },
+        {
+          "hex": "#D2F1E9",
+          "rgb": [
+            209.8,
+            241.3,
+            233.0
+          ],
+          "share_pct": 5.712
+        },
+        {
+          "hex": "#CEEEE6",
+          "rgb": [
+            206.4,
+            238.2,
+            229.7
+          ],
+          "share_pct": 2.481
+        },
+        {
+          "hex": "#D0F0E5",
+          "rgb": [
+            208.3,
+            240.3,
+            229.3
+          ],
+          "share_pct": 2.436
+        }
+      ]
+    },
+    {
+      "frame": "016.jpg",
+      "t_sec": 15,
+      "bg_hex": "#FFFFFF",
+      "bg_share_pct": 32.999,
+      "accent_hex": "#CEEDE4",
+      "accent_share_pct": 1.847,
+      "accent_rule": "自定：与底色 RGB 距离最大且占比>=1% 的量化色（读帧核对见拆解文件）",
+      "dist_rgb_accent_bg": 58.13,
+      "tol_rel_k035": 20.34,
+      "accent_area_pct_relRGB_k035": 35.433,
+      "accent_area_pct_absRGB_tol60": 93.096,
+      "dE76_accent_bg": 14.6,
+      "accent_area_pct_relLAB_k035": 35.226,
+      "bg_lum_border": 240.8,
+      "huebins": 6,
+      "hue_share_12": [
+        0.211,
+        0.018,
+        0.005,
+        0.002,
+        0.034,
+        0.543,
+        0.051,
+        0.007,
+        0.112,
+        0.003,
+        0.002,
+        0.009
+      ],
+      "highsat_share": 0.0369,
+      "sym": 0.9016,
+      "density": {
+        "edge_center": 0.0997,
+        "edge_ring": 0.0131,
+        "edge_diff": 0.0865,
+        "dev_center": 0.1282,
+        "dev_ring": 0.0562,
+        "dev_diff": 0.072,
+        "blk_center": 0.1276,
+        "blk_ring": 0.0564,
+        "blk_diff": 0.0711,
+        "blk_range": 0.29,
+        "blk_cv": 0.8615
+      },
+      "top6_dominant": [
+        {
+          "hex": "#FFFFFF",
+          "rgb": [
+            254.6,
+            254.8,
+            254.6
+          ],
+          "share_pct": 32.999
+        },
+        {
+          "hex": "#CFF0E7",
+          "rgb": [
+            206.8,
+            240.1,
+            230.7
+          ],
+          "share_pct": 21.036
+        },
+        {
+          "hex": "#E2FCF3",
+          "rgb": [
+            226.3,
+            251.9,
+            243.2
+          ],
+          "share_pct": 15.942
+        },
+        {
+          "hex": "#D0EFE7",
+          "rgb": [
+            208.4,
+            238.8,
+            230.7
+          ],
+          "share_pct": 3.29
+        },
+        {
+          "hex": "#CFF0E9",
+          "rgb": [
+            206.6,
+            240.1,
+            232.6
+          ],
+          "share_pct": 3.03
+        },
+        {
+          "hex": "#CEEDE4",
+          "rgb": [
+            205.7,
+            237.3,
+            228.5
+          ],
+          "share_pct": 1.847
+        }
+      ]
+    },
+    {
+      "frame": "017.jpg",
+      "t_sec": 16,
+      "bg_hex": "#E8F4F1",
+      "bg_share_pct": 5.394,
+      "accent_hex": "#1C1413",
+      "accent_share_pct": 4.406,
+      "accent_rule": "自定：与底色 RGB 距离最大且占比>=1% 的量化色（读帧核对见拆解文件）",
+      "dist_rgb_accent_bg": 375.78,
+      "tol_rel_k035": 131.52,
+      "accent_area_pct_relRGB_k035": 78.889,
+      "accent_area_pct_absRGB_tol60": 59.184,
+      "dE76_accent_bg": 88.52,
+      "accent_area_pct_relLAB_k035": 64.269,
+      "bg_lum_border": 24.7,
+      "huebins": 3,
+      "hue_share_12": [
+        0.72,
+        0.226,
+        0.001,
+        0.001,
+        0.005,
+        0.009,
+        0.0,
+        0.0,
+        0.031,
+        0.001,
+        0.001,
+        0.006
+      ],
+      "highsat_share": 0.5426,
+      "sym": 0.856,
+      "density": {
+        "edge_center": 0.0539,
+        "edge_ring": 0.0427,
+        "edge_diff": 0.0112,
+        "dev_center": 0.4477,
+        "dev_ring": 0.1202,
+        "dev_diff": 0.3275,
+        "blk_center": 0.4522,
+        "blk_ring": 0.1217,
+        "blk_diff": 0.3305,
+        "blk_range": 0.8244,
+        "blk_cv": 1.1584
+      },
+      "top6_dominant": [
+        {
+          "hex": "#E8F4F1",
+          "rgb": [
+            232.2,
+            243.9,
+            240.9
+          ],
+          "share_pct": 5.394
+        },
+        {
+          "hex": "#1C1413",
+          "rgb": [
+            28.3,
+            19.8,
+            18.6
+          ],
+          "share_pct": 4.406
+        },
+        {
+          "hex": "#231915",
+          "rgb": [
+            35.1,
+            25.1,
+            21.5
+          ],
+          "share_pct": 3.524
+        },
+        {
+          "hex": "#251A19",
+          "rgb": [
+            36.6,
+            26.1,
+            25.4
+          ],
+          "share_pct": 3.426
+        },
+        {
+          "hex": "#E6F4EF",
+          "rgb": [
+            229.7,
+            243.6,
+            238.8
+          ],
+          "share_pct": 2.601
+        },
+        {
+          "hex": "#2B1D1B",
+          "rgb": [
+            42.9,
+            29.0,
+            26.7
+          ],
+          "share_pct": 2.413
+        }
+      ]
+    }
+  ]
+}

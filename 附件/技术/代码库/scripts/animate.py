@@ -18,6 +18,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from PIL import Image
 from pc.core import Canvas
 from pc.layer import render_layer, resolve_paths
+from pc.motion import layers_at
 from pc import post
 
 # 常见安装位置（只是省事用，不写死任何一台机器的路径）；真正的兜底是下面的 PATH 查找。
@@ -52,10 +53,8 @@ def find_ffmpeg():
 def render_frame(recipe, t, cache):
     W, H = recipe["canvas"]["w"], recipe["canvas"]["h"]
     c = Canvas(W, H, recipe["palette"]["bg"], seed=int(recipe.get("seed", 0)))
-    for layer in recipe["layers"]:
-        if layer.get("t_in", 0.0) > t:
-            continue
-        render_layer(c, layer, W, H, t, cache)
+    for index, layer, delta in layers_at(recipe, W, H, t):
+        render_layer(c, layer, W, H, t, cache, offset=delta, layer_index=index)
     return post.finish(c, recipe, t)
 
 

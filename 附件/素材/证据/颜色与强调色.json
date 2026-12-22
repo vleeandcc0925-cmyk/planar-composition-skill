@@ -1,0 +1,497 @@
+{
+ "source": "13442240059996129.mp4",
+ "method": "480 宽缩略图（PIL LANCZOS）；底色=16 级量化众数格；强调色候选=占比≥1% 且离底色最远的格；甲R=RGB 欧氏距离；丁R=CIELAB ΔE；k=0.35",
+ "self_defined": [
+  "缩略图重采样用 LANCZOS",
+  "底色取 16 级量化众数格",
+  "强调色候选的挑选规则"
+ ],
+ "frames": {
+  "0": {
+   "thumb": "480x270 (PIL LANCZOS)",
+   "bg_hex": "#E7E6EA",
+   "bg_share_pct": 27.309,
+   "accent_candidate_hex": "#07070A",
+   "accent_candidate_bin_share_pct": 1.311,
+   "D_rgb": 387.526,
+   "tol_rgb": 135.634,
+   "accent_area_jiaR_pct": 9.5802,
+   "jiaR_triple": "甲R｜k=0.35（等效 tol=135.6）｜480 宽｜9.5802%",
+   "dE_bg_accent": 89.649,
+   "tol_dE": 31.377,
+   "accent_area_dingR_pct": 9.3164,
+   "dingR_triple": "丁R｜k=0.35（等效 tol=31.38）｜480 宽｜9.3164%",
+   "highsat_pixel_share_pct": 0.0,
+   "hue_buckets": [],
+   "hue_bucket_count": 0,
+   "gray": {
+    "meanY": 173.42,
+    "stdY": 61.41,
+    "near_black_pct": 1.563,
+    "near_white_pct": 0.586,
+    "p05": 28.6,
+    "p95": 234.4
+   },
+   "top_bins": [
+    {
+     "hex": "#E7E6EA",
+     "share_pct": 27.309
+    },
+    {
+     "hex": "#979699",
+     "share_pct": 6.704
+    },
+    {
+     "hex": "#878789",
+     "share_pct": 6.327
+    },
+    {
+     "hex": "#A7A6A9",
+     "share_pct": 6.196
+    },
+    {
+     "hex": "#C7C6CA",
+     "share_pct": 6.181
+    },
+    {
+     "hex": "#D6D5DA",
+     "share_pct": 6.167
+    }
+   ],
+   "scene": "A",
+   "t": 0.0
+  },
+  "11": {
+   "thumb": "480x270 (PIL LANCZOS)",
+   "bg_hex": "#E7E6E9",
+   "bg_share_pct": 31.258,
+   "accent_candidate_hex": "#060608",
+   "accent_candidate_bin_share_pct": 1.117,
+   "D_rgb": 389.731,
+   "tol_rgb": 136.406,
+   "accent_area_jiaR_pct": 6.2863,
+   "jiaR_triple": "甲R｜k=0.35（等效 tol=136.4）｜480 宽｜6.2863%",
+   "dE_bg_accent": 89.944,
+   "tol_dE": 31.48,
+   "accent_area_dingR_pct": 5.8688,
+   "dingR_triple": "丁R｜k=0.35（等效 tol=31.48）｜480 宽｜5.8688%",
+   "highsat_pixel_share_pct": 0.0,
+   "hue_buckets": [],
+   "hue_bucket_count": 0,
+   "gray": {
+    "meanY": 181.21,
+    "stdY": 56.51,
+    "near_black_pct": 1.29,
+    "near_white_pct": 0.644,
+    "p05": 56.4,
+    "p95": 235.4
+   },
+   "top_bins": [
+    {
+     "hex": "#E7E6E9",
+     "share_pct": 31.258
+    },
+    {
+     "hex": "#C7C6C9",
+     "share_pct": 6.882
+    },
+    {
+     "hex": "#979699",
+     "share_pct": 6.511
+    },
+    {
+     "hex": "#A7A6A9",
+     "share_pct": 6.101
+    },
+    {
+     "hex": "#D7D6DA",
+     "share_pct": 6.041
+    },
+    {
+     "hex": "#B7B6B9",
+     "share_pct": 6.016
+    }
+   ],
+   "scene": "A",
+   "t": 0.3667
+  },
+  "22": {
+   "thumb": "480x270 (PIL LANCZOS)",
+   "bg_hex": "#E7E6E9",
+   "bg_share_pct": 29.87,
+   "accent_candidate_hex": "#08070B",
+   "accent_candidate_bin_share_pct": 1.65,
+   "D_rgb": 386.539,
+   "tol_rgb": 135.288,
+   "accent_area_jiaR_pct": 4.196,
+   "jiaR_triple": "甲R｜k=0.35（等效 tol=135.3）｜480 宽｜4.1960%",
+   "dE_bg_accent": 89.507,
+   "tol_dE": 31.327,
+   "accent_area_dingR_pct": 3.8665,
+   "dingR_triple": "丁R｜k=0.35（等效 tol=31.33）｜480 宽｜3.8665%",
+   "highsat_pixel_share_pct": 0.0,
+   "hue_buckets": [],
+   "hue_bucket_count": 0,
+   "gray": {
+    "meanY": 183.7,
+    "stdY": 53.23,
+    "near_black_pct": 1.94,
+    "near_white_pct": 0.165,
+    "p05": 94.4,
+    "p95": 235.6
+   },
+   "top_bins": [
+    {
+     "hex": "#E7E6E9",
+     "share_pct": 29.87
+    },
+    {
+     "hex": "#878689",
+     "share_pct": 7.257
+    },
+    {
+     "hex": "#979699",
+     "share_pct": 6.907
+    },
+    {
+     "hex": "#A7A6A9",
+     "share_pct": 6.34
+    },
+    {
+     "hex": "#D7D6DA",
+     "share_pct": 6.279
+    },
+    {
+     "hex": "#C6C5C9",
+     "share_pct": 5.91
+    }
+   ],
+   "scene": "A",
+   "t": 0.7333
+  },
+  "23": {
+   "thumb": "480x270 (PIL LANCZOS)",
+   "bg_hex": "#08070A",
+   "bg_share_pct": 64.015,
+   "accent_candidate_hex": "#EEEDF1",
+   "accent_candidate_bin_share_pct": 1.178,
+   "D_rgb": 399.262,
+   "tol_rgb": 139.742,
+   "accent_area_jiaR_pct": 16.4344,
+   "jiaR_triple": "甲R｜k=0.35（等效 tol=139.7）｜480 宽｜16.4344%",
+   "dE_bg_accent": 91.907,
+   "tol_dE": 32.168,
+   "accent_area_dingR_pct": 17.4066,
+   "dingR_triple": "丁R｜k=0.35（等效 tol=32.17）｜480 宽｜17.4066%",
+   "highsat_pixel_share_pct": 0.0,
+   "hue_buckets": [],
+   "hue_bucket_count": 0,
+   "gray": {
+    "meanY": 52.66,
+    "stdY": 78.1,
+    "near_black_pct": 67.218,
+    "near_white_pct": 0.225,
+    "p05": 5.4,
+    "p95": 231.0
+   },
+   "top_bins": [
+    {
+     "hex": "#08070A",
+     "share_pct": 64.015
+    },
+    {
+     "hex": "#E9E9EA",
+     "share_pct": 5.397
+    },
+    {
+     "hex": "#151418",
+     "share_pct": 5.079
+    },
+    {
+     "hex": "#D8D8D9",
+     "share_pct": 2.551
+    },
+    {
+     "hex": "#0E0D11",
+     "share_pct": 2.215
+    },
+    {
+     "hex": "#C7C7C9",
+     "share_pct": 1.977
+    }
+   ],
+   "scene": "B",
+   "t": 0.7667
+  },
+  "40": {
+   "thumb": "480x270 (PIL LANCZOS)",
+   "bg_hex": "#08070A",
+   "bg_share_pct": 48.073,
+   "accent_candidate_hex": "#EEEDF1",
+   "accent_candidate_bin_share_pct": 2.722,
+   "D_rgb": 399.908,
+   "tol_rgb": 139.968,
+   "accent_area_jiaR_pct": 30.3248,
+   "jiaR_triple": "甲R｜k=0.35（等效 tol=140.0）｜480 宽｜30.3248%",
+   "dE_bg_accent": 92.101,
+   "tol_dE": 32.235,
+   "accent_area_dingR_pct": 31.3843,
+   "dingR_triple": "丁R｜k=0.35（等效 tol=32.24）｜480 宽｜31.3843%",
+   "highsat_pixel_share_pct": 0.0,
+   "hue_buckets": [],
+   "hue_bucket_count": 0,
+   "gray": {
+    "meanY": 82.77,
+    "stdY": 92.89,
+    "near_black_pct": 51.868,
+    "near_white_pct": 0.881,
+    "p05": 5.4,
+    "p95": 236.4
+   },
+   "top_bins": [
+    {
+     "hex": "#08070A",
+     "share_pct": 48.073
+    },
+    {
+     "hex": "#E8E7EA",
+     "share_pct": 8.971
+    },
+    {
+     "hex": "#151417",
+     "share_pct": 5.492
+    },
+    {
+     "hex": "#D7D6D9",
+     "share_pct": 4.129
+    },
+    {
+     "hex": "#C7C6C9",
+     "share_pct": 3.859
+    },
+    {
+     "hex": "#B7B7BA",
+     "share_pct": 3.162
+    }
+   ],
+   "scene": "B",
+   "t": 1.3333
+  },
+  "56": {
+   "thumb": "480x270 (PIL LANCZOS)",
+   "bg_hex": "#08070A",
+   "bg_share_pct": 52.557,
+   "accent_candidate_hex": "#EEEDF1",
+   "accent_candidate_bin_share_pct": 3.101,
+   "D_rgb": 399.533,
+   "tol_rgb": 139.837,
+   "accent_area_jiaR_pct": 26.6235,
+   "jiaR_triple": "甲R｜k=0.35（等效 tol=139.8）｜480 宽｜26.6235%",
+   "dE_bg_accent": 92.051,
+   "tol_dE": 32.218,
+   "accent_area_dingR_pct": 27.9105,
+   "dingR_triple": "丁R｜k=0.35（等效 tol=32.22）｜480 宽｜27.9105%",
+   "highsat_pixel_share_pct": 0.0,
+   "hue_buckets": [],
+   "hue_bucket_count": 0,
+   "gray": {
+    "meanY": 76.45,
+    "stdY": 90.26,
+    "near_black_pct": 55.485,
+    "near_white_pct": 0.926,
+    "p05": 5.4,
+    "p95": 236.4
+   },
+   "top_bins": [
+    {
+     "hex": "#08070A",
+     "share_pct": 52.557
+    },
+    {
+     "hex": "#E8E7EA",
+     "share_pct": 6.233
+    },
+    {
+     "hex": "#D7D6D9",
+     "share_pct": 5.046
+    },
+    {
+     "hex": "#141318",
+     "share_pct": 4.317
+    },
+    {
+     "hex": "#C7C6C9",
+     "share_pct": 3.647
+    },
+    {
+     "hex": "#EEEDF1",
+     "share_pct": 3.101
+    }
+   ],
+   "scene": "B",
+   "t": 1.8667
+  },
+  "57": {
+   "thumb": "480x270 (PIL LANCZOS)",
+   "bg_hex": "#08070B",
+   "bg_share_pct": 90.532,
+   "accent_candidate_hex": "#151417",
+   "accent_candidate_bin_share_pct": 2.005,
+   "D_rgb": 21.609,
+   "tol_rgb": 7.563,
+   "accent_area_jiaR_pct": 1.9869,
+   "jiaR_triple": "甲R｜k=0.35（等效 tol=7.6）｜480 宽｜1.9869%",
+   "dE_bg_accent": 4.422,
+   "tol_dE": 1.548,
+   "accent_area_dingR_pct": 1.2531,
+   "dingR_triple": "丁R｜k=0.35（等效 tol=1.55）｜480 宽｜1.2531%",
+   "highsat_pixel_share_pct": 0.0,
+   "hue_buckets": [],
+   "hue_bucket_count": 0,
+   "gray": {
+    "meanY": 14.09,
+    "stdY": 28.06,
+    "near_black_pct": 92.931,
+    "near_white_pct": 0.0,
+    "p05": 5.4,
+    "p95": 29.6
+   },
+   "top_bins": [
+    {
+     "hex": "#08070B",
+     "share_pct": 90.532
+    },
+    {
+     "hex": "#151417",
+     "share_pct": 2.005
+    },
+    {
+     "hex": "#0E0D11",
+     "share_pct": 1.904
+    },
+    {
+     "hex": "#A6A5AA",
+     "share_pct": 0.577
+    },
+    {
+     "hex": "#96959A",
+     "share_pct": 0.527
+    },
+    {
+     "hex": "#100F13",
+     "share_pct": 0.495
+    }
+   ],
+   "scene": "C",
+   "t": 1.9
+  },
+  "70": {
+   "thumb": "480x270 (PIL LANCZOS)",
+   "bg_hex": "#08070B",
+   "bg_share_pct": 91.686,
+   "accent_candidate_hex": "#252428",
+   "accent_candidate_bin_share_pct": 1.172,
+   "D_rgb": 50.152,
+   "tol_rgb": 17.553,
+   "accent_area_jiaR_pct": 2.9491,
+   "jiaR_triple": "甲R｜k=0.35（等效 tol=17.6）｜480 宽｜2.9491%",
+   "dE_bg_accent": 12.402,
+   "tol_dE": 4.341,
+   "accent_area_dingR_pct": 2.3457,
+   "dingR_triple": "丁R｜k=0.35（等效 tol=4.34）｜480 宽｜2.3457%",
+   "highsat_pixel_share_pct": 0.0,
+   "hue_buckets": [],
+   "hue_bucket_count": 0,
+   "gray": {
+    "meanY": 9.5,
+    "stdY": 10.14,
+    "near_black_pct": 93.042,
+    "near_white_pct": 0.001,
+    "p05": 5.4,
+    "p95": 22.5
+   },
+   "top_bins": [
+    {
+     "hex": "#08070B",
+     "share_pct": 91.686
+    },
+    {
+     "hex": "#171619",
+     "share_pct": 3.72
+    },
+    {
+     "hex": "#252428",
+     "share_pct": 1.172
+    },
+    {
+     "hex": "#0E0D11",
+     "share_pct": 1.056
+    },
+    {
+     "hex": "#1E1D21",
+     "share_pct": 0.776
+    },
+    {
+     "hex": "#100F13",
+     "share_pct": 0.299
+    }
+   ],
+   "scene": "C",
+   "t": 2.3333
+  },
+  "82": {
+   "thumb": "480x270 (PIL LANCZOS)",
+   "bg_hex": "#08070B",
+   "bg_share_pct": 88.712,
+   "accent_candidate_hex": "#47464A",
+   "accent_candidate_bin_share_pct": 1.27,
+   "D_rgb": 108.834,
+   "tol_rgb": 38.092,
+   "accent_area_jiaR_pct": 4.287,
+   "jiaR_triple": "甲R｜k=0.35（等效 tol=38.1）｜480 宽｜4.2870%",
+   "dE_bg_accent": 27.79,
+   "tol_dE": 9.726,
+   "accent_area_dingR_pct": 4.3002,
+   "dingR_triple": "丁R｜k=0.35（等效 tol=9.73）｜480 宽｜4.3002%",
+   "highsat_pixel_share_pct": 0.0,
+   "hue_buckets": [],
+   "hue_bucket_count": 0,
+   "gray": {
+    "meanY": 13.12,
+    "stdY": 20.11,
+    "near_black_pct": 89.888,
+    "near_white_pct": 0.0,
+    "p05": 4.6,
+    "p95": 59.5
+   },
+   "top_bins": [
+    {
+     "hex": "#08070B",
+     "share_pct": 88.712
+    },
+    {
+     "hex": "#161519",
+     "share_pct": 1.676
+    },
+    {
+     "hex": "#363639",
+     "share_pct": 1.314
+    },
+    {
+     "hex": "#262529",
+     "share_pct": 1.275
+    },
+    {
+     "hex": "#47464A",
+     "share_pct": 1.27
+    },
+    {
+     "hex": "#0D0C11",
+     "share_pct": 1.007
+    }
+   ],
+   "scene": "C",
+   "t": 2.7333
+  }
+ }
+}

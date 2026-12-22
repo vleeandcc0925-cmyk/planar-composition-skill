@@ -50,6 +50,15 @@ def _radii(v, H):
     return [float(v) * H] * 4
 
 
+def _corner_radii(params, H):
+    """新配方 radius_h 以画高为单位。保留 r 的历史像素结果。"""
+    if "radius_h" in params:
+        if "r" in params:
+            raise ValueError("圆角请只写 radius_h 或旧版 r 其中之一")
+        return _radii(params["radius_h"], H * SS)
+    return _radii(params.get("r", 0.02), H)
+
+
 def _text_mask(W, H, p):
     """把文字画成 (H, W) 的 0–1 蒙版。
     字腔（O、R 的内圈）天然是 0，所以后面填图时字腔自动留出底色 —— 这就是「字腔保留纸底」。"""
@@ -109,14 +118,14 @@ def _content(p, W, H, box):
 # ---------- 1 圆角矩形 ----------
 
 def op_roundrect(W, H, p, t=0.0):
-    """圆角矩形。x,y 是左上角比例；w,h 和圆角 r 都相对画高。
-    r 写一个数 = 四角一样；写四个数 [左上, 右上, 右下, 左下] = 单独控制每个角。
+    """圆角矩形。x,y 是左上角比例；w,h 和 radius_h 都相对画高。
+    radius_h 写一个数或 [左上, 右上, 右下, 左下]。旧 r 保留原有的超采样缩放。
     只给 outline 就是描边；color 和 outline 都给就是「先填色再描边」。"""
     layer = ops_geom.new_layer(W, H)
     d = ImageDraw.Draw(layer)
     x, y = p["x"] * W, p["y"] * H
     w, h = p["w"] * H, p["h"] * H
-    pts = _rrect_points(x * SS, y * SS, (x + w) * SS, (y + h) * SS, _radii(p.get("r", 0.02), H))
+    pts = _rrect_points(x * SS, y * SS, (x + w) * SS, (y + h) * SS, _corner_radii(p, H))
     if "color" in p:
         d.polygon(pts, fill=ops_geom.rgba(p["color"], p.get("alpha", 1.0)))
     if "outline" in p:
@@ -158,7 +167,7 @@ def _shape_mask(W, H, s, t=0.0):
         x, y = s["x"] * W, s["y"] * H
         w, h = s["w"] * H, s["h"] * H
         d.polygon(_rrect_points(x * SS, y * SS, (x + w) * SS, (y + h) * SS,
-                                 _radii(s.get("r", 0.02), H)), fill=255)
+                                 _corner_radii(s, H)), fill=255)
     else:
         raise ValueError("clip 不认识的形状类型: %s" % kind)
     return np.asarray(layer.resize((W, H), Image.BOX), dtype=np.float32) / 255.0
@@ -244,4 +253,3 @@ def op_paper(W, H, p, t=0.0):
         rgb = rgb * (1.0 - g * (1.0 - n))[..., None]
     a = np.full((H, W), p.get("alpha", 1.0), np.float32)
     return np.dstack([np.clip(rgb, 0, 1), a]).astype(np.float32)
-

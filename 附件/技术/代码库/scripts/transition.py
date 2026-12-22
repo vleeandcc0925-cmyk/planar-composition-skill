@@ -55,7 +55,7 @@ def is_static(recipe):
     if tl.get("fade_in") or tl.get("fade_out") or recipe.get("global_grain"):
         return False
     for ly in recipe.get("layers", []):
-        if ly.get("tween") or ly.get("reveal") or ly.get("drift") or ly.get("t_in"):
+        if "motion_group" in ly or ly.get("tween") or ly.get("reveal") or ly.get("drift") or ly.get("t_in"):
             return False
         if ly.get("op") == "dot_chain":
             return False

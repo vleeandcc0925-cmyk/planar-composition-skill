@@ -1,0 +1,144 @@
+{
+  "tiny_text": null,
+  "accent_by_readframe": [
+    {
+      "frame": "004.jpg",
+      "name": "苹果红",
+      "sample_xy_1728": [
+        1200,
+        620
+      ],
+      "accent_hex": "#D9000C",
+      "bg_hex": "#B4847D",
+      "dist_rgb": 177.56,
+      "tol_rel_k035": 62.15,
+      "area_pct_relRGB_k035_480w": 3.676,
+      "area_pct_absRGB_tol60_480w": 3.662
+    },
+    {
+      "frame": "005.jpg",
+      "name": "米色竖排字",
+      "sample_xy_1728": [
+        1560,
+        400
+      ],
+      "accent_hex": "#FBDCAD",
+      "bg_hex": "#FFFFFF",
+      "dist_rgb": 88.7,
+      "tol_rel_k035": 31.04,
+      "area_pct_relRGB_k035_480w": 2.814,
+      "area_pct_absRGB_tol60_480w": 20.044
+    },
+    {
+      "frame": "009.jpg",
+      "name": "紫卡片底",
+      "sample_xy_1728": [
+        700,
+        400
+      ],
+      "accent_hex": "#C4AEDC",
+      "bg_hex": "#E1F5F6",
+      "dist_rgb": 80.98,
+      "tol_rel_k035": 28.34,
+      "area_pct_relRGB_k035_480w": 7.239,
+      "area_pct_absRGB_tol60_480w": 52.208
+    },
+    {
+      "frame": "002.jpg",
+      "name": "大字 I got",
+      "sample_xy_1728": [
+        1150,
+        450
+      ],
+      "accent_hex": "#231204",
+      "bg_hex": "#2B1D1B",
+      "dist_rgb": 26.45,
+      "tol_rel_k035": 9.26,
+      "area_pct_relRGB_k035_480w": 4.059,
+      "area_pct_absRGB_tol60_480w": 57.972
+    }
+  ],
+  "transition_width": [
+    {
+      "boundary_frame": 56,
+      "t_sec": 1.867,
+      "peak_diff": 59.4,
+      "frames_ge_60pct_peak": 10,
+      "width_sec": 0.333,
+      "shape": "多帧斜坡"
+    },
+    {
+      "boundary_frame": 57,
+      "t_sec": 1.9,
+      "peak_diff": 60.9,
+      "frames_ge_60pct_peak": 11,
+      "width_sec": 0.367,
+      "shape": "多帧斜坡"
+    },
+    {
+      "boundary_frame": 151,
+      "t_sec": 5.033,
+      "peak_diff": 54.8,
+      "frames_ge_60pct_peak": 20,
+      "width_sec": 0.667,
+      "shape": "多帧斜坡"
+    },
+    {
+      "boundary_frame": 199,
+      "t_sec": 6.633,
+      "peak_diff": 50.9,
+      "frames_ge_60pct_peak": 13,
+      "width_sec": 0.433,
+      "shape": "多帧斜坡"
+    },
+    {
+      "boundary_frame": 200,
+      "t_sec": 6.667,
+      "peak_diff": 50.9,
+      "frames_ge_60pct_peak": 12,
+      "width_sec": 0.4,
+      "shape": "多帧斜坡"
+    },
+    {
+      "boundary_frame": 268,
+      "t_sec": 8.933,
+      "peak_diff": 31.2,
+      "frames_ge_60pct_peak": 10,
+      "width_sec": 0.333,
+      "shape": "多帧斜坡"
+    },
+    {
+      "boundary_frame": 318,
+      "t_sec": 10.6,
+      "peak_diff": 41.3,
+      "frames_ge_60pct_peak": 13,
+      "width_sec": 0.433,
+      "shape": "多帧斜坡"
+    },
+    {
+      "boundary_frame": 319,
+      "t_sec": 10.633,
+      "peak_diff": 41.3,
+      "frames_ge_60pct_peak": 12,
+      "width_sec": 0.4,
+      "shape": "多帧斜坡"
+    },
+    {
+      "boundary_frame": 360,
+      "t_sec": 12.0,
+      "peak_diff": 36.7,
+      "frames_ge_60pct_peak": 14,
+      "width_sec": 0.467,
+      "shape": "多帧斜坡"
+    },
+    {
+      "boundary_frame": 362,
+      "t_sec": 12.067,
+      "peak_diff": 36.7,
+      "frames_ge_60pct_peak": 16,
+      "width_sec": 0.533,
+      "shape": "多帧斜坡"
+    }
+  ],
+  "note": "过渡宽度 = 边界前后各 12 帧内，相邻帧差 >= 峰值 60% 的帧数（自定）"
+}

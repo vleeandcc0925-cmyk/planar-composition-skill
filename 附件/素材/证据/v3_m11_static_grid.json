@@ -1,0 +1,56 @@
+{
+  "diff_min": 0.02,
+  "diff_median": 23.15,
+  "diff_max": 61.56,
+  "frames_below_1.2": 1,
+  "longest_run_below_1.2_frames": 1,
+  "longest_run_sec": 0.033,
+  "static_segment_exists": false,
+  "merged_transitions": [
+    57,
+    151,
+    200,
+    268,
+    319,
+    362
+  ],
+  "grid_check": [
+    {
+      "boundary_frame": 57,
+      "t_sec": 1.9,
+      "nearest_0.2s_grid": 1.8,
+      "delta_sec": 0.1
+    },
+    {
+      "boundary_frame": 151,
+      "t_sec": 5.033,
+      "nearest_0.2s_grid": 5.0,
+      "delta_sec": 0.033
+    },
+    {
+      "boundary_frame": 200,
+      "t_sec": 6.667,
+      "nearest_0.2s_grid": 6.6,
+      "delta_sec": 0.067
+    },
+    {
+      "boundary_frame": 268,
+      "t_sec": 8.933,
+      "nearest_0.2s_grid": 9.0,
+      "delta_sec": -0.067
+    },
+    {
+      "boundary_frame": 319,
+      "t_sec": 10.633,
+      "nearest_0.2s_grid": 10.6,
+      "delta_sec": 0.033
+    },
+    {
+      "boundary_frame": 362,
+      "t_sec": 12.067,
+      "nearest_0.2s_grid": 12.0,
+      "delta_sec": 0.067
+    }
+  ],
+  "note": "静止门限 1.2 与 0.4 秒来自 语法-时间与节奏.md 第 1.7 条；0.2 秒档位来自第 1.2 条"
+}

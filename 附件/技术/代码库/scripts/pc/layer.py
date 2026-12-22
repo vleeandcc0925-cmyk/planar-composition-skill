@@ -97,7 +97,7 @@ def resolve_paths(recipe, recipe_path):
     return recipe
 
 
-def render_layer(canvas, layer, W, H, t=0.0, cache=None):
+def render_layer(canvas, layer, W, H, t=0.0, cache=None, *, offset=(0, 0), layer_index=None):
     """渲染一个图层并叠到画布上。不随时间变化的图层只算一次，结果放进 cache。"""
     opname = layer["op"]
     if opname not in OPS:
@@ -108,7 +108,7 @@ def render_layer(canvas, layer, W, H, t=0.0, cache=None):
         return
     # 算子本身不随时间变的话，只算一次；显现和漂移每帧再叠（很便宜）
     op_static = (not layer.get("tween")) and (opname not in TIME_AWARE)
-    key = (layer.get("name", opname), opname)
+    key = (layer_index, layer.get("name", opname), opname)
     if op_static and cache is not None and key in cache:
         rgba = cache[key]
     else:
@@ -141,7 +141,8 @@ def render_layer(canvas, layer, W, H, t=0.0, cache=None):
         a = reveal_alpha(layer, W, H, t)
         rgba = rgba.copy()
         rgba[..., 3] *= a
-    if layer.get("drift"):
-        dr = layer["drift"]
-        rgba = shift_rgba(rgba, dr.get("vx", 0.0) * W * t, dr.get("vy", 0.0) * H * t)
+    if offset != (0, 0) or layer.get("drift"):
+        dr = layer.get("drift") or {}
+        rgba = shift_rgba(rgba, offset[0] + dr.get("vx", 0.0) * W * t,
+                          offset[1] + dr.get("vy", 0.0) * H * t)
     canvas.blend(rgba, layer.get("blend", "normal"), layer.get("opacity", 1.0))

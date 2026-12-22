@@ -1,0 +1,139 @@
+{
+ "name": "反例41 拟物族与工程感族混用（圆角半透明 + 1px 直角缺口框）",
+ "canvas": {
+  "w": 960,
+  "h": 540
+ },
+ "palette": {
+  "bg": "#1E1E2F",
+  "fg": "#F4F6FC",
+  "accent": "#8A2BE2"
+ },
+ "still_t": 0.0,
+ "layers": [
+  {
+   "name": "件A_拟物_圆角半透明",
+   "op": "roundrect",
+   "params": {
+    "x": 0.09,
+    "y": 0.2,
+    "w": 0.4,
+    "h": 0.34,
+    "r": 0.03,
+    "color": "#F4F6FC",
+    "alpha": 0.72
+   }
+  },
+  {
+   "name": "件A_字",
+   "op": "text",
+   "params": {
+    "text": "SKEUOMORPH",
+    "size": 0.04,
+    "x": 0.115,
+    "y": 0.335,
+    "font": "hei",
+    "tracking": 0.0,
+    "color": "#1E1E2F"
+   }
+  },
+  {
+   "name": "件B_工程感_直角框",
+   "op": "rect",
+   "params": {
+    "x": 0.42,
+    "y": 0.2,
+    "w": 0.4,
+    "h": 0.34,
+    "outline": {
+     "w": 0.00185,
+     "color": "#F4F6FC"
+    }
+   }
+  },
+  {
+   "name": "件B_缺口左上",
+   "op": "rect",
+   "params": {
+    "x": 0.416,
+    "y": 0.196,
+    "w": 0.022,
+    "h": 0.022,
+    "color": "#1E1E2F"
+   }
+  },
+  {
+   "name": "件B_缺口右上",
+   "op": "rect",
+   "params": {
+    "x": 0.634875,
+    "y": 0.196,
+    "w": 0.022,
+    "h": 0.022,
+    "color": "#1E1E2F"
+   }
+  },
+  {
+   "name": "件B_缺口左下",
+   "op": "rect",
+   "params": {
+    "x": 0.416,
+    "y": 0.522,
+    "w": 0.022,
+    "h": 0.022,
+    "color": "#1E1E2F"
+   }
+  },
+  {
+   "name": "件B_缺口右下",
+   "op": "rect",
+   "params": {
+    "x": 0.634875,
+    "y": 0.522,
+    "w": 0.022,
+    "h": 0.022,
+    "color": "#1E1E2F"
+   }
+  },
+  {
+   "name": "件B_字",
+   "op": "text",
+   "params": {
+    "text": "FLAT 1PX",
+    "size": 0.04,
+    "x": 0.445,
+    "y": 0.335,
+    "font": "hei",
+    "tracking": 0.0,
+    "color": "#F4F6FC"
+   }
+  },
+  {
+   "name": "件C_工程感_直角框",
+   "op": "rect",
+   "params": {
+    "x": 0.26,
+    "y": 0.62,
+    "w": 0.4,
+    "h": 0.22,
+    "outline": {
+     "w": 0.00185,
+     "color": "#F4F6FC"
+    }
+   }
+  },
+  {
+   "name": "件C_字",
+   "op": "text",
+   "params": {
+    "text": "MIXED FAMILY",
+    "size": 0.04,
+    "x": 0.285,
+    "y": 0.71,
+    "font": "hei",
+    "tracking": 0.0,
+    "color": "#F4F6FC"
+   }
+  }
+ ]
+}
